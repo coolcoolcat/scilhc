@@ -1,0 +1,882 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；白底流程示意图，上方有横向标题条；中间为灰色虚线边框的区域“Test Analysis Components”，内部包含两个白色矩形模块“Test Analysis”和“Test Refinement”；左侧与底部有多种颜色的文档图标；右侧有绿色虚线框“Test Runner”和底部绿色文档“Test Report”。蓝色箭头贯穿各模块，部分箭头旁有小标签。",
+  "children": [
+    {
+      "id": "TB0",
+      "father_id": "G0",
+      "type": "text_block",
+      "image_desc": "最上方灰色横条居中黑字标题：RAG Test Generation Components。",
+      "children": [],
+      "object": "RAG Test Generation Components",
+      "entities": {
+        "RAG Test Generation Components": "Tool"
+      },
+      "box": [
+        0.02097858834451416,
+        0.01646956503700319,
+        0.9807455495865192,
+        0.09399358472365556
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "居中偏上灰色虚线边框区域（Test Analysis Components 模块）：内部含两个白色立体边框矩形模块以及若干蓝色箭头与小标签。",
+      "children": [
+        {
+          "id": "TB1",
+          "father_id": "G2",
+          "type": "text_block",
+          "image_desc": "虚线框顶部浅灰小字：Test Analysis Components。",
+          "children": [],
+          "object": "Test Analysis Components",
+          "entities": {
+            "Test Analysis Components": "Tool"
+          },
+          "box": [
+            0.2838033110898896,
+            0.14958902816601932,
+            0.6102889331721004,
+            0.17164367988963863
+          ]
+        },
+        {
+          "id": "G3",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "上部白底矩形模块，黑体加粗标题字样：Test Analysis。",
+          "children": [
+            {
+              "id": "TB2",
+              "father_id": "G3",
+              "type": "text_block",
+              "image_desc": "模块标题文字：Test Analysis。",
+              "children": [],
+              "object": "Test Analysis",
+              "entities": {
+                "Test Analysis": "Method"
+              },
+              "box": [
+                0.34672177265564225,
+                0.22737723069582663,
+                0.6201700485177114,
+                0.27081759766830366
+              ]
+            }
+          ],
+          "ocr_list": [
+            "Test Analysis"
+          ],
+          "entity_list": {
+            "Test Analysis": "Method"
+          },
+          "entities": {
+            "Test Analysis": "Method"
+          },
+          "box": [
+            0.3203448275862069,
+            0.21129545018436774,
+            0.6853495581369906,
+            0.29702939513849624
+          ]
+        },
+        {
+          "id": "G4",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "下部白底矩形模块，黑体加粗标题字样：Test Refinement。",
+          "children": [
+            {
+              "id": "TB3",
+              "father_id": "G4",
+              "type": "text_block",
+              "image_desc": "模块标题文字：Test Refinement。",
+              "children": [],
+              "object": "Test Refinement",
+              "entities": {
+                "Test Refinement": "Method"
+              },
+              "box": [
+                0.3776468318614422,
+                0.5327064220183486,
+                0.6326468318614422,
+                0.6045871559633024
+              ]
+            }
+          ],
+          "ocr_list": [
+            "Test Refinement"
+          ],
+          "entity_list": {
+            "Test Refinement": "Method"
+          },
+          "entities": {
+            "Test Refinement": "Method"
+          },
+          "box": [
+            0.3299999999999996,
+            0.5100000000000003,
+            0.696102203549687,
+            0.6250000000000002
+          ]
+        },
+        {
+          "id": "G10",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "左下偏上的蓝色文档小图标与红色禁止符叠加，旁边有小字标签“Errors”。作为分析阶段检测到错误的指示元素。",
+          "children": [
+            {
+              "id": "LA0",
+              "father_id": "G10",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "蓝色文件图标，上叠红色斜杠禁止符。",
+              "children": [],
+              "caption_extraction": "Karate-BOLA-Guard employs an iterative approach to test refinement, continuously improving the quality and relevance of generated tests, these can be improved drastically, slightly, or sometimes, less, in the Listing 2 example, we can see the initial generated test, which contains small artifacts like single quote or backslash escape characters, or even spacing that can affect the test compilation, and after one or several iterations we get a result as seen in Listing 3, where we have the correct formatting, as well, different characters removed.",
+              "entities": {
+                "Errors": "Problem"
+              },
+              "box": [
+                0.35844827586206923,
+                0.3282306387789708,
+                0.4701724137931037,
+                0.4363962690785749
+              ]
+            },
+            {
+              "id": "TB4",
+              "father_id": "G10",
+              "type": "text_block",
+              "image_desc": "小字标签：Errors。",
+              "children": [],
+              "object": "Errors",
+              "entities": {
+                "Errors": "Problem"
+              },
+              "box": [
+                0.37154935886253915,
+                0.43338591232282814,
+                0.45405290677562715,
+                0.44958715596330295
+              ]
+            }
+          ],
+          "ocr_list": [
+            "Errors"
+          ],
+          "entity_list": {
+            "Errors": "Problem"
+          },
+          "entities": {
+            "Errors": "Problem"
+          },
+          "box": [
+            0.35586206896551703,
+            0.3256981345392872,
+            0.47275862068965485,
+            0.45211966020298583
+          ]
+        },
+        {
+          "id": "GR2",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "最小关系组：Test Analysis (G3) 向下到 Errors (G10) 的蓝色竖直箭头。",
+          "children": [
+            {
+              "id": "CR2",
+              "father_id": "GR2",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "蓝色向下箭头：G3 → G10。",
+              "children": [],
+              "box": [
+                0.39212485993134777,
+                0.2838532110091745,
+                0.4268674218793885,
+                0.3266059972720814
+              ]
+            }
+          ],
+          "entity_list": {},
+          "entities": {},
+          "box": [
+            0.38838765089717864,
+            0.28155963302752346,
+            0.4297449272234333,
+            0.32925796464078133
+          ]
+        },
+        {
+          "id": "GR3",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "最小关系組：Test Refinement (G4) 回流至 Test Analysis (G3) 的蓝色向上箭头。",
+          "children": [
+            {
+              "id": "CR3",
+              "father_id": "GR3",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "蓝色向上箭头：G4 → G3。",
+              "children": [],
+              "box": [
+                0.5755148761039179,
+                0.2849999999999999,
+                0.6134191460173193,
+                0.51
+              ]
+            }
+          ],
+          "entity_list": {},
+          "entities": {},
+          "box": [
+            0.5701968130870688,
+            0.2831006218202374,
+            0.6175862068965516,
+            0.5118993781797625
+          ]
+        },
+        {
+          "id": "CR8",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "蓝色水平箭头：G10 → G4。",
+          "children": [],
+          "box": [
+            0.39629192081057957,
+            0.4601113727239253,
+            0.424567782879545,
+            0.5111467889908259
+          ]
+        }
+      ],
+      "ocr_list": [
+        "Test Analysis Components",
+        "Test Analysis",
+        "Test Refinement",
+        "Errors"
+      ],
+      "entity_list": {
+        "Test Analysis Components": "Tool",
+        "Test Analysis": "Method",
+        "Test Refinement": "Method",
+        "Errors": "Problem"
+      },
+      "entities": {
+        "Test Analysis Components": "Tool"
+      },
+      "box": [
+        0.2647693265173979,
+        0.13446127755794235,
+        0.7468115274652819,
+        0.6809161502118538
+      ]
+    },
+    {
+      "id": "G5",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "左侧垂直方向中部的米黄色文件图标与其右侧文字，表示初始测试输入。",
+      "children": [
+        {
+          "id": "LA1",
+          "father_id": "G5",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "米黄色文件插画图标。",
+          "children": [],
+          "caption_extraction": "Karate-BOLA-Guard employs an iterative approach to test refinement, continuously improving the quality and relevance of generated tests, these can be improved drastically, slightly, or sometimes, less, in the Listing 2 example, we can see the initial generated test, which contains small artifacts like single quote or backslash escape characters, or even spacing that can affect the test compilation, and after one or several iterations we get a result as seen in Listing 3, where we have the correct formatting, as well, different characters removed.",
+          "entities": {
+            "initial generated test": "Tool"
+          },
+          "box": [
+            0.05,
+            0.19,
+            0.155,
+            0.295
+          ]
+        },
+        {
+          "id": "TB5",
+          "father_id": "G5",
+          "type": "text_block",
+          "image_desc": "黑字：Initial Test。",
+          "children": [],
+          "object": "Initial Test",
+          "entities": {
+            "Initial Test": "Tool"
+          },
+          "box": [
+            0.05867658406927892,
+            0.3000000000000001,
+            0.15264683186144212,
+            0.36137614678899105
+          ]
+        }
+      ],
+      "ocr_list": [
+        "Initial Test"
+      ],
+      "entity_list": {
+        "Initial Test": "Tool",
+        "initial generated test": "Tool"
+      },
+      "entities": {
+        "Initial Test": "Tool"
+      },
+      "box": [
+        0.04183829203463942,
+        0.18655963302752304,
+        0.16316170796536053,
+        0.3671100917431192
+      ]
+    },
+    {
+      "id": "G6",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右上区域的青色文件图标与其下方文字，右上角带绿色对勾，表示精炼后的测试。",
+      "children": [
+        {
+          "id": "LA2",
+          "father_id": "G6",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "青色文件插画，右上角叠加绿色勾选标记。",
+          "children": [],
+          "caption_extraction": "Karate-BOLA-Guard employs an iterative approach to test refinement, continuously improving the quality and relevance of generated tests, these can be improved drastically, slightly, or sometimes, less, in the Listing 2 example, we can see the initial generated test, which contains small artifacts like single quote or backslash escape characters, or even spacing that can affect the test compilation, and after one or several iterations we get a result as seen in Listing 3, where we have the correct formatting, as well, different characters removed. Listing 3. Code Snippet of final version of test generated.",
+          "entities": {
+            "Refined Test": "Tool"
+          },
+          "box": [
+            0.8199149757411431,
+            0.1934695650370034,
+            0.949914975741143,
+            0.3157258545490376
+          ]
+        },
+        {
+          "id": "TB6",
+          "father_id": "G6",
+          "type": "text_block",
+          "image_desc": "黑字：Refined Test。",
+          "children": [],
+          "object": "Refined Test",
+          "entities": {
+            "Refined Test": "Tool"
+          },
+          "box": [
+            0.8187033486386365,
+            0.31432297312014773,
+            0.943076683706505,
+            0.3651749031485164
+          ]
+        }
+      ],
+      "ocr_list": [
+        "Refined Test"
+      ],
+      "entity_list": {
+        "Refined Test": "Tool"
+      },
+      "entities": {
+        "Refined Test": "Tool"
+      },
+      "box": [
+        0.8151700485177106,
+        0.19117598705535163,
+        0.9536521847753124,
+        0.36699062861410287
+      ]
+    },
+    {
+      "id": "G7",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右侧中部绿色虚线边框矩形，内部含播放三角形图标与标题文字，表示测试执行器。",
+      "children": [
+        {
+          "id": "LA3",
+          "father_id": "G7",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "白底绿色虚线边框框内的播放三角图标。",
+          "children": [],
+          "caption_extraction": "",
+          "entities": {
+            "Test Runner": "Tool"
+          },
+          "box": [
+            0.8146551724137931,
+            0.6902283724283141,
+            0.8472437445857364,
+            0.7205031091011873
+          ]
+        },
+        {
+          "id": "TB7",
+          "father_id": "G7",
+          "type": "text_block",
+          "image_desc": "黑字：Test Runner。",
+          "children": [],
+          "object": "Test Runner",
+          "entities": {
+            "Test Runner": "Tool"
+          },
+          "box": [
+            0.8194827586206895,
+            0.6955681175805541,
+            0.9400291298447491,
+            0.7492368569813455
+          ]
+        }
+      ],
+      "ocr_list": [
+        "Test Runner"
+      ],
+      "entity_list": {
+        "Test Runner": "Tool"
+      },
+      "entities": {
+        "Test Runner": "Tool"
+      },
+      "box": [
+        0.7836206896551724,
+        0.6667693612210288,
+        0.9760344827586207,
+        0.7767693612210288
+      ]
+    },
+    {
+      "id": "G8",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右下角深绿色文件图标与其右侧/下方文字，表示最终的测试报告输出。",
+      "children": [
+        {
+          "id": "LA4",
+          "father_id": "G8",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "深绿色文件插画图标。",
+          "children": [],
+          "caption_extraction": "",
+          "entities": {
+            "Test Report": "Tool"
+          },
+          "box": [
+            0.8227586206896541,
+            0.8436037309214246,
+            0.9377586206896541,
+            0.9530527795209025
+          ]
+        },
+        {
+          "id": "TB8",
+          "father_id": "G8",
+          "type": "text_block",
+          "image_desc": "蓝绿色文字：Test Report。",
+          "children": [],
+          "object": "Test Report",
+          "entities": {
+            "Test Report": "Tool"
+          },
+          "box": [
+            0.7855891945350314,
+            0.9600250595111519,
+            0.9702068965517244,
+            0.9834654264836293
+          ]
+        }
+      ],
+      "ocr_list": [
+        "Test Report"
+      ],
+      "entity_list": {
+        "Test Report": "Tool"
+      },
+      "entities": {
+        "Test Report": "Tool"
+      },
+      "box": [
+        0.7830689655172407,
+        0.8410712266817415,
+        0.9730522844125383,
+        0.986136235161107
+      ]
+    },
+    {
+      "id": "G9",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "底部靠左的蓝色文件图标叠加红色禁止符与其下方灰字标题，表示含错误的测试产物。",
+      "children": [
+        {
+          "id": "LA5",
+          "father_id": "G9",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "蓝色文件插画，左下叠加红色禁止符号。",
+          "children": [],
+          "caption_extraction": "Karate-BOLA-Guard employs an iterative approach to test refinement, continuously improving the quality and relevance of generated tests, these can be improved drastically, slightly, or sometimes, less, in the Listing 2 example, we can see the initial generated test, which contains small artifacts like single quote or backslash escape characters, or even spacing that can affect the test compilation, and after one or several iterations we get a result as seen in Listing 3, where we have the correct formatting, as well, different characters removed.",
+          "entities": {
+            "Test With Errors": "Tool"
+          },
+          "box": [
+            0.37017241379310317,
+            0.7392368569813454,
+            0.49707133079263316,
+            0.8587045498156327
+          ]
+        },
+        {
+          "id": "TB9",
+          "father_id": "G9",
+          "type": "text_block",
+          "image_desc": "灰字：Test With Errors。",
+          "children": [],
+          "object": "Test With Errors",
+          "entities": {
+            "Test With Errors": "Tool"
+          },
+          "box": [
+            0.3577877505344045,
+            0.8623374788015827,
+            0.5041379310344827,
+            0.9173374788015828
+          ]
+        }
+      ],
+      "ocr_list": [
+        "Test With Errors"
+      ],
+      "entity_list": {
+        "Test With Errors": "Tool"
+      },
+      "entities": {
+        "Test With Errors": "Tool"
+      },
+      "box": [
+        0.3547693265173981,
+        0.7370627421287114,
+        0.5078751400686523,
+        0.9202999932579968
+      ]
+    },
+    {
+      "id": "GR0",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "最小关系组：Initial Test (G5) 指向 Test Analysis (G3) 的蓝色水平箭头。",
+      "children": [
+        {
+          "id": "CR0",
+          "father_id": "GR0",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "蓝色水平箭头：G5 → G3。",
+          "children": [],
+          "box": [
+            0.16448275862068956,
+            0.23864348281566844,
+            0.3194827586206895,
+            0.2632306387789712
+          ]
+        }
+      ],
+      "entity_list": {},
+      "entities": {},
+      "box": [
+        0.16103448275862056,
+        0.23662464150688975,
+        0.3239387526720218,
+        0.26576314301865467
+      ]
+    },
+    {
+      "id": "GR1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "最小关系组：Test Analysis (G3) 指向 Refined Test (G6) 的蓝色水平箭头。",
+      "children": [
+        {
+          "id": "CR1",
+          "father_id": "GR1",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "蓝色水平箭头：G3 → G6。",
+          "children": [],
+          "box": [
+            0.681323415930721,
+            0.22926605504587164,
+            0.8349999999999995,
+            0.25500000000000017
+          ]
+        }
+      ],
+      "entity_list": {},
+      "entities": {},
+      "box": [
+        0.6749999999999998,
+        0.22811926605504593,
+        0.8349999999999996,
+        0.25500000000000017
+      ]
+    },
+    {
+      "id": "GR4",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "最小关系組：Refined Test (G6) 指向 Test Runner (G7) 的蓝色竖直箭头。",
+      "children": [
+        {
+          "id": "CR4",
+          "father_id": "GR4",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "蓝色向下箭头：G6 → G7。",
+          "children": [],
+          "box": [
+            0.864679571707757,
+            0.3631202514248967,
+            0.8943103448275833,
+            0.669934991520633
+          ]
+        }
+      ],
+      "entity_list": {},
+      "entities": {},
+      "box": [
+        0.8615178637423968,
+        0.3605161263555317,
+        0.8977586206896541,
+        0.6737337478801582
+      ]
+    },
+    {
+      "id": "GR5",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "最小关系組（通过路径）：Test Runner (G7) 指向 Test Report (G8) 的蓝色向下箭头，旁有小字“Test Passed”。",
+      "children": [
+        {
+          "id": "CR5",
+          "father_id": "GR5",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "蓝色向下箭头：G7 → G8。",
+          "children": [],
+          "box": [
+            0.8651117888282129,
+            0.7748699830412668,
+            0.8977586206896545,
+            0.8448699830412667
+          ]
+        },
+        {
+          "id": "TB10",
+          "father_id": "GR5",
+          "type": "text_block",
+          "image_desc": "小字标签：Test Passed。",
+          "children": [],
+          "object": "Test Passed",
+          "entities": {
+            "Test Passed": "Value"
+          },
+          "box": [
+            0.8987348437587767,
+            0.7886687394007912,
+            0.9729333997581506,
+            0.8210712266817412
+          ]
+        }
+      ],
+      "ocr_relation_list": [
+        "Test Passed"
+      ],
+      "entity_list": {
+        "Test Passed": "Value"
+      },
+      "entities": {},
+      "box": [
+        0.8610856466219439,
+        0.7736037309214225,
+        0.977100460637384,
+        0.8474024872809474
+      ]
+    },
+    {
+      "id": "GR6",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "最小关系組（失败路径）：Test Runner (G7) 指向 Test With Errors (G9) 的蓝色水平箭头，旁有小字“Test Failed”。",
+      "children": [
+        {
+          "id": "CR6",
+          "father_id": "GR6",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "蓝色水平箭头：G7 → G9。",
+          "children": [],
+          "box": [
+            0.4837301132079935,
+            0.7150902650644894,
+            0.7931034482758619,
+            0.8155031091011864
+          ]
+        },
+        {
+          "id": "TB11",
+          "father_id": "GR6",
+          "type": "text_block",
+          "image_desc": "小字标签：Test Failed。",
+          "children": [],
+          "object": "Test Failed",
+          "entities": {
+            "Test Failed": "Value"
+          },
+          "box": [
+            0.6572336611210814,
+            0.6932095311195361,
+            0.7643103448275861,
+            0.7155031091011873
+          ]
+        }
+      ],
+      "ocr_relation_list": [
+        "Test Failed"
+      ],
+      "entity_list": {
+        "Test Failed": "Value"
+      },
+      "entities": {},
+      "box": [
+        0.47884426731159835,
+        0.6913950866347536,
+        0.7965517241379306,
+        0.8181362351611068
+      ]
+    },
+    {
+      "id": "GR7",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "最小关系組：Test With Errors (G9) 回流至 Test Analysis (G3) 左侧的蓝色上行箭头。",
+      "children": [
+        {
+          "id": "CR7",
+          "father_id": "GR7",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "蓝色向上回流箭头：G9 → G3 左侧入口。",
+          "children": [],
+          "box": [
+            0.21491261046575189,
+            0.23946917088906275,
+            0.370172413793103,
+            0.7992368569813444
+          ]
+        }
+      ],
+      "entity_list": {},
+      "entities": {},
+      "box": [
+        0.21074318431112765,
+        0.23678139310552285,
+        0.37304755386175487,
+        0.8019246347648852
+      ]
+    },
+    {
+      "id": "CR9",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "蓝色箭头：TB0 → G2。",
+      "children": [],
+      "box": [
+        0.44758620689655154,
+        0.0882954501843679,
+        0.4823287688445923,
+        0.13702939513849632
+      ]
+    },
+    {
+      "id": "CR10",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "蓝色箭头：TB0 → G5。",
+      "children": [],
+      "box": [
+        0.08735316813855785,
+        0.07741284403669718,
+        0.12367658406927888,
+        0.19458715596330262
+      ]
+    },
+    {
+      "id": "CR11",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "蓝色箭头：G2 → TB0。",
+      "children": [],
+      "box": [
+        0.6142229552933384,
+        0.0912221542259401,
+        0.6489655172413794,
+        0.13766252119841718
+      ]
+    }
+  ],
+  "father_id": "",
+  "ocr_list": [
+    "RAG Test Generation Components",
+    "Test Analysis Components",
+    "Test Analysis",
+    "Test Refinement",
+    "Errors",
+    "Initial Test",
+    "Refined Test",
+    "Test Runner",
+    "Test Report",
+    "Test With Errors"
+  ],
+  "ocr_relation_list": [
+    "Test Passed",
+    "Test Failed"
+  ],
+  "entity_list": {
+    "RAG Test Generation Components": "Tool",
+    "Test Analysis Components": "Tool",
+    "Test Analysis": "Method",
+    "Test Refinement": "Method",
+    "Errors": "Problem",
+    "Initial Test": "Tool",
+    "initial generated test": "Tool",
+    "Refined Test": "Tool",
+    "Test Runner": "Tool",
+    "Test Report": "Tool",
+    "Test With Errors": "Tool",
+    "Test Passed": "Value",
+    "Test Failed": "Value"
+  },
+  "entities": {
+    "RAG Test Generation Components": "Tool"
+  },
+  "context": "Karate-BOLA-Guard employs an iterative approach to test refinement, continuously improving the quality and relevance of generated tests, these can be improved drastically, slightly, or sometimes, less, in the Listing 2 example, we can see the initial generated test, which contains small artifacts like single quote or backslash escape characters, or even spacing that can affect the test compilation, and after one or several iterations we get a result as seen in Listing 3, where we have the correct formatting, as well, different characters removed. Listing 3. Code Snippet of final version of test generated.",
+  "Chinese_context": "Karate-BOLA-Guard算法[Karate-BOLA-Guard]采用迭代方法进行测试精炼，持续改进生成测试的质量和相关性，这些改进可能是显著的、轻微的，或有时较小。在清单2[Listing 2]示例中，我们可以看到初始生成的测试，其中包含一些小的瑕疵，如单引号或反斜杠转义字符，甚至是可能影响测试编译的空格；经过一次或多次迭代后，我们得到如清单3[Listing 3]所示的结果，其具有正确的格式，并且移除了不同的字符。清单3[Listing 3]。最终版本测试的代码片段[Code Snippet]。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

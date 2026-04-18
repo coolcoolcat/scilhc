@@ -1,0 +1,806 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；横向流程示意：最左为蓝色虚线叠置方框及文字“Input Image”，依次经三个带淡橙色边框的模块“Prompt Extraction Unit”“Analysis Unit（灰色虚线边框）”“Perspective Generator”，最右为灰色圆角矩形输出“Perspectives Attributes”。各模块内部上下堆叠两个灰色圆角小盒。蓝色实心箭头自左向右串联各模块与输出。",
+  "ocr_list": [
+    "Input Image",
+    "Prompt Extraction Unit",
+    "Preprocessing",
+    "OCR Process",
+    "Analysis Unit",
+    "Entity Classifier",
+    "Noun-Adjective Determiner",
+    "Perspective Generator",
+    "Entity-Attribute Fusion",
+    "Semantic Disambiguation Module",
+    "Perspectives Attributes"
+  ],
+  "ocr_relation_list": [],
+  "entity_list": {
+    "Prompt extraction and analysis engine flow": "Method",
+    "Input Image": "Material",
+    "Prompt Extraction Unit": "Tool",
+    "pre-processing": "Method",
+    "OCR Process": "Method",
+    "tesseract open source optimal character recognition (OCR) engine": "Tool",
+    "Preprocessing": "Method",
+    "Analysis Unit": "Tool",
+    "Entity Classifier": "Tool",
+    "Noun-Adjective Determiner": "Tool",
+    "Perspective Generator": "Tool",
+    "Entity-Attribute Fusion": "Tool",
+    "Semantic Disambiguation Module": "Tool",
+    "Perspectives Attributes": "Material"
+  },
+  "entities": {
+    "Prompt extraction and analysis engine flow": "Method"
+  },
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "左侧输入单元：蓝色虚线叠置方框与其下方说明文字组成的稳定单元。",
+      "ocr_list": [
+        "Input Image"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Input Image": "Material"
+      },
+      "entities": {
+        "Input Image": "Material"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "左侧两个重叠的蓝色虚线方框图形，表示输入图像占位示意。",
+          "entities": {
+            "Input Image": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.03355185651989023,
+            0.30003534962146566,
+            0.14075191724629918,
+            0.6237640449438203
+          ]
+        },
+        {
+          "id": "TB0",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "Input Image",
+          "image_desc": "方框左下侧灰色文字：Input Image。",
+          "entities": {
+            "Input Image": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.04766775605222728,
+            0.7312213608157692,
+            0.14182456658241233,
+            0.7970733901753739
+          ]
+        }
+      ],
+      "box": [
+        0.031678532505174224,
+        0.2953556148969173,
+        0.1432210254755853,
+        0.8035217579598968
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "第一处理模块：淡橙色描边的竖向矩形区“Prompt Extraction Unit”，内含上下两个灰色圆角子模块。",
+      "ocr_list": [
+        "Prompt Extraction Unit",
+        "Preprocessing",
+        "OCR Process"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Prompt Extraction Unit": "Tool",
+        "pre-processing": "Method",
+        "OCR Process": "Method",
+        "tesseract open source optimal character recognition (OCR) engine": "Tool",
+        "Preprocessing": "Method"
+      },
+      "entities": {
+        "Prompt Extraction Unit": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA1",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "淡橙色描边的竖向矩形容器（圆角）。",
+          "entities": {
+            "Prompt Extraction Unit": "Tool",
+            "pre-processing": "Method",
+            "OCR Process": "Method"
+          },
+          "caption_extraction": "Prompt position is identified in the visual content using prompt extraction unit, where in the prompt position is determined basis the location of the prompt in the visual content or in some cases the prompt can be explicitly given by the user. Prompt Extraction Unit extracts the text from the visual content, firstly, it does pre-processing to enhance the image for better text recognition, and then it runs tesseract open source optimal character recognition (OCR) engine to extract the text.",
+          "children": [],
+          "box": [
+            0.1902192763971144,
+            0.09452100019083208,
+            0.3643337761295916,
+            0.8661871318120197
+          ]
+        },
+        {
+          "id": "TB1",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Prompt Extraction Unit",
+          "image_desc": "容器顶部标题文字：Prompt Extraction Unit。",
+          "entities": {
+            "Prompt Extraction Unit": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.2176447851515655,
+            0.12248657939064297,
+            0.3350652816983694,
+            0.24775303203911786
+          ]
+        },
+        {
+          "id": "G6",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "上部子模块：灰色圆角矩形盒与其内部文字组成的单元。",
+          "ocr_list": [
+            "Preprocessing"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "pre-processing": "Method",
+            "Preprocessing": "Method"
+          },
+          "entities": {
+            "pre-processing": "Method"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "LA2",
+              "father_id": "G6",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "浅灰色圆角矩形小盒（无图标）。",
+              "entities": {
+                "pre-processing": "Method"
+              },
+              "caption_extraction": "Prompt Extraction Unit extracts the text from the visual content, firstly, it does pre-processing to enhance the image for better text recognition, and then it runs tesseract open source optimal character recognition (OCR) engine to extract the text.",
+              "children": [],
+              "box": [
+                0.20511549602405874,
+                0.27605136436597116,
+                0.35128054217941884,
+                0.5196308186195827
+              ]
+            },
+            {
+              "id": "TB2",
+              "father_id": "G6",
+              "type": "text_block",
+              "object": "Preprocessing",
+              "image_desc": "盒内文字：Preprocessing。",
+              "entities": {
+                "Preprocessing": "Method"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.2281469591581952,
+                0.37247191011235886,
+                0.32738701007976473,
+                0.437366907092918
+              ]
+            }
+          ],
+          "box": [
+            0.20373283395755268,
+            0.2701651098345843,
+            0.3529029178770709,
+            0.5238670405100744
+          ]
+        },
+        {
+          "id": "G7",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "下部子模块：灰色圆角矩形盒与其内部文字组成的单元。",
+          "ocr_list": [
+            "OCR Process"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "tesseract open source optimal character recognition (OCR) engine": "Tool",
+            "OCR Process": "Method"
+          },
+          "entities": {
+            "tesseract open source optimal character recognition (OCR) engine": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "LA3",
+              "father_id": "G7",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "浅灰色圆角矩形小盒（无图标）。",
+              "entities": {
+                "OCR Process": "Method"
+              },
+              "caption_extraction": "Prompt Extraction Unit extracts the text from the visual content, firstly, it does pre-processing to enhance the image for better text recognition, and then it runs tesseract open source optimal character recognition (OCR) engine to extract the text.",
+              "children": [],
+              "box": [
+                0.20645295597252214,
+                0.5550860520004727,
+                0.3503146928408457,
+                0.8165647849753275
+              ]
+            },
+            {
+              "id": "TB3",
+              "father_id": "G7",
+              "type": "text_block",
+              "object": "OCR Process",
+              "image_desc": "盒内文字：OCR Process。",
+              "entities": {
+                "OCR Process": "Method"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.2308670811731641,
+                0.6664036021806072,
+                0.3266437888599842,
+                0.7211055366880658
+              ]
+            }
+          ],
+          "box": [
+            0.20496651353296047,
+            0.5507532988734305,
+            0.3519310548044208,
+            0.8222411576212731
+          ]
+        }
+      ],
+      "box": [
+        0.1882718792350668,
+        0.08760032102728696,
+        0.3658836499466895,
+        0.8715689980688827
+      ]
+    },
+    {
+      "id": "G3",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "中部分析模块：灰色虚线描边矩形区“Analysis Unit”，内含上下两个灰色圆角子模块。",
+      "ocr_list": [
+        "Analysis Unit",
+        "Entity Classifier",
+        "Noun-Adjective Determiner"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Analysis Unit": "Tool",
+        "Entity Classifier": "Tool",
+        "Noun-Adjective Determiner": "Tool"
+      },
+      "entities": {
+        "Analysis Unit": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA4",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "灰色虚线描边的竖向矩形容器（圆角）。",
+          "entities": {
+            "Analysis Unit": "Tool",
+            "Entity Classifier": "Tool",
+            "Noun-Adjective Determiner": "Tool"
+          },
+          "caption_extraction": "Analysis Unit, firstly, identifies the real time entities from the text, organizing entities into broader categories, e.g. General Entities, Specific Entities and Contextual Entities. It then, extract nouns and adjectives from the text to understand the subject and its descriptors.",
+          "children": [],
+          "box": [
+            0.4014178090195128,
+            0.08454449978479762,
+            0.5791379310344815,
+            0.885989787598234
+          ]
+        },
+        {
+          "id": "TB4",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "Analysis Unit",
+          "image_desc": "容器顶部标题文字：Analysis Unit。",
+          "entities": {
+            "Analysis Unit": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.4319427501337606,
+            0.13254895666131616,
+            0.5376240413768496,
+            0.19847191011235937
+          ]
+        },
+        {
+          "id": "G8",
+          "father_id": "G3",
+          "type": "group",
+          "image_desc": "上部子模块：灰色圆角矩形盒与其内部文字组成的单元。",
+          "ocr_list": [
+            "Entity Classifier"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "Entity Classifier": "Tool"
+          },
+          "entities": {
+            "Entity Classifier": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "LA5",
+              "father_id": "G8",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "浅灰色圆角矩形小盒（无图标）。",
+              "entities": {
+                "Entity Classifier": "Tool"
+              },
+              "caption_extraction": "Analysis Unit, firstly, identifies the real time entities from the text, organizing entities into broader categories, e.g. General Entities, Specific Entities and Contextual Entities.",
+              "children": [],
+              "box": [
+                0.42253264084918457,
+                0.2592636446923514,
+                0.5515249411142472,
+                0.49321228032638015
+              ]
+            },
+            {
+              "id": "TB5",
+              "father_id": "G8",
+              "type": "text_block",
+              "object": "Entity Classifier",
+              "image_desc": "盒内文字：Entity Classifier。",
+              "entities": {
+                "Entity Classifier": "Tool"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.4537328339575525,
+                0.3219181380417333,
+                0.5203053326199383,
+                0.42876404494382003
+              ]
+            }
+          ],
+          "box": [
+            0.4211887635253802,
+            0.2547914581482034,
+            0.5534719614147391,
+            0.4958878204711758
+          ]
+        },
+        {
+          "id": "G9",
+          "father_id": "G3",
+          "type": "group",
+          "image_desc": "下部子模块：灰色圆角矩形盒与其内部文字组成的单元。",
+          "ocr_list": [
+            "Noun-Adjective Determiner"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "Noun-Adjective Determiner": "Tool"
+          },
+          "entities": {
+            "Noun-Adjective Determiner": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "LA6",
+              "father_id": "G9",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "浅灰色圆角矩形小盒（无图标）。",
+              "entities": {
+                "Noun-Adjective Determiner": "Tool"
+              },
+              "caption_extraction": "It then, extract nouns and adjectives from the text to understand the subject and its descriptors.",
+              "children": [],
+              "box": [
+                0.4215517241379311,
+                0.5428241479269941,
+                0.552758620689655,
+                0.8152492422483805
+              ]
+            },
+            {
+              "id": "TB6",
+              "father_id": "G9",
+              "type": "text_block",
+              "object": "Noun-Adjective Determiner",
+              "image_desc": "盒内文字：Noun-Adjective Determiner。",
+              "entities": {
+                "Noun-Adjective Determiner": "Tool"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.44873283395755287,
+                0.5933691813804165,
+                0.5267385411093274,
+                0.7629167559556501
+              ]
+            }
+          ],
+          "box": [
+            0.4196936710884794,
+            0.5366931958902557,
+            0.5543639108749528,
+            0.821380194285119
+          ]
+        }
+      ],
+      "box": [
+        0.39939872573076735,
+        0.07774201913441592,
+        0.5811951809007209,
+        0.8911851243588327
+      ]
+    },
+    {
+      "id": "G4",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右侧生成模块：淡橙色描边矩形区“Perspective Generator”，内含上下两个灰色圆角子模块。",
+      "ocr_list": [
+        "Perspective Generator",
+        "Entity-Attribute Fusion",
+        "Semantic Disambiguation Module"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Perspective Generator": "Tool",
+        "Entity-Attribute Fusion": "Tool",
+        "Semantic Disambiguation Module": "Tool"
+      },
+      "entities": {
+        "Perspective Generator": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA7",
+          "father_id": "G4",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "淡橙色描边的竖向矩形容器（圆角）。",
+          "entities": {
+            "Perspective Generator": "Tool",
+            "Entity-Attribute Fusion": "Tool",
+            "Semantic Disambiguation Module": "Tool"
+          },
+          "caption_extraction": "Further, Perspective Generator generates diverse perspectives using the entities and their attributes, focusing on general and specific views, while resolving the ambiguities in meaning to ensure clarity and returns refined perspectives, as shown in Fig. 5.",
+          "children": [],
+          "box": [
+            0.6193863458853767,
+            0.08974201913441583,
+            0.7942139320922731,
+            0.8622235600653947
+          ]
+        },
+        {
+          "id": "TB7",
+          "father_id": "G4",
+          "type": "text_block",
+          "object": "Perspective Generator",
+          "image_desc": "容器顶部标题文字：Perspective Generator。",
+          "entities": {
+            "Perspective Generator": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.6586474726788556,
+            0.11946936899054834,
+            0.7519909718762876,
+            0.2463409580756207
+          ]
+        },
+        {
+          "id": "G10",
+          "father_id": "G4",
+          "type": "group",
+          "image_desc": "上部子模块：灰色圆角矩形盒与其内部文字组成的单元。",
+          "ocr_list": [
+            "Entity-Attribute Fusion"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "Entity-Attribute Fusion": "Tool"
+          },
+          "entities": {
+            "Entity-Attribute Fusion": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "LA8",
+              "father_id": "G10",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "浅灰色圆角矩形小盒（无图标）。",
+              "entities": {
+                "Entity-Attribute Fusion": "Tool"
+              },
+              "caption_extraction": "Further, Perspective Generator generates diverse perspectives using the entities and their attributes, focusing on general and specific views, while resolving the ambiguities in meaning to ensure clarity and returns refined perspectives, as shown in Fig. 5.",
+              "children": [],
+              "box": [
+                0.6311449665750317,
+                0.2732272164389764,
+                0.7811449665750316,
+                0.5149119405463414
+              ]
+            },
+            {
+              "id": "TB8",
+              "father_id": "G10",
+              "type": "text_block",
+              "object": "Entity-Attribute Fusion",
+              "image_desc": "盒内文字：Entity-Attribute Fusion。",
+              "entities": {
+                "Entity-Attribute Fusion": "Tool"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.6562219639244041,
+                0.3389460945122175,
+                0.7569032551674931,
+                0.4518690479632608
+              ]
+            }
+          ],
+          "box": [
+            0.6301489824910975,
+            0.2687014008388345,
+            0.7826314090145936,
+            0.5193412249099326
+          ]
+        },
+        {
+          "id": "G11",
+          "father_id": "G4",
+          "type": "group",
+          "image_desc": "下部子模块：灰色圆角矩形盒与其内部文字组成的单元。",
+          "ocr_list": [
+            "Semantic Disambiguation Module"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "Semantic Disambiguation Module": "Tool"
+          },
+          "entities": {
+            "Semantic Disambiguation Module": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "LA9",
+              "father_id": "G11",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "浅灰色圆角矩形小盒（无图标）。",
+              "entities": {
+                "Semantic Disambiguation Module": "Tool"
+              },
+              "caption_extraction": "Further, Perspective Generator generates diverse perspectives using the entities and their attributes, focusing on general and specific views, while resolving the ambiguities in meaning to ensure clarity and returns refined perspectives, as shown in Fig. 5.",
+              "children": [],
+              "box": [
+                0.6311449665750327,
+                0.548858568727184,
+                0.7837311734715842,
+                0.8168543786849773
+              ]
+            },
+            {
+              "id": "TB9",
+              "father_id": "G11",
+              "type": "text_block",
+              "object": "Semantic Disambiguation Module",
+              "image_desc": "盒内文字：Semantic Disambiguation Module。",
+              "entities": {
+                "Semantic Disambiguation Module": "Tool"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.6536893230752191,
+                0.5989743178170146,
+                0.7613515310295625,
+                0.7700561797752812
+              ]
+            }
+          ],
+          "box": [
+            0.6294961655074023,
+            0.543210272873194,
+            0.785381665774925,
+            0.8230818619582658
+          ]
+        }
+      ],
+      "box": [
+        0.6178999034458154,
+        0.0848385503709657,
+        0.7960719851417256,
+        0.8680132871921998
+      ]
+    },
+    {
+      "id": "G5",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "最右输出单元：灰色圆角矩形与其文字构成的稳定单元“Perspectives Attributes”。",
+      "ocr_list": [
+        "Perspectives Attributes"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Perspectives Attributes": "Material"
+      },
+      "entities": {
+        "Perspectives Attributes": "Material"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA10",
+          "father_id": "G5",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "浅灰色圆角矩形小盒，独立位于最右侧。",
+          "entities": {
+            "Perspectives Attributes": "Material"
+          },
+          "caption_extraction": "Further, Perspective Generator generates diverse perspectives using the entities and their attributes, focusing on general and specific views, while resolving the ambiguities in meaning to ensure clarity and returns refined perspectives, as shown in Fig. 5.",
+          "children": [],
+          "box": [
+            0.8421175193569611,
+            0.3555836442958182,
+            0.9750485538397189,
+            0.6625300973408265
+          ]
+        },
+        {
+          "id": "TB10",
+          "father_id": "G5",
+          "type": "text_block",
+          "object": "Perspectives Attributes",
+          "image_desc": "盒内文字：Perspectives Attributes。",
+          "entities": {
+            "Perspectives Attributes": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.8642520986697655,
+            0.44805136436597087,
+            0.9540097230678395,
+            0.5639486356340285
+          ]
+        }
+      ],
+      "box": [
+        0.8407375043779518,
+        0.35172396128962974,
+        0.9771058037059601,
+        0.6669765921045135
+      ]
+    },
+    {
+      "id": "CR0",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "蓝色右向箭头，从左侧“Input Image”（G1）指向“Prompt Extraction Unit”（G2），表示输入图像流入提示提取单元。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.1474991543821456,
+        0.42084537323346183,
+        0.1842232923131801,
+        0.563120205966349
+      ]
+    },
+    {
+      "id": "CR1",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "蓝色右向箭头，从“Prompt Extraction Unit”（G2）指向“Analysis Unit”（G3），表示处理结果传递到分析单元。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.3653568753344033,
+        0.4180728565067505,
+        0.4024676912480094,
+        0.5539271434932492
+      ]
+    },
+    {
+      "id": "CR2",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "蓝色右向箭头，从“Analysis Unit”（G3）指向“Perspective Generator”（G4），表示分析输出传入生成模块。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.5847047225450951,
+        0.42394836879971576,
+        0.6202102482734022,
+        0.5438478226567925
+      ]
+    },
+    {
+      "id": "CR3",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "蓝色右向箭头，从“Perspective Generator”（G4）指向最右“Perspectives Attributes”（G5），表示最终生成的属性输出。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.798248082753701,
+        0.3994761918530438,
+        0.8342440668376356,
+        0.5367425528030402
+      ]
+    }
+  ],
+  "context": "Prompt position is identified in the visual content using prompt extraction unit, where in the prompt position is determined basis the location of the prompt in the visual content or in some cases the prompt can be explicitly given by the user. Prompt Extraction Unit extracts the text from the visual content, firstly, it does pre-processing to enhance the image for better text recognition, and then it runs tesseract open source optimal character recognition (OCR) engine to extract the text. Analysis Unit, firstly, identifies the real time entities from the text, organizing entities into broader categories, e.g. General Entities, Specific Entities and Contextual Entities. It then, extract nouns and adjectives from the text to understand the subject and its descriptors. Further, Perspective Generator generates diverse perspectives using the entities and their attributes, focusing on general and specific views, while resolving the ambiguities in meaning to ensure clarity and returns refined perspectives, as shown in Fig. 5. Fig. 5.Prompt extraction and analysis engine flow",
+  "Chinese_context": "使用提示提取单元[Prompt Extraction Unit]在视觉内容[visual content]中识别提示位置[prompt position]，其中提示位置[prompt position]基于提示在视觉内容[visual content]中的位置确定，或者在某些情况下提示可以由用户显式提供。提示提取单元[Prompt Extraction Unit]从视觉内容[visual content]中提取文本，首先对图像进行预处理以增强图像以便更好地识别文本，然后运行 tesseract open source optimal character recognition (OCR) engine 来提取文本。分析单元[Analysis Unit]首先从文本中识别实时实体[real time entities]，将实体组织为更广泛的类别，例如通用实体[General Entities]、特定实体[Specific Entities]和上下文实体[Contextual Entities]。然后从文本中提取名词和形容词以理解主体及其描述符。 此外，视角生成器[Perspective Generator]利用实体及其属性生成多样化的视角，侧重于通用和特定视图，同时消解意义上的歧义以确保清晰，并返回精炼的视角，如图5[Fig. 5]所示。图5。提示提取与分析引擎流程[Prompt extraction and analysis engine flow]",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

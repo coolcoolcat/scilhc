@@ -1,0 +1,241 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；水平流程示意：从左到右为三个圆角矩形模块（灰、白、黄）；右侧是“User”文字与其下方“Domain specific answer”说明；底部偏左的黄底数据块上箭头连向中间步骤；多条黑色箭头/弧线指示流程与交互。",
+  "ocr_list": [
+    "Pre-trained LLM (trained on large dataset)",
+    "Fine-tuning (updating model weights)",
+    "Fine-tuned LLM (domain/task specific)",
+    "Domain Specific data (small compared to pretraining)",
+    "User",
+    "Domain specific answer"
+  ],
+  "ocr_relation_list": [],
+  "entity_list": {
+    "the workflow for fine-tuning an LLM": "Method",
+    "Pre-trained LLM": "Tool",
+    "Fine-tuning": "Method",
+    "Fine-tuned LLM": "Tool",
+    "Domain Specific data": "Dataset",
+    "User": "Tool",
+    "Domain specific answer": "Material"
+  },
+  "entities": {
+    "the workflow for fine-tuning an LLM": "Method"
+  },
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "TB0",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Pre-trained LLM (trained on large dataset)",
+      "image_desc": "左侧灰色圆角矩形内黑字：Pre-trained LLM (trained on large dataset)。",
+      "entities": {
+        "Pre-trained LLM": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.026176175644911228,
+        0.0762249705535925,
+        0.23119850835905512,
+        0.4325153965698942
+      ]
+    },
+    {
+      "id": "TB1",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Fine-tuning (updating model weights)",
+      "image_desc": "中部白色圆角矩形内黑字：Fine-tunning (updating model weights)。",
+      "entities": {
+        "Fine-tuning": "Method"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.2828883364292799,
+        0.0762249705535925,
+        0.4888883364292798,
+        0.4301596839668319
+      ]
+    },
+    {
+      "id": "TB2",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Fine-tuned LLM (domain/task specific)",
+      "image_desc": "右侧黄色圆角矩形内黑字：Fine-tuned LLM (domain/task specific)。",
+      "entities": {
+        "Fine-tuned LLM": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.5401339962848642,
+        0.07569140164899883,
+        0.7461339962848642,
+        0.4321324585986718
+      ]
+    },
+    {
+      "id": "TB3",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Domain Specific data (small compared to pretraining)",
+      "image_desc": "中下方黄色圆角矩形内黑字：Domain Secific data (small compared to pretraining)。",
+      "entities": {
+        "Domain Specific data": "Dataset"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.2822157655663483,
+        0.5852201096134704,
+        0.489089477142773,
+        0.9439130117584545
+      ]
+    },
+    {
+      "id": "TB4",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "User",
+      "image_desc": "右上方黑色文字：User。",
+      "entities": {
+        "User": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.8391570042860369,
+        0.09418201510450201,
+        0.9095572713304976,
+        0.1571496174336757
+      ]
+    },
+    {
+      "id": "TB5",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Domain specific answer",
+      "image_desc": "User 下方小号黑字：Domain specific answer。",
+      "entities": {
+        "Domain specific answer": "Material"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7675803047721235,
+        0.2500362441988972,
+        0.9819131552116639,
+        0.29760070671378064
+      ]
+    },
+    {
+      "id": "CR0",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "黑色右向箭头，从左侧“Pre-trained LLM”（TB0）指向中部“Fine-tunning”（TB1），表示流程推进。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.2260930927083846,
+        0.22809251195492064,
+        0.2852655065014883,
+        0.2774863541820313
+      ]
+    },
+    {
+      "id": "CR1",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "黑色右向箭头，从“Fine-tunning”（TB1）指向“Fine-tuned LLM”（TB2），表示微调后得到特定模型。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.4844888336429277,
+        0.22886020491706913,
+        0.5436612474360313,
+        0.280911021613984
+      ]
+    },
+    {
+      "id": "CR2",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "黑色上向箭头，从下方“Domain Secific data”（TB3）指向“Fine-tunning”（TB1），表示用领域数据进行微调。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.3751193028570309,
+        0.42864764267990074,
+        0.39511930285703095,
+        0.5966524658527464
+      ]
+    },
+    {
+      "id": "CR3",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "黑色左向箭头，从右侧“User”（TB4）指向“Fine-tuned LLM”（TB2），表示用户请求输入到模型。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7447613942859387,
+        0.10147174323247155,
+        0.844002773596283,
+        0.16013780493846066
+      ]
+    },
+    {
+      "id": "CR4",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Fine-tuned LLM”（TB2）右侧引出的弧形大括号样连接线，连接到右侧下方“Domain specific answer”（TB5），表示模型产出的答案类型。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7416420914289078,
+        0.37064764267990075,
+        0.8786420914289078,
+        0.4006476426799008
+      ]
+    },
+    {
+      "id": "CR5",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "黑色上向箭头，从“Domain specific answer”（TB5）指向上方“User”（TB4），表示答案返回给用户。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.8640675271432621,
+        0.18030566576447976,
+        0.884067527143262,
+        0.2393070978550166
+      ]
+    }
+  ],
+  "context": "In Fig. 1, you can see an overview of the workflow for fine-tuning an LLM. Fig. 1. Workflow overview for LLM fine-tuning",
+  "Chinese_context": "在图1中，您可以看到用于微调[fine-tuning]大型语言模型[LLM]的工作流程概览。图1。用于大型语言模型[LLM]微调[fine-tuning]的工作流程概览。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

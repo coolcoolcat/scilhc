@@ -1,0 +1,795 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；左侧黄色描边区域“(a) Generate control conditions”与右侧淡粉色描边区域“(b) Image synthesis”并列布局。上排从左到右：来源照片、粉色圆角小模块“DPT”、灰度深度图；下排左侧文字引号到中部“LLM Rewrite”圆角框再到右侧改写后的引号文本；右侧区域包含顶部“ControlNet”由多片竖向条形构成的示意块与底部“SDXL”由倾斜梯形片组成的示意块，以及最右侧合成图片。多条黑色箭头连接各模块与文本，表示数据与条件传递。",
+  "ocr_list": [
+    "Source Image",
+    "DPT",
+    "Depth Map",
+    "A photo of a dog sitting on the pavement.",
+    "LLM Rewrite",
+    "Prompt: You are now a text restructuring expert. Please analyze the input text, identify all the entities within it, and random replace some entities' categories and attributes without altering the relationships between the entities.",
+    "A photo of a cat sitting on the pavement.",
+    "(a) Generate control conditions",
+    "ControlNet",
+    "SDXL",
+    "Synthesis Image",
+    "(b) Image synthesis"
+  ],
+  "ocr_relation_list": [],
+  "entity_list": {
+    "Data synthesis pipeline": "Method",
+    "(a) Generate control conditions": "Method",
+    "Source Image": "Material",
+    "source image": "Material",
+    "DPT": "Tool",
+    "Depth Map": "Material",
+    "depth map": "Material",
+    "dog": "Material",
+    "LLM Rewrite": "Tool",
+    "cat": "Material",
+    "(b) Image synthesis": "Method",
+    "ControlNet": "Tool",
+    "SDXL": "Tool",
+    "Synthesis Image": "Material"
+  },
+  "entities": {
+    "Data synthesis pipeline": "Method"
+  },
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "左侧黄色描边的大区：(a) Generate control conditions。包含上排的“Source Image”照片、居中粉色圆角小框“DPT”、右侧“Depth Map”灰度图；下排为文本改写流程：左侧引号文本→中部圆角边框“LLM Rewrite”与提示语→右侧引号文本。",
+      "ocr_list": [
+        "Source Image",
+        "DPT",
+        "Depth Map",
+        "A photo of a dog sitting on the pavement.",
+        "LLM Rewrite",
+        "Prompt: You are now a text restructuring expert. Please analyze the input text, identify all the entities within it, and random replace some entities' categories and attributes without altering the relationships between the entities.",
+        "A photo of a cat sitting on the pavement.",
+        "(a) Generate control conditions"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "(a) Generate control conditions": "Method",
+        "Source Image": "Material",
+        "source image": "Material",
+        "DPT": "Tool",
+        "Depth Map": "Material",
+        "depth map": "Material",
+        "dog": "Material",
+        "LLM Rewrite": "Tool",
+        "cat": "Material"
+      },
+      "entities": {
+        "(a) Generate control conditions": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "G3",
+          "father_id": "G1",
+          "type": "group",
+          "image_desc": "左上角“Source Image”模块：实拍街道上躺着的狗的照片配标题文字。",
+          "ocr_list": [
+            "Source Image"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "Source Image": "Material",
+            "source image": "Material"
+          },
+          "entities": {
+            "Source Image": "Material"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "SI0",
+              "father_id": "G3",
+              "type": "blobs",
+              "subtype": "image",
+              "image_desc": "自然照片：城市街道斜向透视，前景为浅色狗躺在路面上，背景街景有行人与建筑。",
+              "entities": {
+                "source image": "Material"
+              },
+              "caption_extraction": "(a) Given a source image with a caption description, the depth map is first extracted using DPT to capture the main structural information.",
+              "children": [],
+              "box": [
+                0.039271048531363616,
+                0.14657062397133053,
+                0.17658633822911957,
+                0.4303437202723992
+              ]
+            },
+            {
+              "id": "TB0",
+              "father_id": "G3",
+              "type": "text_block",
+              "object": "Source Image",
+              "image_desc": "上方黑色小标题文字：Source Image。",
+              "entities": {
+                "Source Image": "Material"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.06400013133256788,
+                0.09333945711423951,
+                0.1534828899532575,
+                0.1273697270471463
+              ]
+            }
+          ],
+          "box": [
+            0.03712823829299495,
+            0.08859663074607788,
+            0.17924144497662858,
+            0.4349765702464776
+          ]
+        },
+        {
+          "id": "G4",
+          "father_id": "G1",
+          "type": "group",
+          "image_desc": "中上方“DPT”小模块：粉色圆角矩形示意块与其标签文字组合。",
+          "ocr_list": [
+            "DPT"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "DPT": "Tool"
+          },
+          "entities": {
+            "DPT": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "LA0",
+              "father_id": "G4",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "粉色圆角矩形块，表示深度估计模型组件。",
+              "entities": {
+                "DPT": "Tool"
+              },
+              "caption_extraction": "(a) Given a source image with a caption description, the depth map is first extracted using DPT to capture the main structural information.",
+              "children": [],
+              "box": [
+                0.22324144497662882,
+                0.2542034739454097,
+                0.28505920710946975,
+                0.3216476426799009
+              ]
+            },
+            {
+              "id": "TB1",
+              "father_id": "G4",
+              "type": "text_block",
+              "object": "DPT",
+              "image_desc": "矩形上方黑色标签文字：DPT。",
+              "entities": {
+                "DPT": "Tool"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.23824144497662877,
+                0.2051827319444934,
+                0.2732414449766288,
+                0.23740694789081895
+              ]
+            }
+          ],
+          "box": [
+            0.2207341590039417,
+            0.2016269006789846,
+            0.2875763171562116,
+            0.3249835211572433
+          ]
+        },
+        {
+          "id": "CR0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从左侧“Source Image”（G3）指向中部“DPT”（G4）的黑色水平箭头，表示由图像送入深度估计。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.17421685195834763,
+            0.2799255583126549,
+            0.22549271402731316,
+            0.29714977425898054
+          ]
+        },
+        {
+          "id": "G5",
+          "father_id": "G1",
+          "type": "group",
+          "image_desc": "右上角“Depth Map”模块：灰度深度图配标题文字。",
+          "ocr_list": [
+            "Depth Map"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "Depth Map": "Material",
+            "depth map": "Material"
+          },
+          "entities": {
+            "Depth Map": "Material"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "SI1",
+              "father_id": "G5",
+              "type": "blobs",
+              "subtype": "image",
+              "image_desc": "灰度深度图像：前景狗轮廓较亮，背景街道由黑到灰的渐变。",
+              "entities": {
+                "depth map": "Material"
+              },
+              "caption_extraction": "(a) Given a source image with a caption description, the depth map is first extracted using DPT to capture the main structural information.",
+              "children": [],
+              "box": [
+                0.3304236828437877,
+                0.1446545935906664,
+                0.46838920008516716,
+                0.4291030254833171
+              ]
+            },
+            {
+              "id": "TB2",
+              "father_id": "G5",
+              "type": "text_block",
+              "object": "Depth Map",
+              "image_desc": "上方黑色小标题文字：Depth Map。",
+              "entities": {
+                "Depth Map": "Material"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.36139414495533695,
+                0.09029270833857624,
+                0.43415276564499206,
+                0.12793508624464578
+              ]
+            }
+          ],
+          "box": [
+            0.3279311001490424,
+            0.08463911636358148,
+            0.4707881585781059,
+            0.4335159226692304
+          ]
+        },
+        {
+          "id": "CR1",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“DPT”（G4）指向右侧“Depth Map”（G5）的黑色水平箭头，表示输出深度图。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.2831872484036129,
+            0.27594203715541155,
+            0.33353207598981993,
+            0.30039046904806255
+          ]
+        },
+        {
+          "id": "G6",
+          "father_id": "G1",
+          "type": "group",
+          "image_desc": "下排文本改写流程组合：左侧原始描述引号文本、居中圆角框“LLM Rewrite”与提示语、右侧改写后引号文本形成稳定单元。",
+          "ocr_list": [
+            "A photo of a dog sitting on the pavement.",
+            "LLM Rewrite",
+            "Prompt: You are now a text restructuring expert. Please analyze the input text, identify all the entities within it, and random replace some entities' categories and attributes without altering the relationships between the entities.",
+            "A photo of a cat sitting on the pavement."
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "dog": "Material",
+            "LLM Rewrite": "Tool",
+            "cat": "Material"
+          },
+          "entities": {},
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "TB3",
+              "father_id": "G6",
+              "type": "text_block",
+              "object": "A photo of a dog sitting on the pavement.",
+              "image_desc": "左侧引号文本：“A photo of a dog sitting on the pavement.”。",
+              "entities": {
+                "dog": "Material"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.02530065208609844,
+                0.622555831265509,
+                0.13409375553437433,
+                0.762555831265509
+              ]
+            },
+            {
+              "id": "CR3",
+              "father_id": "G6",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "从左下引号文本“dog”描述（TB3）指向中部“LLM Rewrite”模块（G7）的黑色水平箭头，表示文本输入到改写组件。",
+              "entities": [],
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.12994593475955196,
+                0.6791376693057642,
+                0.16666512782041662,
+                0.704167939238671
+              ]
+            },
+            {
+              "id": "G7",
+              "father_id": "G6",
+              "type": "group",
+              "image_desc": "中部圆角黑边框模块“LLM Rewrite”：左侧旋涡样图标，顶部标题文字，下方多行提示语文本。",
+              "ocr_list": [
+                "LLM Rewrite",
+                "Prompt: You are now a text restructuring expert. Please analyze the input text, identify all the entities within it, and random replace some entities' categories and attributes without altering the relationships between the entities."
+              ],
+              "ocr_relation_list": [],
+              "entity_list": {
+                "LLM Rewrite": "Tool"
+              },
+              "entities": {
+                "LLM Rewrite": "Tool"
+              },
+              "caption_extraction": "",
+              "children": [
+                {
+                  "id": "LA1",
+                  "father_id": "G7",
+                  "type": "blobs",
+                  "subtype": "illustration",
+                  "image_desc": "黑色旋涡/花形徽记图样，位于圆角框左侧，作为LLM标识示意。",
+                  "entities": {
+                    "LLM Rewrite": "Tool"
+                  },
+                  "caption_extraction": "Subsequently, the LLM is used to modify the attributes of the main objects in the caption to change the semantic information.",
+                  "children": [],
+                  "box": [
+                    0.1738227726692946,
+                    0.5262779156327542,
+                    0.21037449680722564,
+                    0.5998900236059168
+                  ]
+                },
+                {
+                  "id": "TB5",
+                  "father_id": "G7",
+                  "type": "text_block",
+                  "object": "LLM Rewrite",
+                  "image_desc": "框内标题文字：LLM Rewrite。",
+                  "entities": {
+                    "LLM Rewrite": "Tool"
+                  },
+                  "caption_extraction": "",
+                  "children": [],
+                  "box": [
+                    0.2138867933163662,
+                    0.540775784053675,
+                    0.300783345040504,
+                    0.581612107973163
+                  ]
+                },
+                {
+                  "id": "TB6",
+                  "father_id": "G7",
+                  "type": "text_block",
+                  "object": "Prompt: You are now a text restructuring expert. Please analyze the input text, identify all the entities within it, and random replace some entities' categories and attributes without altering the relationships between the entities.",
+                  "image_desc": "框内多行提示语文本：Prompt: You are now a text restructuring expert. Please analyze the input text, identify all the entities within it, and random replace some entities' categories and attributes without altering the relationships between the entities.",
+                  "entities": {},
+                  "caption_extraction": "",
+                  "children": [],
+                  "box": [
+                    0.16916265538533187,
+                    0.6087593052109175,
+                    0.35147293454663403,
+                    0.8314130079172932
+                  ]
+                }
+              ],
+              "box": [
+                0.16200501053645378,
+                0.5075186104218362,
+                0.3614040346956766,
+                0.8751116625310168
+              ]
+            },
+            {
+              "id": "CR4",
+              "father_id": "G6",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "从“LLM Rewrite”（G7）指向右侧引号文本“cat”描述（TB4）的黑色水平箭头，表示改写输出文本。",
+              "entities": [],
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.35665029320990727,
+                0.6778969745166828,
+                0.3833744311409418,
+                0.7029272444495899
+              ]
+            },
+            {
+              "id": "TB4",
+              "father_id": "G6",
+              "type": "text_block",
+              "object": "A photo of a cat sitting on the pavement.",
+              "image_desc": "右侧引号文本：“A photo of a cat sitting on the pavement.”（其中“cat”为红色强调）。",
+              "entities": {
+                "cat": "Material"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.3829310344827586,
+                0.6237965260545911,
+                0.49181776213284073,
+                0.763796526054591
+              ]
+            }
+          ],
+          "box": [
+            0.022458296934976443,
+            0.5035610960393382,
+            0.4942167206257797,
+            0.8792891297016772
+          ]
+        },
+        {
+          "id": "TB10",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "(a) Generate control conditions",
+          "image_desc": "底部居中黑色小标题： (a) Generate control conditions。",
+          "entities": {
+            "(a) Generate control conditions": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.1367587520222231,
+            0.9297307214149455,
+            0.37257137228604226,
+            0.9753098717025956
+          ]
+        }
+      ],
+      "box": [
+        0.011694731375151477,
+        0.028573200992555805,
+        0.5157585550233719,
+        0.9798544888991783
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右侧淡粉色描边的大区：(b) Image synthesis。顶部为“ControlNet”竖条片状示意块群，底部为“SDXL”倾斜梯形片示意块，右侧为最终“Synthesis Image”照片与标题文字。",
+      "ocr_list": [
+        "ControlNet",
+        "SDXL",
+        "Synthesis Image",
+        "(b) Image synthesis"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "(b) Image synthesis": "Method",
+        "ControlNet": "Tool",
+        "SDXL": "Tool",
+        "Synthesis Image": "Material"
+      },
+      "entities": {
+        "(b) Image synthesis": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "G8",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "顶部“ControlNet”模块：多片竖向蓝绿色条形片，上缘以细线连接表示并行分支，配右上方标签文字。",
+          "ocr_list": [
+            "ControlNet"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "ControlNet": "Tool"
+          },
+          "entities": {
+            "ControlNet": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "LA2",
+              "father_id": "G8",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "并列的竖向条形几何片（蓝绿色系），顶部以多条细线汇连，表示控制条件特征块。",
+              "entities": {
+                "ControlNet": "Tool"
+              },
+              "caption_extraction": "(b) The text and image condition are then input into SDXL and ControlNet respectively, generating images with high structural similarity but low semantic similarity to the source image.",
+              "children": [],
+              "box": [
+                0.5550787895912979,
+                0.12806849239225085,
+                0.6833398170497537,
+                0.4466588567488261
+              ]
+            },
+            {
+              "id": "TB7",
+              "father_id": "G8",
+              "type": "text_block",
+              "object": "ControlNet",
+              "image_desc": "右上角黑色标签文字：ControlNet。",
+              "entities": {
+                "ControlNet": "Tool"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.8229407928905307,
+                0.2651359831688301,
+                0.9126599202851114,
+                0.3121662531017369
+              ]
+            }
+          ],
+          "box": [
+            0.552724334929885,
+            0.1235811535189929,
+            0.9157727329710397,
+            0.4526933898398924
+          ]
+        },
+        {
+          "id": "G9",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "中下部“SDXL”模块：左侧与右侧倾斜梯形片组成的堆叠示意，配标签文字。",
+          "ocr_list": [
+            "SDXL"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "SDXL": "Tool"
+          },
+          "entities": {
+            "SDXL": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "LA3",
+              "father_id": "G9",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "成组的紫色轮廓梯形片，内部橙色条形，左侧一组、右侧单片，表示扩散模型流水线结构。",
+              "entities": {
+                "SDXL": "Tool"
+              },
+              "caption_extraction": "(b) The text and image condition are then input into SDXL and ControlNet respectively, generating images with high structural similarity but low semantic similarity to the source image.",
+              "children": [],
+              "box": [
+                0.5550738447211268,
+                0.5299999999999999,
+                0.8169703964452646,
+                0.8535393524227523
+              ]
+            },
+            {
+              "id": "TB8",
+              "father_id": "G9",
+              "type": "text_block",
+              "object": "SDXL",
+              "image_desc": "左下黑色标签文字：SDXL。",
+              "entities": {
+                "SDXL": "Tool"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.6620689655172413,
+                0.8340181649796913,
+                0.7167289514686356,
+                0.8726302729528542
+              ]
+            }
+          ],
+          "box": [
+            0.5534433309918994,
+            0.5264978684209191,
+            0.8188570584290635,
+            0.8798544888991773
+          ]
+        },
+        {
+          "id": "CR6",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从顶部“ControlNet”（G8）下行到“SDXL”（G9）右侧梯形片的一组并行黑色垂直箭头，表示控制特征注入到生成管线。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.5756896551724131,
+            0.11365411039918634,
+            0.7974728032140656,
+            0.6243701901056475
+          ]
+        },
+        {
+          "id": "G10",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "右侧“Synthesis Image”模块：最终合成的猫在路面上的照片与标题文字组合。",
+          "ocr_list": [
+            "Synthesis Image"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "Synthesis Image": "Material"
+          },
+          "entities": {
+            "Synthesis Image": "Material"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "SI2",
+              "father_id": "G10",
+              "type": "blobs",
+              "subtype": "image",
+              "image_desc": "自然照片：街道浅景深，前景为躺在路面上的猫，画面右侧近景路面纹理清晰。",
+              "entities": {
+                "Synthesis Image": "Material"
+              },
+              "caption_extraction": "(b) The text and image condition are then input into SDXL and ControlNet respectively, generating images with high structural similarity but low semantic similarity to the source image.",
+              "children": [],
+              "box": [
+                0.8440096927414875,
+                0.5495255613326017,
+                0.9806550410812244,
+                0.8339739932252523
+              ]
+            },
+            {
+              "id": "TB9",
+              "father_id": "G10",
+              "type": "text_block",
+              "object": "Synthesis Image",
+              "image_desc": "右上角黑色小标题文字：Synthesis Image。",
+              "entities": {
+                "Synthesis Image": "Material"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.8624236828437883,
+                0.4925818380402554,
+                0.9642460615153794,
+                0.5266121079731623
+              ]
+            }
+          ],
+          "box": [
+            0.8419605067049258,
+            0.48890481631173904,
+            0.9825417030650236,
+            0.8394293760286687
+          ]
+        },
+        {
+          "id": "CR7",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“SDXL”（G9）指向右侧“Synthesis Image”（G10）的黑色水平箭头，表示合成结果输出。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.8121230307576892,
+            0.679137669305764,
+            0.84815751351631,
+            0.7041679392386708
+          ]
+        },
+        {
+          "id": "TB11",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "(b) Image synthesis",
+          "image_desc": "底部居中黑色小标题： (b) Image synthesis。",
+          "entities": {
+            "(b) Image synthesis": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.6648521792251776,
+            0.9332960806124456,
+            0.8164875064920074,
+            0.9759384585185147
+          ]
+        }
+      ],
+      "box": [
+        0.5243152896977561,
+        0.03797062095138384,
+        0.9901230307576898,
+        0.9829012376748416
+      ]
+    },
+    {
+      "id": "CR2",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从左区“Depth Map”（G5）跨区指向右区顶部“ControlNet”（G8）的黑色水平箭头，表示以深度条件驱动控制网络。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.4639310344827581,
+        0.26596973006709274,
+        0.561241379310345,
+        0.2886121079731625
+      ]
+    },
+    {
+      "id": "CR5",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从右侧改写后引号文本（TB4）指向“SDXL”模块（G9）的黑色水平箭头，表示文本条件输入扩散模型。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.48999999999999966,
+        0.6724788125569382,
+        0.5606896551724138,
+        0.6993151364764265
+      ]
+    }
+  ],
+  "context": "Due to the current lack of research on learning image structural information, there is a shortage of relevant training data and corresponding benchmarks. To address this issue, we propose a novel data synthesis pipeline to generate image pairs that have high structural similarity but low semantic similarity, as illustrated in Fig. 2. Base on this, we train a image structural representation extractor. Fig. 2. Data synthesis pipeline. (a) Given a source image with a caption description, the depth map is first extracted using DPT to capture the main structural information. Subsequently, the LLM is used to modify the attributes of the main objects in the caption to change the semantic information. (b) The text and image condition are then input into SDXL and ControlNet respectively, generating images with high structural similarity but low semantic similarity to the source image. SIA Dataset is constructed using a synthetic approach. Initially, 2,000 art images of various styles are randomly selected from WikiArt. Subsequently, we employ the data synthesis pipeline in Fig. 2 to generate infringing images. Since determining structural infringement ultimately requires subjective human evaluation, each pair of data is manually rated on a scale of 1 to 5, with higher scores indicating a greater degree of infringement. Pairs with average scores greater than 4 are retained, resulting in a testset of 513 pairs.",
+  "Chinese_context": "由于当前在学习图像结构信息方面的研究不足，相关的训练数据和相应的基准缺乏。为了解决这一问题，我们提出了一种新颖的数据合成流程[Data synthesis pipeline]，用于生成在结构上高度相似但语义上低相似的图像对，如图2[Fig. 2]所示。在此基础上，我们训练了一个图像结构表示提取器[image structural representation extractor]。图2[Fig. 2]。数据合成流程[Data synthesis pipeline]。(a) 给定带有标题描述的源图像，首先使用 DPT[DPT] 提取深度图以捕获主要结构信息。随后，使用 LLM[LLM] 修改标题中主要物体的属性以改变语义信息。(b) 然后将文本和图像条件分别输入 SDXL[SDXL] 和 ControlNet[ControlNet]，生成在结构上与源图像高度相似但在语义上低相似的图像。SIA 数据集[SIA Dataset] 是通过合成方法构建的。首先，从 WikiArt[WikiArt] 中随机选择 2,000 张各种风格的艺术图像。随后，我们使用图2[Fig. 2] 中的数据合成流程[Data synthesis pipeline]生成侵权图像。由于确定结构性侵权最终需要主观的人为评估，每一对数据都以 1 到 5 的等级进行人工评分，分数越高表示侵权程度越大。保留平均分大于 4 的对，最终得到包含 513 对的测试集[testset]。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

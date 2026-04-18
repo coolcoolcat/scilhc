@@ -1,0 +1,276 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；细灰色圆角矩形边框内，顶部居中标题“Object Analysis”。内部从左到右为三个节点框：左侧倾斜圆角四边形“RGB & Class”，中间圆角方形“Llama3”，右侧倾斜圆角四边形“Shape Color Orientation Characteristics”。两条右指向黑色箭头依次连接左→中→右形成流程。",
+  "ocr_list": [
+    "Object Analysis",
+    "RGB & Class",
+    "Llama3",
+    "Shape Color Orientation Characteristics"
+  ],
+  "ocr_relation_list": [],
+  "entity_list": {
+    "Object Analysis": "Method",
+    "RGB & Class": "Material",
+    "Llama3": "Tool",
+    "Shape Color Orientation Characteristics": "Indicator",
+    "Shape": "Indicator",
+    "Color": "Indicator",
+    "Orientation": "Indicator",
+    "Characteristics": "Indicator"
+  },
+  "entities": {
+    "Object Analysis": "Method"
+  },
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "TB0",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Object Analysis",
+      "image_desc": "顶部居中黑色文字：Object Analysis。",
+      "entities": {
+        "Object Analysis": "Method"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.4070357303008011,
+        0.16038280329799767,
+        0.5909897699891777,
+        0.2451515350491225
+      ]
+    },
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "左侧节点模块：倾斜圆角四边形描边框与内部说明文字组合，表示输入信息。",
+      "ocr_list": [
+        "RGB & Class"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "RGB & Class": "Material"
+      },
+      "entities": {
+        "RGB & Class": "Material"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "浅灰色描边的倾斜圆角四边形节点框，内部承载文字；与下方文字为同一单元。",
+          "caption_extraction": "The process begins with an image and class name.",
+          "entities": {
+            "RGB & Class": "Material"
+          },
+          "children": [],
+          "box": [
+            0.09904596031162373,
+            0.36364637910726527,
+            0.2759268426090806,
+            0.7932136974308278
+          ]
+        },
+        {
+          "id": "TB1",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "RGB & Class",
+          "image_desc": "节点框内黑色分行文字：RGB & Class。",
+          "entities": {
+            "RGB & Class": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.14782903332283912,
+            0.43826855123674846,
+            0.22467543286167532,
+            0.6886643109540624
+          ]
+        }
+      ],
+      "box": [
+        0.09703153842712367,
+        0.35680212014134177,
+        0.2787109635887153,
+        0.8010731241171705
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "中部处理节点模块：圆角方形描边框与中心标题文字组合，表示模型。",
+      "ocr_list": [
+        "Llama3"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Llama3": "Tool"
+      },
+      "entities": {
+        "Llama3": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA1",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "浅灰色描边的圆角方形节点框，内部承载文字；与下方文字为同一单元。",
+          "caption_extraction": "After that, the LLM searches the photo to find the thing the class identified.",
+          "entities": {
+            "Llama3": "Tool"
+          },
+          "children": [],
+          "box": [
+            0.4097441988051542,
+            0.3665125841084168,
+            0.5872624881528838,
+            0.7853442702480713
+          ]
+        },
+        {
+          "id": "TB2",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Llama3",
+          "image_desc": "节点框内黑色文字：Llama3。",
+          "entities": {
+            "Llama3": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.4557143070677353,
+            0.5338221436984693,
+            0.5431377314607216,
+            0.6104428739693761
+          ]
+        }
+      ],
+      "box": [
+        0.40822170734641283,
+        0.36223802999788085,
+        0.5889719401406653,
+        0.7910432616101974
+      ]
+    },
+    {
+      "id": "G3",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右侧输出节点模块：倾斜圆角四边形描边框与多行说明文字组合，表示分析结果特征。",
+      "ocr_list": [
+        "Shape Color Orientation Characteristics"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Shape Color Orientation Characteristics": "Indicator",
+        "Shape": "Indicator",
+        "Color": "Indicator",
+        "Orientation": "Indicator",
+        "Characteristics": "Indicator"
+      },
+      "entities": {
+        "Shape Color Orientation Characteristics": "Indicator"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA2",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "浅灰色描边的倾斜圆角四边形节点框，内部承载文字；与下方文字为同一单元。",
+          "caption_extraction": "The model extracts the object’s shape, color, orientation (measured in degrees from vertical), and identifying features. The method provides one-word responses for each extracted quality to maximize efficiency and clarity.",
+          "entities": {
+            "Shape": "Indicator",
+            "Color": "Indicator",
+            "Orientation": "Indicator",
+            "Characteristics": "Indicator"
+          },
+          "children": [],
+          "box": [
+            0.7220865313069998,
+            0.3690687488999893,
+            0.926336693512223,
+            0.7872430716326152
+          ]
+        },
+        {
+          "id": "TB3",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "Shape Color Orientation Characteristics",
+          "image_desc": "节点框内黑色分行文字：Shape\nColor\nOrientation\nCharacteristics。",
+          "entities": {
+            "Shape Color Orientation Characteristics": "Indicator"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.7356271770394502,
+            0.41285409023011066,
+            0.8929383702616948,
+            0.722463378146027
+          ]
+        }
+      ],
+      "box": [
+        0.720551524564168,
+        0.3646615468276851,
+        0.9278717002550524,
+        0.7915689294143653
+      ]
+    },
+    {
+      "id": "CR0",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从左侧“RGB & Class”节点模块（G1）指向中部“Llama3”节点模块（G2）的黑色水平右箭头，表示输入流向模型。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.2560068865318018,
+        0.5500000000000014,
+        0.4131981136568449,
+        0.6022745375447345
+      ]
+    },
+    {
+      "id": "CR1",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从中部“Llama3”节点模块（G2）指向右侧“Shape Color Orientation Characteristics”节点模块（G3）的黑色水平右箭头，表示模型输出到特征结果。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.5840221568109591,
+        0.552355712603062,
+        0.7406060681969105,
+        0.599289224645627
+      ]
+    }
+  ],
+  "context": "Fig. 3: Procedure of Object Analysis. 1) Object Analysis: The Object Analysis module uses a multi modal Large Language Model (LLM) Claude 3 in its implementation. Fig. 3 illustrates the working procedure. The process begins with an image and class name. After that, the LLM searches the photo to find the thing the class identified. The model extracts the object’s shape, color, orientation (measured in degrees from vertical), and identifying features. The method provides one-word responses for each extracted quality to maximize efficiency and clarity. With a larger framework, this approach automates picture and class processing. This makes the system suitable for many computer vision and image processing applications.",
+  "Chinese_context": "图3[Fig. 3]：对象分析[Object Analysis]的流程。1）对象分析[Object Analysis]：对象分析模块[Object Analysis module]在其实现中使用了多模态大型语言模型[multi modal Large Language Model] Claude 3[Claude 3]（LLM[LLM]）。图3[Fig. 3]说明了工作流程。该过程以一张图像和类别名称开始。随后，LLM[LLM]在照片中搜索以找到该类别所识别的物体。模型提取物体的形状、颜色、方向 (measured in degrees from vertical) 和识别特征。该方法针对每个提取的属性提供单词响应以最大化效率和清晰度。在更大的框架下，这种方法实现了图像与类别处理的自动化，从而使系统适用于许多计算机视觉[computer vision]和图像处理[image processing]应用。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

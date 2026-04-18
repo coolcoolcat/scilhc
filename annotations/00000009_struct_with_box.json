@@ -1,0 +1,649 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；由三列并排的圆角面板构成：左侧“Object placement image editing”含两张输入照片与红色指令文字；中部“BoxPrompter”包含四步彩色流程与黑白方块输出；右侧“Image composition”含三项输入相加、两条橙色步骤与最终合成结果。左右面板之间以浅灰色右向箭头串联。",
+  "ocr_list": [
+    "Object placement image editing",
+    "User instruction: Add the elephant to the left of the man",
+    "BoxPrompter",
+    "Typical Exemplar selection",
+    "Data Serialization",
+    "LLM",
+    "Box Refiner",
+    "Image composition",
+    "Image inversion",
+    "Composition generation"
+  ],
+  "ocr_relation_list": [],
+  "entity_list": {
+    "Inst-GEdit pipeline": "Tool",
+    "Object placement image editing": "Problem",
+    "the man": "Material",
+    "the elephant": "Material",
+    "User instruction": "Method",
+    "BoxPrompter": "Tool",
+    "Typical Exemplar selection": "Method",
+    "Data Serialization": "Method",
+    "LLM": "Tool",
+    "Box Refiner": "Tool",
+    "the desired filling box of object": "Material",
+    "Image composition": "Tool",
+    "background": "Material",
+    "reference image": "Material",
+    "Image inversion": "Method",
+    "Composition generation": "Method"
+  },
+  "entities": {
+    "Inst-GEdit pipeline": "Tool"
+  },
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "左侧白底圆角面板“Object placement image editing”模块：顶部标题文字，标题下并排两张小照片（草地坐着的人；大象），底部粉红/红色圆角背景内的用户指令文字。",
+      "ocr_list": [
+        "Object placement image editing",
+        "User instruction: Add the elephant to the left of the man"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Object placement image editing": "Problem",
+        "the man": "Material",
+        "the elephant": "Material",
+        "User instruction": "Method"
+      },
+      "entities": {
+        "Object placement image editing": "Problem"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "TB0",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "Object placement image editing",
+          "image_desc": "顶部黑色标题文字：Object placement image editing。",
+          "entities": {
+            "Object placement image editing": "Problem"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.03847978647952525,
+            0.07173354735152473,
+            0.20586392253124983,
+            0.19319817269821263
+          ]
+        },
+        {
+          "id": "SI0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "image",
+          "image_desc": "左侧小照片：绿草地与树木/灌木背景，前景有背对镜头坐在草地上的人。",
+          "entities": {
+            "the man": "Material"
+          },
+          "caption_extraction": "Our target is to place the reference image to the background with user instruction.",
+          "children": [],
+          "box": [
+            0.028121057150322877,
+            0.2176565008025682,
+            0.1481210571503228,
+            0.5014205457463883
+          ]
+        },
+        {
+          "id": "SI1",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "image",
+          "image_desc": "右侧小照片：同一户外场景中的一头站立大象。",
+          "entities": {
+            "the elephant": "Material"
+          },
+          "caption_extraction": "Our target is to place the reference image to the background with user instruction.",
+          "children": [],
+          "box": [
+            0.15243047519504294,
+            0.29765650080256817,
+            0.25328698346336204,
+            0.5014205457463883
+          ]
+        },
+        {
+          "id": "TB1",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "User instruction: Add the elephant to the left of the man",
+          "image_desc": "底部粉红/红色圆角背景中的黑色文字：User instruction: Add the elephant to the left of the man。",
+          "entities": {
+            "User instruction": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.02743510910937454,
+            0.5221589085072232,
+            0.25523772939826317,
+            0.863694594760136
+          ]
+        }
+      ],
+      "box": [
+        0.01950222106088323,
+        0.0569181380417338,
+        0.26604931128448267,
+        0.9534510433386832
+      ]
+    },
+    {
+      "id": "CR4",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从左侧“Object placement image editing”（G1）指向中部“BoxPrompter”（G2）的浅灰色右向箭头，表示输入与指令传递到处理模块。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.26628698346336194,
+        0.3915329463980882,
+        0.30035872932920216,
+        0.5105838170023901
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "中部白底圆角面板“BoxPrompter”模块：自上而下的蓝、粉、紫、绿四步流程文字，底部为黑色方块内嵌白色小方块的示意图；步骤之间以细灰色向下箭头连接。",
+      "ocr_list": [
+        "BoxPrompter",
+        "Typical Exemplar selection",
+        "Data Serialization",
+        "LLM",
+        "Box Refiner"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "BoxPrompter": "Tool",
+        "Typical Exemplar selection": "Method",
+        "Data Serialization": "Method",
+        "LLM": "Tool",
+        "Box Refiner": "Tool",
+        "the desired filling box of object": "Material"
+      },
+      "entities": {
+        "BoxPrompter": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "TB2",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "BoxPrompter",
+          "image_desc": "顶部黑色标题文字：BoxPrompter。",
+          "entities": {
+            "BoxPrompter": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.32450222106088356,
+            0.073338683788122,
+            0.45602428814709034,
+            0.13801358200800412
+          ]
+        },
+        {
+          "id": "TB3",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Typical Exemplar selection",
+          "image_desc": "蓝色条带内白字：Typical Exemplar selection。",
+          "entities": {
+            "Typical Exemplar selection": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.3098340736869609,
+            0.1406821829855538,
+            0.5606905819552799,
+            0.3054975922953452
+          ]
+        },
+        {
+          "id": "CR0",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“Typical Exemplar selection”(TB3)指向“Data Serialization”(TB4)的竖直灰色向下箭头，表示流程进展。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.3946271771352367,
+            0.2951894472006562,
+            0.43117890127316744,
+            0.3357732642030458
+          ]
+        },
+        {
+          "id": "TB4",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Data Serialization",
+          "image_desc": "粉色条带内白字：Data Serialization。",
+          "entities": {
+            "Data Serialization": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.30919004442696496,
+            0.33041947573099073,
+            0.5606905819552803,
+            0.4328410914927767
+          ]
+        },
+        {
+          "id": "CR1",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“Data Serialization”(TB4)指向“LLM”(TB5)的竖直灰色向下箭头，表示流程进展。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.3938648493141165,
+            0.4252102728731943,
+            0.43145476334213323,
+            0.4686773264751061
+          ]
+        },
+        {
+          "id": "TB5",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "LLM",
+          "image_desc": "紫色条带内白字：LLM。",
+          "entities": {
+            "LLM": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.309143491731681,
+            0.46499999999999964,
+            0.5613811639105604,
+            0.5649999999999995
+          ]
+        },
+        {
+          "id": "CR2",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“LLM”(TB5)指向“Box Refiner”(TB6)的竖直灰色向下箭头，表示流程进展。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.39403633632435353,
+            0.5573691813804171,
+            0.4305880604622847,
+            0.5987194715818511
+          ]
+        },
+        {
+          "id": "TB6",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Box Refiner",
+          "image_desc": "绿色条带内白字：Box Refiner。",
+          "entities": {
+            "Box Refiner": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.30983407368696114,
+            0.5939486356340287,
+            0.5613811639105603,
+            0.6957383627608345
+          ]
+        },
+        {
+          "id": "CR3",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“Box Refiner”(TB6)指向底部黑白方块图（SI2）的竖直灰色向下箭头，表示输出为一个方框。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.39541750023491345,
+            0.6879675268130123,
+            0.4319692243728443,
+            0.7235513438154024
+          ]
+        },
+        {
+          "id": "SI2",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "image",
+          "image_desc": "底部图形：黑色正方形内嵌较小白色正方形，作为盒/掩码示意。",
+          "entities": {
+            "the desired filling box of object": "Material"
+          },
+          "caption_extraction": "We design the BoxPrompter to predict the desired added object location. To realize the automatic object location prediction, we formulate the mask prediction task as the sequence to sequence transformation task and tackle the problem using in context learning with LLM. After the desired filling box of object is obtained, we adopt a training free diffusion model to accomplish the image composition.",
+          "children": [],
+          "box": [
+            0.36499999999999955,
+            0.7195024077046561,
+            0.45994624659375116,
+            0.9380818619582669
+          ]
+        }
+      ],
+      "box": [
+        0.2984529097764004,
+        0.05494382022471915,
+        0.5713811639105598,
+        0.9514767255216686
+      ]
+    },
+    {
+      "id": "CR8",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从中部“BoxPrompter”（G2）指向右侧“Image composition”（G3）的浅灰色右向箭头，表示生成的框与数据进入合成阶段。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.5726905819552802,
+        0.3947432192712823,
+        0.6062004090716595,
+        0.5084670536019116
+      ]
+    },
+    {
+      "id": "G3",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右侧白底圆角面板“Image composition”模块：顶部标题；其下为三项输入（背景照片、大象照片、黑白方块）以两个加号分隔；下方两条橙色步骤文字“Image inversion”“Composition generation”，最底部为合成结果照片。各步骤间以竖直灰色向下箭头连接。",
+      "ocr_list": [
+        "Image composition",
+        "Image inversion",
+        "Composition generation"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Image composition": "Tool",
+        "background": "Material",
+        "reference image": "Material",
+        "the desired filling box of object": "Material",
+        "Image inversion": "Method",
+        "Composition generation": "Method"
+      },
+      "entities": {
+        "Image composition": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "TB7",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "Image composition",
+          "image_desc": "顶部黑色标题文字：Image composition。",
+          "entities": {
+            "Image composition": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.6486188360894392,
+            0.07654895666131621,
+            0.8280774983556045,
+            0.13750195504412327
+          ]
+        },
+        {
+          "id": "G4",
+          "father_id": "G3",
+          "type": "group",
+          "image_desc": "面板上部的三项输入组合：左侧草地与坐着的人照片，中部大象照片，右侧黑白方块图，中间以加号符号分隔形成稳定单元。",
+          "ocr_list": [],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "background": "Material",
+            "reference image": "Material",
+            "the desired filling box of object": "Material"
+          },
+          "entities": [],
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "SI3",
+              "father_id": "G4",
+              "type": "blobs",
+              "subtype": "image",
+              "image_desc": "左侧输入照片：草地与树木背景，一名坐着的人在左下。",
+              "entities": {
+                "background": "Material"
+              },
+              "caption_extraction": "Our target is to place the reference image to the background with user instruction.",
+              "children": [],
+              "box": [
+                0.6187847624024789,
+                0.138892455858748,
+                0.728784762402479,
+                0.3928410914927769
+              ]
+            },
+            {
+              "id": "LA0",
+              "father_id": "G4",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "中间加号符号：灰色线条‘+’，作为输入相加的标记。",
+              "entities": [],
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.728436227684806,
+                0.2524719101123597,
+                0.7510224345813574,
+                0.31228925391570556
+              ]
+            },
+            {
+              "id": "SI4",
+              "father_id": "G4",
+              "type": "blobs",
+              "subtype": "image",
+              "image_desc": "中间输入照片：站立的大象图像。",
+              "entities": {
+                "reference image": "Material"
+              },
+              "caption_extraction": "Our target is to place the reference image to the background with user instruction.",
+              "children": [],
+              "box": [
+                0.7494642229633618,
+                0.18477326420304627,
+                0.8494642229633618,
+                0.38835271845665786
+              ]
+            },
+            {
+              "id": "LA1",
+              "father_id": "G4",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "右侧加号符号：灰色‘+’，表示继续叠加。",
+              "entities": [],
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.8501538781357757,
+                0.2525421656573142,
+                0.8723924770975218,
+                0.30426357173271984
+              ]
+            },
+            {
+              "id": "SI5",
+              "father_id": "G4",
+              "type": "blobs",
+              "subtype": "image",
+              "image_desc": "右侧输入图形：黑色正方形内嵌白色小方块（掩码/盒示意）。",
+              "entities": {
+                "the desired filling box of object": "Material"
+              },
+              "caption_extraction": "We design the BoxPrompter to predict the desired added object location. To realize the automatic object location prediction, we formulate the mask prediction task as the sequence to sequence transformation task and tackle the problem using in context learning with LLM. After the desired filling box of object is obtained, we adopt a training free diffusion model to accomplish the image composition.",
+              "children": [],
+              "box": [
+                0.8734251062904098,
+                0.13889245585874796,
+                0.9820457959455825,
+                0.3960513643659708
+              ]
+            }
+          ],
+          "box": [
+            0.6165461634407331,
+            0.13414730209391107,
+            0.9846366367564656,
+            0.40079651813080797
+          ]
+        },
+        {
+          "id": "CR5",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从输入组合（G4）指向“Image inversion”(TB8)的竖直灰色向下箭头，表示进入下一步处理。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.7810205810156252,
+            0.38346511910835773,
+            0.8284288134218749,
+            0.43309787222149493
+          ]
+        },
+        {
+          "id": "TB8",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "Image inversion",
+          "image_desc": "橙色条带中的白字：Image inversion。",
+          "entities": {
+            "Image inversion": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.6382601067602374,
+            0.42660513643659714,
+            0.9682601067602373,
+            0.5082102728731942
+          ]
+        },
+        {
+          "id": "CR6",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“Image inversion”(TB8)指向“Composition generation”(TB9)的竖直灰色向下箭头。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.7825732319364226,
+            0.5041613367624471,
+            0.8268761625010774,
+            0.5518619171653152
+          ]
+        },
+        {
+          "id": "TB9",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "Composition generation",
+          "image_desc": "橙色条带中的白字：Composition generation。",
+          "entities": {
+            "Composition generation": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.6389506887155174,
+            0.5469743178170147,
+            0.9682601067602373,
+            0.6285794542536117
+          ]
+        },
+        {
+          "id": "CR7",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“Composition generation”(TB9)指向底部合成结果图像（SI6）的竖直灰色向下箭头。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.7798109041153015,
+            0.6255537720706256,
+            0.8279143523911635,
+            0.6790208256725377
+          ]
+        },
+        {
+          "id": "SI6",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "image",
+          "image_desc": "底部结果照片：室外草地场景中，象被放置在男子左侧的合成图像。",
+          "entities": {},
+          "caption_extraction": "(b).Image composition module is responsible for blending the object to the background in a consistent and harmony manner. After the desired filling box of object is obtained, we adopt a training free diffusion model to accomplish the image composition.",
+          "children": [],
+          "box": [
+            0.7442833326166229,
+            0.6701188719532502,
+            0.8611883608943978,
+            0.9428972712680581
+          ]
+        }
+      ],
+      "box": [
+        0.6034371544676722,
+        0.058665720061794185,
+        0.9884371544676718,
+        0.9535934889221477
+      ]
+    }
+  ],
+  "father_id": "",
+  "context": "Fig. 1. Overview of the proposed Inst-GEdit pipeline. Our target is to place the reference image to the background with user instruction. The pipeline consists of two modules, (a). We design the BoxPrompter to predict the desired added object location. (b).Image composition module is responsible for blending the object to the background in a consistent and harmony manner. In this work, we propose BoxPrompter and leverage large language model (LLM) to address the instruction based object placement task and employ diffusion model to composite the image. The mask-free and training-free instruction-based object placement image editing is implemented, the framework is depicted in Fig. 1. To realize the automatic object location prediction, we formulate the mask prediction task as the sequence to sequence transformation task and tackle the problem using in context learning with LLM. To this end, we leverage three individual modules typical exemplar selection, data serialization, and box refinement to deal with task. After the desired filling box of object is obtained, we adopt a training free diffusion model to accomplish the image composition. We propose Inst-GEdit a training-free and mask-free framework for instructional object placement image editing based on LLM and diffusion model, which is depicted in Fig. 1. Our proposed method consists of two parts, BoxPrompter is responsible for desired foreground box prediction and Image Composition module takes charge of image blending. Our main contribution is to predict the filling coordinates via LLM by applying some useful methods and use diffusionbased method to accomplish seamlessly image composition, the proposed method is training free and mask free.",
+  "Chinese_context": "图1。所提出的Inst-GEdit流程概览[Inst-GEdit]。我们的目标是根据用户指令将参考图像放置到背景中。该流程由两个模块组成：(a) 我们设计了框提示器[BoxPrompter]来预测所需添加物体的位置；(b) 图像合成模块[Image composition module]负责以一致且和谐的方式将物体与背景混合。在本工作中，我们提出了框提示器[BoxPrompter]并利用大型语言模型[large language model (LLM)]来解决基于指令的物体放置任务，并采用扩散模型[diffusion model]进行图像合成。实现了无掩码[mask-free]且免训练[training-free]的基于指令的物体放置图像编辑，该框架如图1所示。为了实现自动物体位置预测，我们将掩码预测任务表述为序列到序列转换任务，并使用上下文学习[in context learning]与LLM[LLM]来解决该问题。为此，我们利用三个独立模块：典型示例选择[typical exemplar selection]、数据序列化[data serialization]和框精炼[box refinement]来处理该任务。在获得目标填充框后，我们采用免训练的扩散模型[training free diffusion model]来完成图像合成。我们提出了Inst-GEdit[Inst-GEdit]，一个基于大型语言模型[large language model (LLM)]和扩散模型[diffusion model]的免训练[training-free]且无掩码[mask-free]的指令式物体放置图像编辑框架，如图1所示。我们的方法由两部分组成：框提示器[BoxPrompter]负责目标前景框预测，图像合成模块[Image Composition module]负责图像混合。我们的主要贡献是通过应用一些有效方法利用LLM[LLM]预测填充坐标，并使用基于扩散的[diffusionbased method]方法实现无缝的图像合成；所提出的方法免训练且无掩码。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

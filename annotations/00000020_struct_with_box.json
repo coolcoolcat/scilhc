@@ -1,0 +1,743 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；流程示意图：左上淡蓝圆角矩形“problem text”，中上部白色大矩形“Q&A Information Processing”内含两个小胶囊文本并相互箭头；右上圆柱形“MMKG”，其下为白色矩形“domain knowledge”含“question”和“knowledge”；底部中间灰色椭圆“LLM”，左下淡蓝圆角矩形“result”；多条箭头表示知识匹配、知识注入、提示输入以及结果输出等关系。",
+  "children": [
+    {
+      "id": "G1",
+      "type": "group",
+      "image_desc": "左上淡蓝圆角矩形模块，内文字“problem text”。该节点是模块，子节点含有表示模块背景的圆角形illustration和其标题文本。",
+      "children": [
+        {
+          "id": "LA0",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "淡蓝色圆角矩形背景图形，包裹“problem text”文本。",
+          "children": [],
+          "caption_extraction": "",
+          "entities": {
+            "problem text": "Material"
+          },
+          "box": [
+            0.02318837382021841,
+            0.126116882958402,
+            0.19577458071677012,
+            0.22611688295840207
+          ]
+        },
+        {
+          "id": "TB0",
+          "type": "text_block",
+          "object": "problem text",
+          "image_desc": "淡蓝圆角矩形内黑色文字：problem text。",
+          "children": [],
+          "entities": {
+            "problem text": "Material"
+          },
+          "box": [
+            0.05156711467518134,
+            0.14888516018023892,
+            0.16678369971005677,
+            0.20121071000375243
+          ]
+        }
+      ],
+      "father_id": "G0",
+      "ocr_list": [
+        "problem text"
+      ],
+      "entity_list": {
+        "problem text": "Material"
+      },
+      "entities": {
+        "problem text": "Material"
+      },
+      "box": [
+        0.02082616248223499,
+        0.11942280891962097,
+        0.19761980461557976,
+        0.23243936938142282
+      ]
+    },
+    {
+      "id": "G2",
+      "type": "group",
+      "image_desc": "中上部白色矩形“Q&A Information Processing”组合模块：顶部标题文字，下方并列两个小圆角文本单元“intention recognition”与“process entity”，两者之间有右向箭头连接。",
+      "children": [
+        {
+          "id": "TB1",
+          "type": "text_block",
+          "object": "Q&A Information Processing",
+          "image_desc": "模块顶部粗体标题文字：Q&A Information Processing。",
+          "children": [],
+          "entities": {
+            "Q&A Information Processing": "Method"
+          },
+          "box": [
+            0.31337817136509805,
+            0.07107704654895669,
+            0.5941470500277692,
+            0.12391813804173353
+          ]
+        },
+        {
+          "id": "TB2",
+          "type": "text_block",
+          "object": "intention recognition",
+          "image_desc": "左侧小圆角胶囊内文字：intention recognition。",
+          "children": [],
+          "entities": {
+            "intention recognition": "Method"
+          },
+          "box": [
+            0.2762148765652815,
+            0.12556996943572687,
+            0.43799088100671296,
+            0.22751174652180486
+          ]
+        },
+        {
+          "id": "CR2",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“intention recognition”（TB2）指向右侧“process entity”（TB3）的细黑色水平箭头，表示处理流程前后关系。",
+          "children": [],
+          "box": [
+            0.4344739243723353,
+            0.1566423465761085,
+            0.4825084071309561,
+            0.19207704654895677
+          ]
+        },
+        {
+          "id": "TB3",
+          "type": "text_block",
+          "object": "process entity",
+          "image_desc": "右侧小圆角胶囊内文字：process entity。",
+          "children": [],
+          "entities": {
+            "process entity": "Method"
+          },
+          "box": [
+            0.4796811056689916,
+            0.12607704654895666,
+            0.6401037330207945,
+            0.2276821829855538
+          ]
+        }
+      ],
+      "father_id": "G0",
+      "ocr_list": [
+        "Q&A Information Processing",
+        "intention recognition",
+        "process entity"
+      ],
+      "entity_list": {
+        "Q&A Information Processing": "Method",
+        "intention recognition": "Method",
+        "process entity": "Method"
+      },
+      "entities": {
+        "Q&A Information Processing": "Method"
+      },
+      "box": [
+        0.24697321251000443,
+        0.048574201713743444,
+        0.658595325889839,
+        0.25313103718486135
+      ]
+    },
+    {
+      "id": "G3",
+      "type": "group",
+      "image_desc": "右上圆柱式数据库图标与文字组合模块“MMKG”。",
+      "children": [
+        {
+          "id": "LA2",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "灰色線稿圆柱体（数据库形状）图标，内含“MMKG”标签区域。",
+          "children": [],
+          "caption_extraction": "MMKG construction process with LLM enhancement",
+          "entities": {
+            "MMKG": "Tool"
+          },
+          "box": [
+            0.7556218286349017,
+            0.05370786516853933,
+            0.9156218286349017,
+            0.2972873194221509
+          ]
+        },
+        {
+          "id": "TB4",
+          "type": "text_block",
+          "object": "MMKG",
+          "image_desc": "圆柱图标内黑色文字：MMKG。",
+          "children": [],
+          "entities": {
+            "MMKG": "Tool"
+          },
+          "box": [
+            0.7823114838073156,
+            0.14553013302628143,
+            0.8636907941521429,
+            0.19755158293125016
+          ]
+        }
+      ],
+      "father_id": "G0",
+      "ocr_list": [
+        "MMKG"
+      ],
+      "entity_list": {
+        "MMKG": "Tool"
+      },
+      "entities": {
+        "MMKG": "Tool"
+      },
+      "box": [
+        0.7524579643452205,
+        0.048668028759093984,
+        0.9193545160693583,
+        0.30277601003090393
+      ]
+    },
+    {
+      "id": "G4",
+      "type": "group",
+      "image_desc": "右中部白色矩形“domain knowledge”模块，内部并列两个圆角胶囊“question”和“knowledge”，中间以加号表示组合。",
+      "children": [
+        {
+          "id": "TB5",
+          "type": "text_block",
+          "object": "domain knowledge",
+          "image_desc": "矩形模块标题文字：domain knowledge。",
+          "children": [],
+          "entities": {
+            "domain knowledge": "Material"
+          },
+          "box": [
+            0.7463109143174507,
+            0.4715653000271515,
+            0.9254411500833083,
+            0.5253040999185445
+          ]
+        },
+        {
+          "id": "TB6",
+          "type": "text_block",
+          "object": "question",
+          "image_desc": "左侧小圆角胶囊内文字：question。",
+          "children": [],
+          "entities": {
+            "question": "Material"
+          },
+          "box": [
+            0.7001302357658575,
+            0.5455794542536117,
+            0.8176386428968133,
+            0.6255794542536116
+          ]
+        },
+        {
+          "id": "TB7",
+          "type": "text_block",
+          "object": "knowledge",
+          "image_desc": "右侧小圆角胶囊内文字：knowledge。",
+          "children": [],
+          "entities": {
+            "knowledge": "Material"
+          },
+          "box": [
+            0.8560273569798599,
+            0.5455396178441664,
+            0.9743718998211347,
+            0.6255396178441663
+          ]
+        }
+      ],
+      "father_id": "G0",
+      "ocr_list": [
+        "domain knowledge",
+        "question",
+        "knowledge"
+      ],
+      "entity_list": {
+        "domain knowledge": "Material",
+        "question": "Material",
+        "knowledge": "Material"
+      },
+      "entities": {
+        "domain knowledge": "Material"
+      },
+      "box": [
+        0.689345397076071,
+        0.4498552457192362,
+        0.9810877729936791,
+        0.6543324083714631
+      ]
+    },
+    {
+      "id": "G5",
+      "type": "group",
+      "image_desc": "左中部虚线边框矩形“tip example”模块，内部包含两个圆角胶囊文本“trunk tips”和“retrieval prompts”。",
+      "children": [
+        {
+          "id": "LA4",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "灰色虚线矩形边框，作为“tip example”内容容器。",
+          "children": [],
+          "caption_extraction": "",
+          "entities": {
+            "tip example": "Material"
+          },
+          "box": [
+            0.1302143070754169,
+            0.4496308186195833,
+            0.40683613571031824,
+            0.6535794542536124
+          ]
+        },
+        {
+          "id": "TB8",
+          "type": "text_block",
+          "object": "tip example",
+          "image_desc": "虚线框左上角标签文字：tip example。",
+          "children": [],
+          "entities": {
+            "tip example": "Material"
+          },
+          "box": [
+            0.2100336285238237,
+            0.47473573649090045,
+            0.32418067855159316,
+            0.5202244270996537
+          ]
+        },
+        {
+          "id": "TB9",
+          "type": "text_block",
+          "object": "trunk tips",
+          "image_desc": "虚线框内左侧圆角胶囊文字：trunk tips。",
+          "children": [],
+          "entities": {
+            "trunk tips": "Method"
+          },
+          "box": [
+            0.13995582875822796,
+            0.5218946449981237,
+            0.24943858737891766,
+            0.6256009041585804
+          ]
+        },
+        {
+          "id": "TB10",
+          "type": "text_block",
+          "object": "retrieval prompts",
+          "image_desc": "虚线框内容区右侧圆角胶囊文字：retrieval prompts。",
+          "children": [],
+          "entities": {
+            "retrieval prompts": "Method"
+          },
+          "box": [
+            0.2594562558756264,
+            0.5219743178170133,
+            0.39187004897907485,
+            0.6271263677762855
+          ]
+        }
+      ],
+      "father_id": "G0",
+      "ocr_list": [
+        "tip example",
+        "trunk tips",
+        "retrieval prompts"
+      ],
+      "entity_list": {
+        "tip example": "Material",
+        "trunk tips": "Method",
+        "retrieval prompts": "Method"
+      },
+      "entities": {
+        "tip example": "Material"
+      },
+      "box": [
+        0.12670589994446088,
+        0.44287363222371284,
+        0.409178984851651,
+        0.6576703387384172
+      ]
+    },
+    {
+      "id": "G6",
+      "type": "group",
+      "image_desc": "底部中间灰色椭圆“LLM”模块：椭圆背景与居中标题文字组成单元。",
+      "children": [
+        {
+          "id": "LA5",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "灰色椭圆形背景图形，用于承载LLM标签。",
+          "children": [],
+          "caption_extraction": "MMKG construction process with LLM enhancement",
+          "entities": {
+            "LLM": "Tool"
+          },
+          "box": [
+            0.3153530923446966,
+            0.8594227348857634,
+            0.5903362780827849,
+            0.9658432806321512
+          ]
+        },
+        {
+          "id": "TB11",
+          "type": "text_block",
+          "object": "LLM",
+          "image_desc": "椭圆内黑色文字：LLM。",
+          "children": [],
+          "entities": {
+            "LLM": "Tool"
+          },
+          "box": [
+            0.42264633816543856,
+            0.8898972712680577,
+            0.48437047609647327,
+            0.9333319712409054
+          ]
+        }
+      ],
+      "father_id": "G0",
+      "ocr_list": [
+        "LLM"
+      ],
+      "entity_list": {
+        "LLM": "Tool"
+      },
+      "entities": {
+        "LLM": "Tool"
+      },
+      "box": [
+        0.31218067855159304,
+        0.8542706849264913,
+        0.5940604160138191,
+        0.9709953305914244
+      ]
+    },
+    {
+      "id": "G7",
+      "type": "group",
+      "image_desc": "左下淡蓝圆角矩形“result”模块：背景与结果文字组成单元。",
+      "children": [
+        {
+          "id": "LA6",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "淡蓝色圆角矩形背景图形，承载结果标签。",
+          "children": [],
+          "caption_extraction": "",
+          "entities": {
+            "result": "Material"
+          },
+          "box": [
+            0.024748647461571526,
+            0.8614441847907326,
+            0.1955847831718901,
+            0.9631615347771573
+          ]
+        },
+        {
+          "id": "TB12",
+          "type": "text_block",
+          "object": "result",
+          "image_desc": "圆角矩形内黑色文字：result。",
+          "children": [],
+          "entities": {
+            "result": "Material"
+          },
+          "box": [
+            0.08255001566833721,
+            0.888140084872186,
+            0.13749045388931483,
+            0.9350094848178825
+          ]
+        }
+      ],
+      "father_id": "G0",
+      "ocr_list": [
+        "result"
+      ],
+      "entity_list": {
+        "result": "Material"
+      },
+      "entities": {
+        "result": "Material"
+      },
+      "box": [
+        0.022412369378786694,
+        0.8560278713223604,
+        0.19852465190300322,
+        0.9677126805778482
+      ]
+    },
+    {
+      "id": "CR0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从左上“problem text”（G1）指向中上“Q&A Information Processing”（G2）的黑色水平箭头，表示问题文本输入到信息处理模块。",
+      "children": [],
+      "father_id": "G0",
+      "box": [
+        0.19086976423414234,
+        0.15886677367576243,
+        0.27986976423414234,
+        0.19068218298555376
+      ]
+    },
+    {
+      "id": "CR1",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "左侧自“problem text”（G1）竖直向下的黑色虚线箭头，指向左下“result”（G7），表示从问题到结果的直接关联路径。",
+      "children": [],
+      "father_id": "G0",
+      "box": [
+        0.10046423588918381,
+        0.2188924558587482,
+        0.11863664968228725,
+        0.8712668897790328
+      ]
+    },
+    {
+      "id": "GR0",
+      "type": "group",
+      "image_desc": "最小关系组：Q&A 信息处理到 MMKG 的连接及其说明文字“knowledge matching”。",
+      "children": [
+        {
+          "id": "CR3",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“Q&A Information Processing”（G2）指向右侧“MMKG”（G3）的细黑色水平箭头，表示知识匹配调用。",
+          "children": [],
+          "box": [
+            0.6363197485658045,
+            0.16104756921851246,
+            0.7583887140830461,
+            0.19080781901487406
+          ]
+        },
+        {
+          "id": "TB13",
+          "type": "text_block",
+          "object": "knowledge matching",
+          "image_desc": "连接线旁说明文字：knowledge matching。",
+          "children": [],
+          "entities": {
+            "knowledge matching": "Method"
+          },
+          "box": [
+            0.656733256924321,
+            0.1224865014693774,
+            0.7568629232003138,
+            0.22227505971865877
+          ]
+        }
+      ],
+      "father_id": "G0",
+      "ocr_relation_list": [
+        "knowledge matching"
+      ],
+      "entity_list": {
+        "knowledge matching": "Method"
+      },
+      "entities": {},
+      "box": [
+        0.633785408179651,
+        0.11849073374739462,
+        0.7612561365615177,
+        0.22772103486542952
+      ]
+    },
+    {
+      "id": "GR1",
+      "type": "group",
+      "image_desc": "最小关系组：Q&A 信息处理到 LLM 的连接及其说明文字“prompt input”。",
+      "children": [
+        {
+          "id": "CR4",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "自中上“Q&A Information Processing”（G2）竖直向下指向底部“LLM”（G6）的黑色箭头，表示向LLM的提示输入。",
+          "children": [],
+          "box": [
+            0.44299999999999884,
+            0.24430147364861043,
+            0.4615084071309547,
+            0.8728720262156293
+          ]
+        },
+        {
+          "id": "TB14",
+          "type": "text_block",
+          "object": "prompt input",
+          "image_desc": "竖直连线旁说明文字：prompt input。",
+          "children": [],
+          "entities": {
+            "prompt input": "Method"
+          },
+          "box": [
+            0.4725420356547793,
+            0.5235794542536113,
+            0.5931470500277688,
+            0.5778253312582337
+          ]
+        }
+      ],
+      "father_id": "G0",
+      "ocr_relation_list": [
+        "prompt input"
+      ],
+      "entity_list": {
+        "prompt input": "Method"
+      },
+      "entities": {},
+      "box": [
+        0.4403878598482492,
+        0.22780125508333107,
+        0.5960091189932863,
+        0.8779118626250749
+      ]
+    },
+    {
+      "id": "CR5",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从右上“MMKG”（G3）竖直向下的黑色箭头，指向右中“domain knowledge”（G4），表示知识库下传领域知识。",
+      "children": [],
+      "father_id": "G0",
+      "box": [
+        0.8404137931034482,
+        0.2699999999999999,
+        0.8564827586206898,
+        0.4520214499049686
+      ]
+    },
+    {
+      "id": "GR2",
+      "type": "group",
+      "image_desc": "最小关系组：domain knowledge 到 LLM 的连接及其说明文字“knowledge injection”。",
+      "children": [
+        {
+          "id": "CR6",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从右中“domain knowledge”（G4）向左下/中部“LLM”（G6）的黑色水平箭头，表示将领域知识注入LLM。",
+          "children": [],
+          "box": [
+            0.5860005694898638,
+            0.6471914492381594,
+            0.8382770010486943,
+            0.9296544576639265
+          ]
+        },
+        {
+          "id": "TB15",
+          "type": "text_block",
+          "object": "knowledge injection",
+          "image_desc": "连接线旁说明文字：knowledge injection。",
+          "children": [],
+          "entities": {
+            "knowledge injection": "Method"
+          },
+          "box": [
+            0.6268865784960539,
+            0.8559554941819799,
+            0.8080797929801217,
+            0.9065962347500052
+          ]
+        }
+      ],
+      "father_id": "G0",
+      "ocr_relation_list": [
+        "knowledge injection"
+      ],
+      "entity_list": {
+        "knowledge injection": "Method"
+      },
+      "entities": {},
+      "box": [
+        0.5836728409105013,
+        0.6423220492924638,
+        0.840311483807315,
+        0.9350891576367766
+      ]
+    },
+    {
+      "id": "CR7",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从底部中间“LLM”（G6）指向左下“result”（G7）的黑色水平箭头，表示LLM输出结果。",
+      "children": [],
+      "father_id": "G0",
+      "box": [
+        0.19170589994446113,
+        0.8958972712680574,
+        0.32015417580652994,
+        0.9325269210101159
+      ]
+    }
+  ],
+  "father_id": "",
+  "ocr_list": [
+    "problem text",
+    "Q&A Information Processing",
+    "intention recognition",
+    "process entity",
+    "MMKG",
+    "domain knowledge",
+    "question",
+    "knowledge",
+    "tip example",
+    "trunk tips",
+    "retrieval prompts",
+    "LLM",
+    "result"
+  ],
+  "ocr_relation_list": [
+    "knowledge matching",
+    "prompt input",
+    "knowledge injection"
+  ],
+  "entity_list": {
+    "problem text": "Material",
+    "Q&A Information Processing": "Method",
+    "intention recognition": "Method",
+    "process entity": "Method",
+    "MMKG": "Tool",
+    "domain knowledge": "Material",
+    "question": "Material",
+    "knowledge": "Material",
+    "tip example": "Material",
+    "trunk tips": "Method",
+    "retrieval prompts": "Method",
+    "LLM": "Tool",
+    "result": "Material",
+    "knowledge matching": "Method",
+    "prompt input": "Method",
+    "knowledge injection": "Method",
+    "MMKG construction process with LLM enhancement": "Method"
+  },
+  "entities": {
+    "MMKG construction process with LLM enhancement": "Method"
+  },
+  "context": "Fig. 4. MMKG construction process with LLM enhancement",
+  "Chinese_context": "图4。借助大型语言模型[LLM]增强的多模态知识图谱[MMKG]构建过程",
+  "box": [
+    0.0008620689655172414,
+    0.00028265001357583584,
+    0.9998620689655172,
+    0.9982826500135757
+  ]
+}

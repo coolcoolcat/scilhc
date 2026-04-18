@@ -1,0 +1,393 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；竖向流程从上到下依次由“图标+右侧说明文字”的五个步骤构成，步骤之间以金橙色向下箭头连接：1) 蓝色数据库/服务器图标与文字“Embedding Relations into Vector Database”；2) 黑色用户剪影含问号与文字“User Query Input”；3) 黑色旋涡形LLM标志与文字“LLM Identifies Incomplete Relations”；4) 蓝色数据库/服务器图标与文字“Vector Database Retrieval”；5) 黑色旋涡形LLM标志与文字“LLM Generates Grounded Answer”。",
+  "ocr_list": [
+    "Embedding Relations into Vector Database",
+    "User Query Input",
+    "LLM Identifies Incomplete Relations",
+    "Vector Database Retrieval",
+    "LLM Generates Grounded Answer"
+  ],
+  "ocr_relation_list": [],
+  "entity_list": {
+    "Answer generation workflow": "Method",
+    "Embedding Relations into Vector Database": "Method",
+    "vector database": "Tool",
+    "User Query Input": "Method",
+    "user": "Material",
+    "LLM Identifies Incomplete Relations": "Method",
+    "LLM": "Tool",
+    "Vector Database Retrieval": "Method",
+    "LLM Generates Grounded Answer": "Method"
+  },
+  "entities": {
+    "Answer generation workflow": "Method"
+  },
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "顶部步骤模块：左侧蓝色数据库/服务器图标，右侧一行说明文字，二者水平并列组成稳定单元。",
+      "ocr_list": [
+        "Embedding Relations into Vector Database"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Embedding Relations into Vector Database": "Method",
+        "vector database": "Tool"
+      },
+      "entities": {
+        "Embedding Relations into Vector Database": "Method"
+      },
+      "children": [
+        {
+          "id": "LA0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "蓝色数据库圆柱与机架服务器叠放的简笔图标，位于步骤左侧。",
+          "caption_extraction": "For the retrieval step, we embed the relations in the knowledge graph into a vector database to enable fast similarity search. First, relations from existing data are embedded into a vector database.",
+          "entities": {
+            "vector database": "Tool",
+            "Embedding Relations into Vector Database": "Method"
+          },
+          "box": [
+            0.05750000000000005,
+            0.018815675323595425,
+            0.34,
+            0.12454962027772389
+          ]
+        },
+        {
+          "id": "TB0",
+          "father_id": "G1",
+          "type": "text_block",
+          "image_desc": "图标右侧黑色标题文字：Embedding Relations into Vector Database。",
+          "object": "Embedding Relations into Vector Database",
+          "entities": {
+            "Embedding Relations into Vector Database": "Method"
+          },
+          "children": [],
+          "box": [
+            0.3884176751903175,
+            0.03453270600626401,
+            0.9621047237946496,
+            0.09985781202361457
+          ]
+        }
+      ],
+      "box": [
+        0.053306900253757616,
+        0.017098644640926818,
+        0.9674715498731231,
+        0.12681797583081553
+      ]
+    },
+    {
+      "id": "CR0",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从顶部步骤（G1）指向其下一个步骤（G2）的金橙色竖直向下箭头。",
+      "children": [],
+      "box": [
+        0.5533638005075147,
+        0.13082828653787515,
+        0.7055792992387269,
+        0.22904473516449994
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "第二步骤模块：左侧黑色用户头像剪影（胸像，胸前问号），右侧一行说明文字，水平并列。",
+      "ocr_list": [
+        "User Query Input"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "User Query Input": "Method",
+        "user": "Material"
+      },
+      "entities": {
+        "User Query Input": "Method"
+      },
+      "children": [
+        {
+          "id": "LA1",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "黑色人形头像与胸像轮廓，中间白色问号的简图标，位于步骤左侧。",
+          "caption_extraction": "When a user submits a query, the LLM analyzes the query to identify any incomplete or missing relations.",
+          "entities": {
+            "User Query Input": "Method",
+            "user": "Material"
+          },
+          "box": [
+            0.07874999999999992,
+            0.21166028021840957,
+            0.3296361994924846,
+            0.36030218409601156
+          ]
+        },
+        {
+          "id": "TB1",
+          "father_id": "G2",
+          "type": "text_block",
+          "image_desc": "图标右侧黑色标题文字：User Query Input。",
+          "object": "User Query Input",
+          "entities": {
+            "User Query Input": "Method"
+          },
+          "children": [],
+          "box": [
+            0.3949999999999996,
+            0.274123867069486,
+            0.8677499999999992,
+            0.30701290917153995
+          ]
+        }
+      ],
+      "box": [
+        0.0744461253171969,
+        0.20994955514288058,
+        0.8722499999999995,
+        0.3620318259929594
+      ]
+    },
+    {
+      "id": "CR1",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从第二步骤（G2）指向第三步骤（G3）的金橙色竖直向下箭头。",
+      "children": [],
+      "box": [
+        0.5508638005075143,
+        0.351238830067352,
+        0.7064969744290441,
+        0.45002552038581983
+      ]
+    },
+    {
+      "id": "G3",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "第三步骤模块：左侧黑色旋涡状LLM标志，右侧一行说明文字，水平并列。",
+      "ocr_list": [
+        "LLM Identifies Incomplete Relations"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "LLM Identifies Incomplete Relations": "Method",
+        "LLM": "Tool"
+      },
+      "entities": {
+        "LLM Identifies Incomplete Relations": "Method"
+      },
+      "children": [
+        {
+          "id": "LA2",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "黑色多瓣旋涡形Logo简笔图标（LLM标志），位于步骤左侧。",
+          "caption_extraction": "When a user submits a query, the LLM analyzes the query to identify any incomplete or missing relations.",
+          "entities": {
+            "LLM": "Tool",
+            "LLM Identifies Incomplete Relations": "Method"
+          },
+          "box": [
+            0.05102845012687877,
+            0.4458067712519749,
+            0.3297784501268785,
+            0.5756745960253886
+          ]
+        },
+        {
+          "id": "TB2",
+          "father_id": "G3",
+          "type": "text_block",
+          "image_desc": "图标右侧黑色标题文字：LLM Identifies Incomplete Relations。",
+          "object": "LLM Identifies Incomplete Relations",
+          "entities": {
+            "LLM Identifies Incomplete Relations": "Method"
+          },
+          "children": [],
+          "box": [
+            0.3872784501268779,
+            0.4792597494387312,
+            0.9534969744290445,
+            0.5478827364949136
+          ]
+        }
+      ],
+      "box": [
+        0.04683535038063635,
+        0.44354501926328266,
+        0.958749999999999,
+        0.5780249244712975
+      ]
+    },
+    {
+      "id": "CR2",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从第三步骤（G3）指向第四步骤（G4）的金橙色竖直向下箭头。",
+      "children": [],
+      "box": [
+        0.5507530255709546,
+        0.5772448377172316,
+        0.7067185243021662,
+        0.6754486751295764
+      ]
+    },
+    {
+      "id": "G4",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "第四步骤模块：左侧蓝色数据库/服务器图标，右侧一行说明文字，水平并列。",
+      "ocr_list": [
+        "Vector Database Retrieval"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Vector Database Retrieval": "Method",
+        "vector database": "Tool"
+      },
+      "entities": {
+        "Vector Database Retrieval": "Method"
+      },
+      "children": [
+        {
+          "id": "LA3",
+          "father_id": "G4",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "蓝色数据库圆柱与机架服务器叠放的简笔图标，位于步骤左侧（与顶部类似样式）。",
+          "caption_extraction": "A vector database offers efficient retrieval mechanisms by using approximate indexing algorithms based on vector distance metrics, which is essential for handling the large-scale data represented in the knowledge graph. Next, the vector database retrieves relevant information based on the query, completing the missing relations.",
+          "entities": {
+            "vector database": "Tool",
+            "Vector Database Retrieval": "Method"
+          },
+          "box": [
+            0.0675,
+            0.6812826713600698,
+            0.3490823248096816,
+            0.7870166163141982
+          ]
+        },
+        {
+          "id": "TB3",
+          "father_id": "G4",
+          "type": "text_block",
+          "image_desc": "图标右侧黑色标题文字：Vector Database Retrieval。",
+          "object": "Vector Database Retrieval",
+          "entities": {
+            "Vector Database Retrieval": "Method"
+          },
+          "children": [],
+          "box": [
+            0.3875000000000001,
+            0.6984380664652565,
+            0.8241168260784693,
+            0.7627356495468276
+          ]
+        }
+      ],
+      "box": [
+        0.06411380050751521,
+        0.6795467238559798,
+        0.8301707007612749,
+        0.7887525638182846
+      ]
+    },
+    {
+      "id": "CR3",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从第四步骤（G4）指向第五步骤（G5）的金橙色竖直向下箭头。",
+      "children": [],
+      "box": [
+        0.5509745754440754,
+        0.7851295767621037,
+        0.7058008491118484,
+        0.8839882272235905
+      ]
+    },
+    {
+      "id": "G5",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "底部步骤模块：左侧黑色旋涡状LLM标志，右侧一行说明文字，水平并列。",
+      "ocr_list": [
+        "LLM Generates Grounded Answer"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "LLM Generates Grounded Answer": "Method",
+        "LLM": "Tool"
+      },
+      "entities": {
+        "LLM Generates Grounded Answer": "Method"
+      },
+      "children": [
+        {
+          "id": "LA4",
+          "father_id": "G5",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "黑色多瓣旋涡形Logo简笔图标（LLM标志），位于步骤左侧。",
+          "caption_extraction": "Finally, the LLM generates a grounded answer by synthesizing the retrieved information and the user’s query.",
+          "entities": {
+            "LLM": "Tool",
+            "LLM Generates Grounded Answer": "Method"
+          },
+          "box": [
+            0.04863922506343941,
+            0.853431462900857,
+            0.3301107749365606,
+            0.983043841292719
+          ]
+        },
+        {
+          "id": "TB4",
+          "father_id": "G5",
+          "type": "text_block",
+          "image_desc": "图标右侧黑色标题文字：LLM Generates Grounded Answer。",
+          "object": "LLM Generates Grounded Answer",
+          "entities": {
+            "LLM Generates Grounded Answer": "Method"
+          },
+          "children": [],
+          "box": [
+            0.3884176751903176,
+            0.9040143158069746,
+            0.8767499999999994,
+            0.9680438412927137
+          ]
+        }
+      ],
+      "box": [
+        0.045312951395667024,
+        0.8511252737049239,
+        0.8800000000000001,
+        0.9847356495468254
+      ]
+    }
+  ],
+  "context": "Once the knowledge graph is constructed, the next stage involves generating answers to multi-hop questions using a RAG approach. For the retrieval step, we embed the relations in the knowledge graph into a vector database to enable fast similarity search. A vector database offers efficient retrieval mechanisms by using approximate indexing algorithms based on vector distance metrics, which is essential for handling the large-scale data represented in the knowledge graph. The answer generation workflow is illustrated in Fig. 4. Fig. 4: Answer generation workflow. This figure illustrates the workflow for generating a grounded answer using an LLM and a vector database. First, relations from existing data are embedded into a vector database. When a user submits a query, the LLM analyzes the query to identify any incomplete or missing relations. Next, the vector database retrieves relevant information based on the query, completing the missing relations. Finally, the LLM generates a grounded answer by synthesizing the retrieved information and the user’s query. This process ensures that the generated answer is both comprehensive and contextually relevant.",
+  "Chinese_context": "一旦构建了知识图[knowledge graph]，下一阶段涉及使用RAG方法[RAG approach]生成对多跳问题[multi-hop questions]的答案。在检索步骤[retrieval step]，我们将知识图[knowledge graph]中的关系[relations]嵌入到向量数据库[vector database]中，以实现快速相似性搜索[similarity search]。向量数据库[vector database]通过使用基于向量距离度量[vector distance metrics]的近似索引算法[approximate indexing algorithms]提供高效的检索机制，这对处理知识图[knowledge graph]中表示的大规模数据至关重要。答案生成工作流[Answer generation workflow]在图4[Fig. 4]中示意。图4[Fig. 4]：答案生成工作流[Answer generation workflow]。该图展示了使用大型语言模型[LLM]和向量数据库[vector database]生成有依据答案[grounded answer]的工作流程。首先，将现有数据中的关系[relations]嵌入到向量数据库[vector database]中。当用户提交查询[user’s query]时，大型语言模型[LLM]分析该查询以识别任何不完整或缺失的关系[relations]。接着，向量数据库[vector database]根据查询[user’s query]检索相关信息，补全缺失的关系[relations]。最后，大型语言模型[LLM]通过综合检索到的信息和用户查询[user’s query]生成有依据的答案[grounded answer]。该过程确保生成的答案既全面又具有上下文相关性。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

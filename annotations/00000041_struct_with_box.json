@@ -1,0 +1,292 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；居中流程图，左右上方各有“gas related data”圆角矩形，分别向下连接到左侧蓝色“knowledge graph”和右侧浅绿色“vector database”。两者的出线在中部汇合（黑色小圆点）后指向居中的粉红色“selected LLM”，再依次向下到粉红色“generate answer”“generate score”，最终到最下方橙色“END”。",
+  "ocr_list": [
+    "gas related data",
+    "knowledge graph",
+    "vector database",
+    "selected LLM",
+    "generate answer",
+    "generate score",
+    "END"
+  ],
+  "ocr_relation_list": [],
+  "entity_list": {
+    "Flowchart for evaluation of different LLM scenarios": "Method",
+    "gas related data": "Material",
+    "knowledge graph": "Tool",
+    "vector database": "Tool",
+    "selected LLM": "Tool",
+    "generate answer": "Method",
+    "generate score": "Method"
+  },
+  "entities": {
+    "Flowchart for evaluation of different LLM scenarios": "Method"
+  },
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "TB0",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "gas related data",
+      "image_desc": "左上方浅蓝色圆角矩形内文本：gas related data。",
+      "entities": {
+        "gas related data": "Material"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.03741379310344828,
+        0.04658438319965759,
+        0.2861397839743301,
+        0.13314401622718053
+      ]
+    },
+    {
+      "id": "TB1",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "gas related data",
+      "image_desc": "右上方浅绿色圆角矩形内文本：gas related data。",
+      "entities": {
+        "gas related data": "Material"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.71948275862069,
+        0.046584383199657596,
+        0.9664846115605371,
+        0.13314401622718053
+      ]
+    },
+    {
+      "id": "TB2",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "knowledge graph",
+      "image_desc": "左侧上中部浅蓝色圆角矩形内文本：knowledge graph。",
+      "entities": {
+        "knowledge graph": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.03827586206896546,
+        0.23250845165652473,
+        0.2861397839743296,
+        0.31958836555818143
+      ]
+    },
+    {
+      "id": "TB3",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "vector database",
+      "image_desc": "右侧上中部浅绿色圆角矩形内文本：vector database。",
+      "entities": {
+        "vector database": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7186206896551721,
+        0.2325084516565247,
+        0.968208749491571,
+        0.3197972015970789
+      ]
+    },
+    {
+      "id": "TB4",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "selected LLM",
+      "image_desc": "图中央粉红色圆角矩形：selected LLM。",
+      "entities": {
+        "selected LLM": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.36634112170651273,
+        0.23136166266569907,
+        0.6392814208885074,
+        0.31990161961652747
+      ]
+    },
+    {
+      "id": "TB5",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "generate answer",
+      "image_desc": "中央偏下粉红色圆角矩形：generate answer。",
+      "entities": {
+        "generate answer": "Method"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.3672782121390157,
+        0.5514718722667807,
+        0.6384943733899763,
+        0.6388650402267839
+      ]
+    },
+    {
+      "id": "TB6",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "generate score",
+      "image_desc": "更下方粉红色圆角矩形：generate score。",
+      "entities": {
+        "generate score": "Method"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.3673290098070233,
+        0.7106776894876894,
+        0.6377581235594522,
+        0.7983841115060379
+      ]
+    },
+    {
+      "id": "TB7",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "END",
+      "image_desc": "最底部橙色圆角矩形：END。",
+      "entities": {},
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.4338378451665384,
+        0.87162445283924,
+        0.5715517241379304,
+        0.9572666546741029
+      ]
+    },
+    {
+      "id": "CR0",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从左上“gas related data”（TB0）指向其下方“knowledge graph”（TB2）的竖直黑色箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.15021715551136622,
+        0.1248050484561641,
+        0.17333642156641207,
+        0.23980504845616407
+      ]
+    },
+    {
+      "id": "CR1",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从右上“gas related data”（TB1）指向其下方“vector database”（TB3）的竖直黑色箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.8313490305961044,
+        0.1248050484561641,
+        0.8563424775161571,
+        0.23667793554203295
+      ]
+    },
+    {
+      "id": "CR2",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "由左侧“knowledge graph”（TB2）延伸至中心汇合点并下接“selected LLM”（TB4）的黑色连线（在中部黑点汇合）。表示知识图谱为所选LLM提供信息输入。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.15641144303339818,
+        0.31070944083633656,
+        0.5121010982058123,
+        0.5595258470782598
+      ]
+    },
+    {
+      "id": "CR3",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "由右侧“vector database”（TB3）延伸至中心汇合点并下接“selected LLM”（TB4）的黑色连线（与CR2在中部黑点汇合）。表示向所选LLM提供向量检索结果输入。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.49354801825823713,
+        0.3102070268157875,
+        0.8615135354996173,
+        0.5602746400679851
+      ]
+    },
+    {
+      "id": "CR4",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“selected LLM”（TB4）指向“generate answer”（TB5）的竖直黑色虚线连接，表示模型推理到答案生成阶段。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.49218872870248986,
+        0.3104158628546853,
+        0.5129999999999996,
+        0.5599921531409147
+      ]
+    },
+    {
+      "id": "CR5",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“generate answer”（TB5）指向“generate score”（TB6）的竖直黑色实线箭头，表示由答案进入评分阶段。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.4914403669724769,
+        0.6311901235027382,
+        0.5145596330275228,
+        0.7166029675394356
+      ]
+    },
+    {
+      "id": "CR6",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“generate score”（TB6）指向“END”（TB7）的竖直黑色虚线箭头，表示评分完成后流程结束。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.4896412075744566,
+        0.7955230536377789,
+        0.5146346544945087,
+        0.8805230536377788
+      ]
+    }
+  ],
+  "context": "In order to score knowledge graph-based and vectorized database-based retrieval enhancement generation schemes, we designed a systematic experiment, the procedure of which is shown in Fig. 3. The core purpose of this experiment is to compare the differences in the answers generated by the two types of methods on the same dataset. Fig. 3. Flowchart for evaluation of different LLM scenarios",
+  "Chinese_context": "为了对基于知识图谱[knowledge graph-based]和基于向量化数据库[vectorized database-based]的检索增强生成方案[retrieval enhancement generation schemes]进行评分，我们设计了一个系统性实验[systematic experiment]，其流程如图3[Fig. 3]所示。该实验的核心目的是比较两类方法在相同数据集[dataset]上生成答案之间的差异。图3[Fig. 3]。用于评估不同LLM场景[LLM scenarios]的流程图[Flowchart for evaluation of different LLM scenarios]",
+  "box": [
+    0.00015659601391971906,
+    0.0012385321100917208,
+    0.9982693089890187,
+    0.9991743119266023
+  ]
+}

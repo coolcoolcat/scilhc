@@ -1,0 +1,608 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；自上而下流程示意：左上黑色结形徽标旁的两条堆叠粉色圆角矩形“High-level prompt”“Low-level prompt”之间有双向弯曲箭头，并向下以黑色粗箭头指向中部浅绿色圆角矩形“Text Embedding”。该模块内部水平排列浅粉/灰小块文本P序列。左侧连线标注“clip”直达底部浅绿色圆角矩形“Text States”，右侧连线标注“g1”通往中部淡紫色圆角矩形“MLP”，随后两路在下方以“concat”汇合进入“Text States”，其中底部S序列小块包含正样本与一个灰色负样本。",
+  "ocr_list": [
+    "High-level prompt",
+    "Low-level prompt",
+    "Text Embedding",
+    "P^+_1",
+    "P^+_2",
+    "...",
+    "P^+_N",
+    "P_{N+1}^-",
+    "MLP",
+    "Text States",
+    "S^+_1",
+    "S^+_2",
+    "S^+_N",
+    "S_{N+1}^-"
+  ],
+  "ocr_relation_list": [
+    "clip",
+    "g1",
+    "concat"
+  ],
+  "entity_list": {
+    "High-level prompt": "Method",
+    "Low-level prompt": "Method",
+    "progressive prompts": "Method",
+    "Text Embedding": "Tool",
+    "clip": "Method",
+    "MLP": "Tool",
+    "concat": "Method",
+    "Text States": "Tool",
+    "prompt generation": "Method"
+  },
+  "entities": {
+    "prompt generation": "Method"
+  },
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "顶部提示模块：左侧黑色结形徽标与右侧上下堆叠的两条粉色圆角条带文字组成稳定单元，并含两者之间的双向关系及向下的流程箭头。",
+      "ocr_list": [
+        "High-level prompt",
+        "Low-level prompt"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "High-level prompt": "Method",
+        "Low-level prompt": "Method",
+        "progressive prompts": "Method"
+      },
+      "entities": {
+        "progressive prompts": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "左侧黑色结形旋转徽标（线条构成的抽象标识），与右侧提示文本成组。",
+          "caption_extraction": "",
+          "entities": [],
+          "children": [],
+          "box": [
+            0.03499999999999997,
+            0.075,
+            0.16880281690140844,
+            0.1797061032863849
+          ]
+        },
+        {
+          "id": "TB0",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "High-level prompt",
+          "image_desc": "上方粉色圆角条带文字：High-level prompt。",
+          "entities": {
+            "High-level prompt": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.251901408450704,
+            0.035378403755868516,
+            0.9128169014084506,
+            0.11567230046948351
+          ]
+        },
+        {
+          "id": "TB1",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "Low-level prompt",
+          "image_desc": "下方粉色圆角条带文字：Low-level prompt。",
+          "entities": {
+            "Low-level prompt": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.25002347417840376,
+            0.13768920187793413,
+            0.9118779342723005,
+            0.21663849765258197
+          ]
+        },
+        {
+          "id": "CR0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "位于两条提示条带之间的双向弯曲箭头，连接“High-level prompt”（TB0）与“Low-level prompt”（TB1），表示二者相互作用。",
+          "caption_extraction": "",
+          "entities": [],
+          "children": [],
+          "box": [
+            0.1903521126760564,
+            0.0717230046948357,
+            0.2509624413145539,
+            0.1809661971830985
+          ]
+        }
+      ],
+      "box": [
+        0.030305164319248797,
+        0.03000000000000001,
+        0.9193896713615024,
+        0.22
+      ]
+    },
+    {
+      "id": "CR1",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "自提示模块（G1）向下指向“Text Embedding”（G2）的粗黑色竖向箭头，表示流程流向。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.5309389671361495,
+        0.23962159624413126,
+        0.6019014084507034,
+        0.3033615023474176
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "中部浅绿色圆角矩形“Text Embedding”模块：顶部标题文字，下方横向排列的浅粉/灰小块文本P序列（正样本与一个灰色负样本），并含两条带标签的外部连线分别通向“Text States”和“MLP”。",
+      "ocr_list": [
+        "Text Embedding",
+        "P^+_1",
+        "P^+_2",
+        "...",
+        "P^+_N",
+        "P_{N+1}^-"
+      ],
+      "ocr_relation_list": [
+        "clip",
+        "g1"
+      ],
+      "entity_list": {
+        "Text Embedding": "Tool",
+        "clip": "Method"
+      },
+      "entities": {
+        "Text Embedding": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "TB2",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Text Embedding",
+          "image_desc": "区域标题文字：Text Embedding。",
+          "entities": {
+            "Text Embedding": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.35399061032863866,
+            0.32365539906103374,
+            0.7309624413145543,
+            0.37365539906103373
+          ]
+        },
+        {
+          "id": "TB3",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "P^+_1",
+          "image_desc": "左起浅粉小块文本：P^+_1。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.12936619718309858,
+            0.3932769953051643,
+            0.3046948356807512,
+            0.4732769953051643
+          ]
+        },
+        {
+          "id": "TB4",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "P^+_2",
+          "image_desc": "第二个浅粉小块文本：P^+_2。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.31624413145539854,
+            0.39462159624413146,
+            0.49251173708920176,
+            0.4746215962441314
+          ]
+        },
+        {
+          "id": "TB5",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "...",
+          "image_desc": "居中省略号：…。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.5115727699530517,
+            0.42596619718309864,
+            0.5715727699530516,
+            0.45096619718309866
+          ]
+        },
+        {
+          "id": "TB6",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "P^+_N",
+          "image_desc": "浅粉小块文本：P^+_N。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.5868779342723003,
+            0.4006723004694838,
+            0.7678403755868545,
+            0.48067230046948367
+          ]
+        },
+        {
+          "id": "TB7",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "P_{N+1}^-",
+          "image_desc": "最右灰色小块文本：P_{N+1}^-。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.775,
+            0.4,
+            0.95,
+            0.48
+          ]
+        },
+        {
+          "id": "GR0",
+          "father_id": "G0",
+          "type": "group",
+          "image_desc": "最小关系组：左侧“clip”标注的竖向连线，从“Text Embedding”（G2）直达底部“Text States”（G4）。",
+          "ocr_list": [],
+          "ocr_relation_list": [
+            "clip"
+          ],
+          "entity_list": {
+            "clip": "Method"
+          },
+          "entities": {},
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "CR2",
+              "father_id": "GR0",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "连线从“Text Embedding”（G2）到“Text States”（G4）的竖向路径。",
+              "caption_extraction": "",
+              "entities": [],
+              "children": [],
+              "box": [
+                0.38436619718309867,
+                0.5052938967136149,
+                0.574718309859155,
+                0.7483211267605638
+              ]
+            },
+            {
+              "id": "TB8",
+              "father_id": "GR0",
+              "type": "text_block",
+              "object": "clip",
+              "image_desc": "连线旁小字标签：clip。",
+              "entities": {
+                "clip": "Method"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.334061032863849,
+                0.5248309859154924,
+                0.39157276995305085,
+                0.5999999999999989
+              ]
+            }
+          ],
+          "box": [
+            0.3274882629107975,
+            0.5019323943661967,
+            0.5812910798122057,
+            0.7523549295774647
+          ]
+        },
+        {
+          "id": "GR1",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "最小关系组：右侧“g1”标注的竖向连线，从“Text Embedding”（G2）通往“MLP”（G3）。",
+          "ocr_list": [],
+          "ocr_relation_list": [
+            "g1"
+          ],
+          "entity_list": {},
+          "entities": {},
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "CR3",
+              "father_id": "GR1",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "连线从“Text Embedding”（G2）到“MLP”（G3）的竖向路径。",
+              "caption_extraction": "",
+              "entities": [],
+              "children": [],
+              "box": [
+                0.7197400690426298,
+                0.5042580085298742,
+                0.7388314739795795,
+                0.5851421287015459
+              ]
+            },
+            {
+              "id": "TB9",
+              "father_id": "GR1",
+              "type": "text_block",
+              "object": "g1",
+              "image_desc": "连线旁小字标签：g1。",
+              "entities": {},
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.7493896713615024,
+                0.5281924882629109,
+                0.7943896713615024,
+                0.5681924882629108
+              ]
+            }
+          ],
+          "box": [
+            0.7144405488726332,
+            0.5017412359709033,
+            0.798145539906102,
+            0.5882648411211185
+          ]
+        }
+      ],
+      "box": [
+        0.11499999999999964,
+        0.31500000000000017,
+        0.9649999999999982,
+        0.5916909871244636
+      ]
+    },
+    {
+      "id": "TB10",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "MLP",
+      "image_desc": "模块标题文字：MLP。",
+      "entities": {
+        "MLP": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.5790610328638497,
+        0.5823107981220658,
+        0.8590610328638497,
+        0.6623107981220658
+      ]
+    },
+    {
+      "id": "GR2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "最小关系组：汇合后的竖向连线进入“Text States”（G4），旁有标签“concat”。",
+      "ocr_list": [],
+      "ocr_relation_list": [
+        "concat"
+      ],
+      "entity_list": {
+        "concat": "Method"
+      },
+      "entities": {},
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "CR4",
+          "father_id": "GR2",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从汇合点/MLP（G3）向下指向“Text States”（G4）的竖向连线。",
+          "caption_extraction": "",
+          "entities": [],
+          "children": [],
+          "box": [
+            0.5521830985915473,
+            0.6562600938967142,
+            0.7393896713614994,
+            0.7496657276995309
+          ]
+        },
+        {
+          "id": "TB11",
+          "father_id": "GR2",
+          "type": "text_block",
+          "object": "concat",
+          "image_desc": "连线旁小字标签：concat。",
+          "entities": {
+            "concat": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.6190845070422534,
+            0.7129830985915492,
+            0.7741079812206573,
+            0.744243192488263
+          ]
+        }
+      ],
+      "box": [
+        0.5493661971830959,
+        0.6542469483568069,
+        0.777370892018778,
+        0.7523107981220637
+      ]
+    },
+    {
+      "id": "G4",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "底部浅绿色圆角矩形“Text States”模块：顶部标题文字，下方横向排列浅粉/灰小块文本S序列（正样本与一个灰色负样本）。",
+      "ocr_list": [
+        "Text States",
+        "S^+_1",
+        "S^+_2",
+        "...",
+        "S^+_N",
+        "S_{N+1}^-"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Text States": "Tool"
+      },
+      "entities": {
+        "Text States": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "TB12",
+          "father_id": "G4",
+          "type": "text_block",
+          "object": "Text States",
+          "image_desc": "区域标题文字：Text States。",
+          "entities": {
+            "Text States": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.4221830985915488,
+            0.7743276995305175,
+            0.679366197183098,
+            0.8142431924882629
+          ]
+        },
+        {
+          "id": "TB13",
+          "father_id": "G4",
+          "type": "text_block",
+          "object": "S^+_1",
+          "image_desc": "左起浅粉小块文本：S^+_1。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.11903755868544594,
+            0.8952938967136139,
+            0.2971830985915493,
+            0.9752938967136138
+          ]
+        },
+        {
+          "id": "TB14",
+          "father_id": "G4",
+          "type": "text_block",
+          "object": "S^+_2",
+          "image_desc": "第二个浅粉小块文本：S^+_2。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.32593896713615045,
+            0.8939492957746471,
+            0.5050234741784038,
+            0.973949295774647
+          ]
+        },
+        {
+          "id": "TB15",
+          "father_id": "G4",
+          "type": "text_block",
+          "object": "...",
+          "image_desc": "居中省略号：…。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.5337793427230048,
+            0.9266384976525822,
+            0.5937793427230047,
+            0.9516384976525821
+          ]
+        },
+        {
+          "id": "TB16",
+          "father_id": "G4",
+          "type": "text_block",
+          "object": "S^+_N",
+          "image_desc": "浅粉小块文本：S^+_N。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.6309859154929579,
+            0.8932769953051639,
+            0.8025586854460094,
+            0.9732769953051637
+          ]
+        },
+        {
+          "id": "TB17",
+          "father_id": "G4",
+          "type": "text_block",
+          "object": "S_{N+1}^-",
+          "image_desc": "最右灰色小块文本：S_{N+1}^-。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.813755868544601,
+            0.8926046948356807,
+            0.9737558685446009,
+            0.9726046948356807
+          ]
+        }
+      ],
+      "box": [
+        0.11124413145539908,
+        0.7449154929577464,
+        0.9784507042253521,
+        0.9779830985915493
+      ]
+    }
+  ],
+  "context": "Fig. 4. The process of prompt generation, we show the process of progressive prompts, including high-level prompts and low-level prompts.",
+  "Chinese_context": "图4。提示生成的过程[prompt generation]，我们展示了渐进提示[progressive prompts]的过程，包括高层提示[high-level prompts]和低层提示[low-level prompts]。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

@@ -1,0 +1,681 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；由三个并排的浅灰圆角边框模块构成：左侧“Knowledge Extraction”、中部“Knowledge Validation”、右侧“Syntax Alignment”。各模块内含彩色文字框、文档图标与蓝色“LLM”节点，黑色箭头表示从左到右的处理流程与上下游依赖。",
+  "ocr_list": [
+    "Knowledge extraction prompt template (TABLE III)",
+    "Scenario DSL (Fig. 3)",
+    "Traffic rule",
+    "LLM",
+    "Draft scenario representation",
+    "Knowledge Extraction",
+    "Knowledge validation prompt (TABLE IV)",
+    "Knowledge Validation",
+    "Validated representation",
+    "Syntax alignment prompt template (TABLE V)",
+    "Sunny daytime; intersection solid_line stop_sign; ...",
+    "Scenario representation (Fig. 4)",
+    "Syntax Alignment"
+  ],
+  "ocr_relation_list": [],
+  "entity_list": {
+    "Knowledge Extraction": "Method",
+    "Knowledge extraction prompt template (TABLE III)": "Tool",
+    "Scenario DSL (Fig. 3)": "Tool",
+    "Traffic rule": "Tool",
+    "LLM": "Tool",
+    "Draft scenario representation": "Tool",
+    "Knowledge Validation": "Method",
+    "Knowledge validation prompt (TABLE IV)": "Tool",
+    "Validated representation": "Tool",
+    "Syntax Alignment": "Method",
+    "Syntax alignment prompt template (TABLE V)": "Tool",
+    "Scenario representation (Fig. 4)": "Tool",
+    "Workflow of traffic rule parsing": "Method"
+  },
+  "entities": {
+    "Workflow of traffic rule parsing": "Method"
+  },
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "左侧模块“Knowledge Extraction”：上方浅绿文字框，底部并列两个文档图标及其标签，中间蓝色圆角框“LLM”，其上方橙色文字框“Draft scenario representation”。箭头自底部文档组指向LLM，LLM向上指向草稿表示，并由该草稿向右指向中部模块的LLM。",
+      "ocr_list": [
+        "Knowledge extraction prompt template (TABLE III)",
+        "Scenario DSL (Fig. 3)",
+        "Traffic rule",
+        "LLM",
+        "Draft scenario representation",
+        "Knowledge Extraction"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Knowledge Extraction": "Method",
+        "Knowledge extraction prompt template (TABLE III)": "Tool",
+        "Scenario DSL (Fig. 3)": "Tool",
+        "Traffic rule": "Tool",
+        "LLM": "Tool",
+        "Draft scenario representation": "Tool"
+      },
+      "entities": {
+        "Knowledge Extraction": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "TB0",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "Knowledge extraction prompt template (TABLE III)",
+          "image_desc": "顶部浅绿色框内黑色文字：Knowledge extraction prompt template (TABLE III)。",
+          "entities": {
+            "Knowledge extraction prompt template (TABLE III)": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.04226374504149578,
+            0.16925209171032862,
+            0.21953416460203332,
+            0.3782520917103285
+          ]
+        },
+        {
+          "id": "G4",
+          "father_id": "G1",
+          "type": "group",
+          "image_desc": "左下角输入文档组合：并排的两张纸页图标及其说明文字，形成稳定输入单元。",
+          "ocr_list": [
+            "Scenario DSL (Fig. 3)",
+            "Traffic rule"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "Scenario DSL (Fig. 3)": "Tool",
+            "Traffic rule": "Tool"
+          },
+          "entities": {},
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "G5",
+              "father_id": "G4",
+              "type": "group",
+              "image_desc": "左侧粉色纸页图标与其标签文字组合。",
+              "ocr_list": [
+                "Scenario DSL (Fig. 3)"
+              ],
+              "ocr_relation_list": [],
+              "entity_list": {
+                "Scenario DSL (Fig. 3)": "Tool"
+              },
+              "entities": {
+                "Scenario DSL (Fig. 3)": "Tool"
+              },
+              "caption_extraction": "",
+              "children": [
+                {
+                  "id": "LA0",
+                  "father_id": "G5",
+                  "type": "blobs",
+                  "subtype": "illustration",
+                  "image_desc": "粉色纸页形文档图标，黑色水平线表示文本。",
+                  "caption_extraction": "",
+                  "entities": {
+                    "Scenario DSL (Fig. 3)": "Tool"
+                  },
+                  "children": [],
+                  "box": [
+                    0.06828249597227298,
+                    0.43976436781609185,
+                    0.11156864736065408,
+                    0.606700452188511
+                  ]
+                },
+                {
+                  "id": "TB1",
+                  "father_id": "G5",
+                  "type": "text_block",
+                  "object": "Scenario DSL (Fig. 3)",
+                  "image_desc": "图标下方黑色文字：Scenario DSL (Fig. 3)。",
+                  "entities": {
+                    "Scenario DSL (Fig. 3)": "Tool"
+                  },
+                  "caption_extraction": "",
+                  "children": [],
+                  "box": [
+                    0.04793766838606606,
+                    0.6126988410977069,
+                    0.1446055535247688,
+                    0.7213321554770308
+                  ]
+                }
+              ],
+              "box": [
+                0.046621881050052036,
+                0.4347811319605212,
+                0.1456454787918171,
+                0.7252194772754962
+              ]
+            },
+            {
+              "id": "G6",
+              "father_id": "G4",
+              "type": "group",
+              "image_desc": "右侧灰色纸页圖與其标签文字组合。",
+              "ocr_list": [
+                "Traffic rule"
+              ],
+              "ocr_relation_list": [],
+              "entity_list": {
+                "Traffic rule": "Tool"
+              },
+              "entities": {
+                "Traffic rule": "Tool"
+              },
+              "caption_extraction": "",
+              "children": [
+                {
+                  "id": "LA1",
+                  "father_id": "G6",
+                  "type": "blobs",
+                  "subtype": "illustration",
+                  "image_desc": "灰色紙頁形文檔圖標，黑色水平線表示文本。",
+                  "caption_extraction": "",
+                  "entities": {
+                    "Traffic rule": "Tool"
+                  },
+                  "children": [],
+                  "box": [
+                    0.14927947686933876,
+                    0.43918173171953434,
+                    0.19295824702489706,
+                    0.6056404119789336
+                  ]
+                },
+                {
+                  "id": "TB2",
+                  "father_id": "G6",
+                  "type": "text_block",
+                  "object": "Traffic rule",
+                  "image_desc": "图标下方黑色文字：Traffic rule。",
+                  "entities": {
+                    "Traffic rule": "Tool"
+                  },
+                  "caption_extraction": "",
+                  "children": [],
+                  "box": [
+                    0.14738050173970726,
+                    0.6128166571896617,
+                    0.19425528343013404,
+                    0.7087931000636309
+                  ]
+                }
+              ],
+              "box": [
+                0.14617602859347703,
+                0.4357139941513338,
+                0.19542165901736971,
+                0.7129728720739739
+              ]
+            }
+          ],
+          "box": [
+            0.040640631980829296,
+            0.40860070671378085,
+            0.2198572221545293,
+            0.7390309965747405
+          ]
+        },
+        {
+          "id": "TB3",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "LLM",
+          "image_desc": "中部蓝色圆角框内白色大字：LLM。",
+          "entities": {
+            "LLM": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.264050810283904,
+            0.5155193737053732,
+            0.41301632752528317,
+            0.7471630078659135
+          ]
+        },
+        {
+          "id": "TB4",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "Draft scenario representation",
+          "image_desc": "LLM上方橙色框内黑色文字：Draft scenario representation。",
+          "entities": {
+            "Draft scenario representation": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.26244342905108103,
+            0.16254680624940776,
+            0.4131330842234946,
+            0.37478339628772184
+          ]
+        },
+        {
+          "id": "TB5",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "Knowledge Extraction",
+          "image_desc": "模块底部黑色标题文字：Knowledge Extraction。",
+          "entities": {
+            "Knowledge Extraction": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.1191100821791695,
+            0.8459186669915904,
+            0.3170157318278434,
+            0.9100216346479262
+          ]
+        },
+        {
+          "id": "CR0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从输入文档组合（G4）指向左侧模块LLM（TB3）的黑色水平箭头，表示文档作为LLM的输入。",
+          "caption_extraction": "",
+          "entities": {},
+          "children": [],
+          "box": [
+            0.23628190027483276,
+            0.5937027165157114,
+            0.26628190027483273,
+            0.637451582659789
+          ]
+        },
+        {
+          "id": "CR1",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "自LLM（TB3）向上指向“Draft scenario representation”（TB4）的黑色竖直箭头，表示生成草稿场景表示。",
+          "caption_extraction": "",
+          "entities": {},
+          "children": [],
+          "box": [
+            0.33079369914571566,
+            0.368782438433316,
+            0.3449419194996142,
+            0.5215842471873601
+          ]
+        },
+        {
+          "id": "CR2",
+          "father_id": "G0",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“Draft scenario representation”（TB4）指向中部模块LLM（TB6）的黑色水平箭头，表示将草稿传递给验证阶段。",
+          "caption_extraction": "",
+          "entities": {},
+          "children": [],
+          "box": [
+            0.411575917577136,
+            0.24913266452757094,
+            0.4609921340860782,
+            0.2909034767068757
+          ]
+        }
+      ],
+      "box": [
+        0.010104043973301936,
+        0.042090694935217984,
+        0.4262734386634712,
+        0.9158857479387514
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "中部模块“Knowledge Validation”：顶部蓝色圆角框“LLM”，下方浅绿色框“Knowledge validation prompt (TABLE IV)”向上有箭头指向LLM；LLM右侧输出箭头指向右侧模块的“Validated representation”。底部有模块标题文字。",
+      "ocr_list": [
+        "LLM",
+        "Knowledge validation prompt (TABLE IV)",
+        "Knowledge Validation"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Knowledge Validation": "Method",
+        "LLM": "Tool",
+        "Knowledge validation prompt (TABLE IV)": "Tool"
+      },
+      "entities": {
+        "Knowledge Validation": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "TB6",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "LLM",
+          "image_desc": "顶部蓝色圆角框内白色大字：LLM。",
+          "entities": {
+            "LLM": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.45872656133652895,
+            0.15407876406319826,
+            0.596647306499872,
+            0.38595737717124945
+          ]
+        },
+        {
+          "id": "TB7",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Knowledge validation prompt (TABLE IV)",
+          "image_desc": "下方浅绿色框内黑色文字：Knowledge validation prompt (TABLE IV)。",
+          "entities": {
+            "Knowledge validation prompt (TABLE IV)": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.45951179887088206,
+            0.49417624521072806,
+            0.5959389003966798,
+            0.7248056841720483
+          ]
+        },
+        {
+          "id": "TB8",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Knowledge Validation",
+          "image_desc": "模块底部黑色标题文字：Knowledge Validation。",
+          "entities": {
+            "Knowledge Validation": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.4699128792494209,
+            0.8385639122429355,
+            0.5713623871221039,
+            0.960486454652533
+          ]
+        },
+        {
+          "id": "CR3",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“Knowledge validation prompt (TABLE IV)”（TB7）向上指向LLM（TB6）的黑色竖直箭头，表示验证提示输入到LLM。",
+          "caption_extraction": "",
+          "entities": {},
+          "children": [],
+          "box": [
+            0.5205517241379312,
+            0.37799999999999956,
+            0.5346231130606665,
+            0.5012908391210751
+          ]
+        },
+        {
+          "id": "CR4",
+          "father_id": "G0",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "自中部LLM（TB6）向右指向右侧模块的“Validated representation”（TB9）的黑色水平箭头，表示输出经验证的表示。",
+          "caption_extraction": "",
+          "entities": {},
+          "children": [],
+          "box": [
+            0.5938221436984685,
+            0.24684408973369593,
+            0.6472704195605378,
+            0.29254776410381345
+          ]
+        }
+      ],
+      "box": [
+        0.43572715703396836,
+        0.04198385186087759,
+        0.6143018832162247,
+        0.9667259622544433
+      ]
+    },
+    {
+      "id": "G3",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右侧模块“Syntax Alignment”：左上橙色框“Validated representation”，中部蓝色框“LLM”，左下浅绿色框“Syntax alignment prompt template (TABLE V)”向右箭头指向LLM；右上大灰色框内示例文本“Sunny daytime; intersection solid_line stop_sign; ...”，其下有黑色标签“Scenario representation (Fig. 4)”。LLM向灰色框有向上箭头。",
+      "ocr_list": [
+        "Validated representation",
+        "LLM",
+        "Syntax alignment prompt template (TABLE V)",
+        "Sunny daytime; intersection solid_line stop_sign; ...",
+        "Scenario representation (Fig. 4)",
+        "Syntax Alignment"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Syntax Alignment": "Method",
+        "Validated representation": "Tool",
+        "LLM": "Tool",
+        "Syntax alignment prompt template (TABLE V)": "Tool",
+        "Scenario representation (Fig. 4)": "Tool"
+      },
+      "entities": {
+        "Syntax Alignment": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "TB9",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "Validated representation",
+          "image_desc": "左上橙色框内黑色文字：Validated representation。",
+          "entities": {
+            "Validated representation": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.6438959560266977,
+            0.1649009077616669,
+            0.781309749130146,
+            0.3744315591026628
+          ]
+        },
+        {
+          "id": "TB10",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "LLM",
+          "image_desc": "中部蓝色圆角框内白色大字：LLM。",
+          "entities": {
+            "LLM": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.8197761802255502,
+            0.5261091074015408,
+            0.9571131418978348,
+            0.7569251113548054
+          ]
+        },
+        {
+          "id": "TB11",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "Syntax alignment prompt template (TABLE V)",
+          "image_desc": "左下浅绿色框内黑色文字：Syntax alignment prompt template (TABLE V)。",
+          "entities": {
+            "Syntax alignment prompt template (TABLE V)": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.6439516131215902,
+            0.4941668832839176,
+            0.7813654062250384,
+            0.7243376419858385
+          ]
+        },
+        {
+          "id": "G7",
+          "father_id": "G3",
+          "type": "group",
+          "image_desc": "右上灰色场景表示框与其說明文字的组合单元。",
+          "ocr_list": [
+            "Sunny daytime; intersection solid_line stop_sign; ...",
+            "Scenario representation (Fig. 4)"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "Scenario representation (Fig. 4)": "Tool"
+          },
+          "entities": {
+            "Scenario representation (Fig. 4)": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "TB12",
+              "father_id": "G7",
+              "type": "text_block",
+              "object": "Sunny daytime; intersection solid_line stop_sign; ...",
+              "image_desc": "灰色矩形框内示例文本：Sunny daytime; intersection solid_line stop_sign; ...。",
+              "entities": {},
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.7987761802255524,
+                0.10084731191530256,
+                0.9770520422945178,
+                0.31437700540189273
+              ]
+            },
+            {
+              "id": "TB13",
+              "father_id": "G7",
+              "type": "text_block",
+              "object": "Scenario representation (Fig. 4)",
+              "image_desc": "灰色框下方黑色文字标签：Scenario representation (Fig. 4)。",
+              "entities": {
+                "Scenario representation (Fig. 4)": "Tool"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.8012329176989823,
+                0.3294970858210461,
+                0.9738657243816248,
+                0.44343574590796436
+              ]
+            }
+          ],
+          "box": [
+            0.7974688545009004,
+            0.09603226581644388,
+            0.9783992932862196,
+            0.4493114786835083
+          ]
+        },
+        {
+          "id": "TB14",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "Syntax Alignment",
+          "image_desc": "模块底部黑色标题文字：Syntax Alignment。",
+          "entities": {
+            "Syntax Alignment": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.7332438027158389,
+            0.8380364830835457,
+            0.8937919120533965,
+            0.9020200235571253
+          ]
+        },
+        {
+          "id": "CR5",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“Validated representation”（TB9）指向右侧模块LLM（TB10）的黑色水平箭头，表示以经验证的表示作为输入。",
+          "caption_extraction": "",
+          "entities": {},
+          "children": [],
+          "box": [
+            0.7868590498625825,
+            0.6189764428739697,
+            0.8220435806831554,
+            0.6655335689045933
+          ]
+        },
+        {
+          "id": "CR6",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“Syntax alignment prompt template (TABLE V)”（TB11）指向LLM（TB10）的黑色水平箭头，表示对齐提示输入到LLM。",
+          "caption_extraction": "",
+          "entities": {},
+          "children": [],
+          "box": [
+            0.7885989196214613,
+            0.6155138871965662,
+            0.8232885747938752,
+            0.6679851515643823
+          ]
+        },
+        {
+          "id": "CR7",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "自右侧模块LLM（TB10）向上指向场景表示组合（G7）的黑色竖直箭头，表示生成最终的场景表示。",
+          "caption_extraction": "",
+          "entities": {},
+          "children": [],
+          "box": [
+            0.8810738123282299,
+            0.44488928150765583,
+            0.8956509619159796,
+            0.5319999999999999
+          ]
+        }
+      ],
+      "box": [
+        0.6231935881293745,
+        0.042101667952831656,
+        0.9886140557518646,
+        0.9068147347115596
+      ]
+    }
+  ],
+  "context": "Fig. 5. Workflow of traffic rule parsing. To address these challenges, we propose a novel pipeline (illustrated in Fig. 5) that overcomes the limitations of standard LLM usage. Our approach consists of three key components:",
+  "Chinese_context": "图5。交通规则解析[traffic rule parsing]的工作流程。为了解决这些挑战，我们提出了一种新颖的流程（如图5所示），该流程克服了标准大型语言模型[LLM]使用的局限性。我们的方法由三个关键组件组成：",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

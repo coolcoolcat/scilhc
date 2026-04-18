@@ -1,0 +1,777 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；由上下两部分并列流程示意组成。上部(a) Forward Diffusion：左侧彩色相片图标“Samples Images”经中部圆环加号“Iterative Noise Addition”指向右侧灰度纹理堆叠“Latent Noise Samples”，顶部中央彩色九宫格“Noise”垂直连至中部加噪单元。下部(b) Reverse Diffusion：左侧灰度随机噪声方块“Random Latent Image”经管线与箭头连接到中部圆环减号“Iterative Noise Removal”，并由左上方“Noise Predictor”推断得到“Predicted Noise”向下输入到去噪过程，最终右侧输出“Output Image”；中部管线处有一条向下的支线标注“<Text Embeddings>”。",
+  "ocr_list": [
+    "Noise",
+    "Samples Images",
+    "Iterative Noise Addition",
+    "Latent Noise Samples",
+    "Noise Predictor",
+    "Predicted Noise",
+    "Random Latent Image",
+    "Iterative Noise Removal",
+    "Output Image"
+  ],
+  "ocr_relation_list": [
+    "<Text Embeddings>"
+  ],
+  "entity_list": {
+    "Noise": "Material",
+    "Samples Images": "Material",
+    "Iterative Noise Addition": "Method",
+    "Latent Noise Samples": "Material",
+    "Noise Predictor": "Method",
+    "Predicted Noise": "Material",
+    "Random Latent Image": "Material",
+    "Iterative Noise Removal": "Method",
+    "Output Image": "Material",
+    "<Text Embeddings>": "Material"
+  },
+  "entities": {},
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "顶部中央的“Noise”组合模块：彩色九宫格方块与右侧标签文字形成稳定单元。",
+      "ocr_list": [
+        "Noise"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Noise": "Material"
+      },
+      "entities": {
+        "Noise": "Material"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "由红、绿、黄、蓝等色块构成的九宫格方形噪声图标，纯线稿/填色风格；与右侧文字成对出现。",
+          "caption_extraction": "",
+          "entities": {
+            "Noise": "Material"
+          },
+          "children": [],
+          "box": [
+            0.37633331980189993,
+            0.01756943744329063,
+            0.5747319824657928,
+            0.13024323412066618
+          ]
+        },
+        {
+          "id": "TB0",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "Noise",
+          "image_desc": "右侧黑色文字：Noise。",
+          "entities": {
+            "Noise": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.579075678366062,
+            0.04901395543028971,
+            0.671649762964584,
+            0.07901395543028968
+          ]
+        }
+      ],
+      "box": [
+        0.3699661655329672,
+        0.0148882579327334,
+        0.678142121528746,
+        0.1332673788118543
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "上部左侧“Samples Images”组合模块：彩色相片叠层图标与下方标签文字组成单元。",
+      "ocr_list": [
+        "Samples Images"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Samples Images": "Material"
+      },
+      "entities": {
+        "Samples Images": "Material"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA1",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "三张彩色相片叠放的线稿图标，前景为蓝色山与黄色太阳的简化图。",
+          "caption_extraction": "",
+          "entities": {
+            "Samples Images": "Material"
+          },
+          "children": [],
+          "box": [
+            0.024111106600633262,
+            0.16910477366670015,
+            0.2667592757976779,
+            0.2990279009980843
+          ]
+        },
+        {
+          "id": "TB1",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Samples Images",
+          "image_desc": "图标下方黑色文字：Samples Images。",
+          "entities": {
+            "Samples Images": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.07949999999999977,
+            0.33005219780219713,
+            0.21324999999999963,
+            0.37924175824175754
+          ]
+        }
+      ],
+      "box": [
+        0.019999999999999976,
+        0.16698626373626363,
+        0.26999999999999985,
+        0.38108516483516475
+      ]
+    },
+    {
+      "id": "G3",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "上部中间“Iterative Noise Addition”组合模块：圆环加号与环绕的蓝色旋转箭头图标，下方说明文字。",
+      "ocr_list": [
+        "Iterative Noise Addition"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Iterative Noise Addition": "Method"
+      },
+      "entities": {
+        "Iterative Noise Addition": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA2",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "绿色圆形加号位于灰蓝圆环内，周围有蓝色半环形循环箭头，表示迭代加噪过程。",
+          "caption_extraction": "",
+          "entities": {
+            "Iterative Noise Addition": "Method"
+          },
+          "children": [],
+          "box": [
+            0.38558331980189997,
+            0.19565782841012186,
+            0.5561203823983112,
+            0.30418993850186504
+          ]
+        },
+        {
+          "id": "TB2",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "Iterative Noise Addition",
+          "image_desc": "下方黑色文字：Iterative Noise Addition。",
+          "entities": {
+            "Iterative Noise Addition": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.364138893399366,
+            0.3304595977417079,
+            0.5791388933993656,
+            0.37544036697247735
+          ]
+        }
+      ],
+      "box": [
+        0.3594537022002108,
+        0.19330338239741926,
+        0.5847592757976782,
+        0.37785283294686944
+      ]
+    },
+    {
+      "id": "G4",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "上部右侧“Latent Noise Samples”组合模块：灰度噪声纹理图像的多张叠层与右侧标签文字构成单元。",
+      "ocr_list": [
+        "Latent Noise Samples"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Latent Noise Samples": "Material"
+      },
+      "entities": {
+        "Latent Noise Samples": "Material"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "SI0",
+          "father_id": "G4",
+          "type": "blobs",
+          "subtype": "image",
+          "image_desc": "三张灰度纹理噪声图像叠放的位图，带圆角边框与杂点纹理。",
+          "caption_extraction": "",
+          "entities": {
+            "Latent Noise Samples": "Material"
+          },
+          "children": [],
+          "box": [
+            0.7678987043830636,
+            0.18874868301508055,
+            0.9740000000000006,
+            0.3021043956043958
+          ]
+        },
+        {
+          "id": "TB3",
+          "father_id": "G4",
+          "type": "text_block",
+          "object": "Latent Noise Samples",
+          "image_desc": "右侧黑色文字：Latent Noise Samples。",
+          "entities": {
+            "Latent Noise Samples": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.7908401113757596,
+            0.3314064530443695,
+            0.9819537022002112,
+            0.379293956043955
+          ]
+        }
+      ],
+      "box": [
+        0.763296297799789,
+        0.18662125718318381,
+        0.9868888933993669,
+        0.38262125718318385
+      ]
+    },
+    {
+      "id": "CR0",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从顶部“Noise”（G1）垂直连接到中部“Iterative Noise Addition”（G3）的黑色竖线/箭头，表示噪声被输入到迭代加噪过程。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.46686110660063335,
+        0.12835235406795037,
+        0.48225,
+        0.1989945559028128
+      ]
+    },
+    {
+      "id": "CR1",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从左侧“Samples Images”（G2）指向中部“Iterative Noise Addition”（G3）的黑色箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.25999999999999973,
+        0.22905219780219777,
+        0.3787499999999998,
+        0.2695879120879121
+      ]
+    },
+    {
+      "id": "CR2",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从中部“Iterative Noise Addition”（G3）指向右侧“Latent Noise Samples”（G4）的黑色水平箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.5724999999999998,
+        0.2314313186813185,
+        0.7757499999999997,
+        0.2679148351648351
+      ]
+    },
+    {
+      "id": "G5",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "下部左上“Noise Predictor”组合模块：神经网络节点-连线示意与上方标签文字形成单元。",
+      "ocr_list": [
+        "Noise Predictor"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Noise Predictor": "Method"
+      },
+      "entities": {
+        "Noise Predictor": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA3",
+          "father_id": "G5",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "由多层彩色节点与连线构成的神经网络示意图标。",
+          "caption_extraction": "",
+          "entities": {
+            "Noise Predictor": "Method"
+          },
+          "children": [],
+          "box": [
+            0.20649999999999966,
+            0.527947802197802,
+            0.3802499999999995,
+            0.6411895604395608
+          ]
+        },
+        {
+          "id": "TB4",
+          "father_id": "G5",
+          "type": "text_block",
+          "object": "Noise Predictor",
+          "image_desc": "图标上方黑色文字：Noise Predictor。",
+          "entities": {
+            "Noise Predictor": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.18251851100105557,
+            0.508241758241758,
+            0.38002778679873345,
+            0.5293269230769231
+          ]
+        }
+      ],
+      "box": [
+        0.17717591540147754,
+        0.5006730769230759,
+        0.3885740845985221,
+        0.6447582417582411
+      ]
+    },
+    {
+      "id": "G6",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "下部中上“Predicted Noise”组合模块：彩色九宫格方块与右侧标签文字配对出现。",
+      "ocr_list": [
+        "Predicted Noise"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Predicted Noise": "Material"
+      },
+      "entities": {
+        "Predicted Noise": "Material"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA4",
+          "father_id": "G6",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "彩色九宫格方形图标（红绿黄蓝块），表示预测的噪声。",
+          "caption_extraction": "",
+          "entities": {
+            "Predicted Noise": "Material"
+          },
+          "children": [],
+          "box": [
+            0.4030462977997893,
+            0.6136389757031957,
+            0.5492129779978892,
+            0.6967582417582415
+          ]
+        },
+        {
+          "id": "TB5",
+          "father_id": "G6",
+          "type": "text_block",
+          "object": "Predicted Noise",
+          "image_desc": "右侧黑色文字：Predicted Noise。",
+          "entities": {
+            "Predicted Noise": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.54475,
+            0.6379999999999989,
+            0.66475,
+            0.6767060439560427
+          ]
+        }
+      ],
+      "box": [
+        0.39875000000000044,
+        0.6099999999999998,
+        0.6705,
+        0.6999999999999997
+      ]
+    },
+    {
+      "id": "G7",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "下部左侧“Random Latent Image”组合模块：单张灰度噪声方块与下方标签文字组成单元。",
+      "ocr_list": [
+        "Random Latent Image"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Random Latent Image": "Material"
+      },
+      "entities": {
+        "Random Latent Image": "Material"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "SI1",
+          "father_id": "G7",
+          "type": "blobs",
+          "subtype": "image",
+          "image_desc": "单张灰度纹理噪声位图，圆角矩形，呈随机颗粒。",
+          "caption_extraction": "",
+          "entities": {
+            "Random Latent Image": "Material"
+          },
+          "children": [],
+          "box": [
+            0.044129617601688646,
+            0.7227335668918239,
+            0.18849999999999972,
+            0.7963269230769223
+          ]
+        },
+        {
+          "id": "TB6",
+          "father_id": "G7",
+          "type": "text_block",
+          "object": "Random Latent Image",
+          "image_desc": "下方黑色文字：Random Latent Image。",
+          "entities": {
+            "Random Latent Image": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.01976851100105546,
+            0.8103363494303859,
+            0.2185185110010555,
+            0.8514215142655503
+          ]
+        }
+      ],
+      "box": [
+        0.014999999999999987,
+        0.720000000000001,
+        0.22124999999999978,
+        0.8535164835164846
+      ]
+    },
+    {
+      "id": "G8",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "下部中间“Iterative Noise Removal”组合模块：红色圆形减号与环绕蓝色循环箭头的图标，底部说明文字。",
+      "ocr_list": [
+        "Iterative Noise Removal"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Iterative Noise Removal": "Method"
+      },
+      "entities": {
+        "Iterative Noise Removal": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA5",
+          "father_id": "G8",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "红色圆形减号位于灰蓝圆环内，周围蓝色半环形旋转箭头，表示迭代去噪过程。",
+          "caption_extraction": "",
+          "entities": {
+            "Iterative Noise Removal": "Method"
+          },
+          "children": [],
+          "box": [
+            0.4007777867987335,
+            0.7153207228551265,
+            0.5407777867987336,
+            0.8053207228551267
+          ]
+        },
+        {
+          "id": "TB7",
+          "father_id": "G8",
+          "type": "text_block",
+          "object": "Iterative Noise Removal",
+          "image_desc": "下方黑色文字：Iterative Noise Removal。",
+          "entities": {
+            "Iterative Noise Removal": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.3835925955995775,
+            0.8168807339449559,
+            0.5648425955995774,
+            0.854724140538363
+          ]
+        }
+      ],
+      "box": [
+        0.3803148088008441,
+        0.711880355882649,
+        0.5686666801981004,
+        0.8578281580804509
+      ]
+    },
+    {
+      "id": "G9",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "下部右侧“Output Image”组合模块：彩色相片样式图标与右侧标签文字形成单元。",
+      "ocr_list": [
+        "Output Image"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Output Image": "Material"
+      },
+      "entities": {
+        "Output Image": "Material"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA6",
+          "father_id": "G9",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "方形彩色图标，蓝色天空与橙色山丘、黄色圆形太阳的简化图。",
+          "caption_extraction": "",
+          "entities": {
+            "Output Image": "Material"
+          },
+          "children": [],
+          "box": [
+            0.8210648088008443,
+            0.714999621937695,
+            0.9682500000000002,
+            0.7992656769835669
+          ]
+        },
+        {
+          "id": "TB8",
+          "father_id": "G9",
+          "type": "text_block",
+          "object": "Output Image",
+          "image_desc": "右侧黑色文字：Output Image。",
+          "entities": {
+            "Output Image": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.8095000000000012,
+            0.8144313186813187,
+            0.9815000000000014,
+            0.8382225274725276
+          ]
+        }
+      ],
+      "box": [
+        0.8057500000000007,
+        0.7119999999999994,
+        0.9852500000000006,
+        0.8406538461538461
+      ]
+    },
+    {
+      "id": "CR3",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Random Latent Image”（G7）经弯折管线指向左上“Noise Predictor”（G5）的黑色箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.10474999999999998,
+        0.5676480239943541,
+        0.21409259559957786,
+        0.7226480239943541
+      ]
+    },
+    {
+      "id": "CR4",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Noise Predictor”（G5）指向“Predicted Noise”（G6）的黑色短水平箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.37234259559957705,
+        0.5791746899889103,
+        0.49834259559957705,
+        0.6168807339449547
+      ]
+    },
+    {
+      "id": "CR5",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Predicted Noise”（G6）垂直向下连接到“Iterative Noise Removal”（G8）的黑色竖線/箭头，表示利用预测噪声进行去噪。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.4646851911991554,
+        0.6951373626373626,
+        0.4834051560711999,
+        0.7161539477363711
+      ]
+    },
+    {
+      "id": "CR6",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从左侧“Random Latent Image”（G7）沿中部水平管线连接到“Iterative Noise Removal”（G8）的黑色直线连接。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.1984814889989444,
+        0.7526299274120375,
+        0.41566668019809966,
+        0.7620942131263232
+      ]
+    },
+    {
+      "id": "CR7",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Iterative Noise Removal”（G8）指向右侧“Output Image”（G9）的黑色水平箭头，表示生成最终输出图像。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.5355462977997891,
+        0.7433787428168162,
+        0.8325462977997887,
+        0.7712076570218767
+      ]
+    },
+    {
+      "id": "GR0",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "下部中间管线旁的最小关系组：一条自水平主干向下的黑色垂直支线与其说明文字，用于标注条件输入。",
+      "ocr_list": [],
+      "ocr_relation_list": [
+        "<Text Embeddings>"
+      ],
+      "entity_list": {
+        "<Text Embeddings>": "Material"
+      },
+      "entities": {},
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "CR8",
+          "father_id": "GR0",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从中部水平流程线（靠近“Iterative Noise Removal”G8）垂直向下的黑色连线，连接到说明文字，表示文本嵌入作为条件。",
+          "caption_extraction": "",
+          "entities": [],
+          "children": [],
+          "box": [
+            0.666,
+            0.7553968393991335,
+            0.6797500000000001,
+            0.8870177185200128
+          ]
+        },
+        {
+          "id": "TB9",
+          "father_id": "GR0",
+          "type": "text_block",
+          "object": "<Text Embeddings>",
+          "image_desc": "支线附近黑色文字：<Text Embeddings>。",
+          "entities": {
+            "<Text Embeddings>": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.5468611066006333,
+            0.8895164835164837,
+            0.8001388933993664,
+            0.9122225274725277
+          ]
+        }
+      ],
+      "box": [
+        0.5425000000000001,
+        0.751895604395605,
+        0.8051203823983113,
+        0.9145863998386938
+      ]
+    }
+  ],
+  "context": "Fig. 5. Overview of the general workflow of Mamba: the Convolutional (Conv) layer extracts relevant features from input data, focusing on spatial or temporal patterns; the Selective SSM layer filters and selects the most relevant latent states from the extracted features.",
+  "Chinese_context": "图5。Mamba[Mamba]的一般工作流程概述：卷积层[Convolutional (Conv) layer]从输入数据中提取相关特征，侧重于空间或时间模式；选择性SSM层[Selective SSM layer]从提取的特征中过滤并选择最相关的潜在状态。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

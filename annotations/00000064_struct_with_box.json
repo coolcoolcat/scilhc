@@ -1,0 +1,1008 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；左侧为黄色圆角矩形“X”的输入模块，中心为虚线边框的“Condensation Stage”阶段，右侧为虚线边框的“Summarization Stage”阶段。中心阶段内左侧为数据切分的橙色叠片“x1,…,xn”，向右分别产生上方橙红色叠片“f1,…,fn”（第一阶段摘要）与下方橙红色叠片“e1,…,en”（事件列表）。右侧阶段内有左向梯形“Summarizer”与右侧红色圆角矩形“Y'”的最终摘要。多条白色箭头连接并带文字标签：从输入到中心阶段的“Topic Segmentation”，从数据切分到两种结果的“First Stage Summary”和“Event List Generation”，从中心到右侧阶段的“Concatenation”，从输入到底部黄色“lead(k, X)”的“Lead-k Injection”，以及右侧阶段内的“Inference”。",
+  "ocr_list": [
+    "X",
+    "Input document",
+    "Condensation Stage",
+    "x1, ..., xn",
+    "Data Splits",
+    "f1, ..., fn",
+    "First Stage Summary",
+    "e1, ..., en",
+    "Event List",
+    "lead(k, X)",
+    "Summarization Stage",
+    "Summarizer",
+    "Y'",
+    "Final Summary"
+  ],
+  "ocr_relation_list": [
+    "Topic Segmentation",
+    "Event List Generation",
+    "Lead-k Injection",
+    "Concatenation",
+    "Inference"
+  ],
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "左侧输入模块：黄色圆角矩形内文字“X”，其左侧/上方有说明文字“Input document”。",
+      "ocr_list": [
+        "X",
+        "Input document"
+      ],
+      "ocr_relation_list": [],
+      "children": [
+        {
+          "id": "LA0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "黄色圆角矩形图形（输入容器）。",
+          "children": [],
+          "caption_extraction": "",
+          "entities": {
+            "Input document": "Material"
+          },
+          "box": [
+            0.014561884827606859,
+            0.34553356890459325,
+            0.1083549882758827,
+            0.4640163275252829
+          ]
+        },
+        {
+          "id": "TB0",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "X",
+          "image_desc": "矩形内黑色文字：X。",
+          "children": [],
+          "entities": {},
+          "box": [
+            0.05153921385583135,
+            0.3763557126030624,
+            0.07353200611286675,
+            0.4353557126030624
+          ]
+        },
+        {
+          "id": "TB1",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "Input document",
+          "image_desc": "矩形左侧黑色说明文字：Input document。",
+          "children": [],
+          "entities": {
+            "Input document": "Material"
+          },
+          "box": [
+            0.026016066583098383,
+            0.30179489054059516,
+            0.09834317648903759,
+            0.33964790219731084
+          ]
+        }
+      ],
+      "entity_list": {
+        "Input document": "Material"
+      },
+      "entities": {
+        "Input document": "Material"
+      },
+      "caption_extraction": "",
+      "box": [
+        0.013113608965537898,
+        0.2986914016489989,
+        0.10963119959247553,
+        0.468510011778563
+      ]
+    },
+    {
+      "id": "GR0",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "从输入模块（G1）指向中部“Condensation Stage”（G2）的白色水平箭头，标签为“Topic Segmentation”。",
+      "ocr_list": [],
+      "ocr_relation_list": [
+        "Topic Segmentation"
+      ],
+      "children": [
+        {
+          "id": "CR0",
+          "father_id": "GR0",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "左到中部的白色水平箭头，起点为G1，终点为G2。",
+          "children": [],
+          "box": [
+            0.10975531849531651,
+            0.3759119653953939,
+            0.22792773228842017,
+            0.42182575849884196
+          ]
+        },
+        {
+          "id": "TB2",
+          "father_id": "GR0",
+          "type": "text_block",
+          "object": "Topic Segmentation",
+          "image_desc": "箭头上方黑色文字：Topic Segmentation。",
+          "children": [],
+          "entities": {
+            "Topic Segmentation": "Method"
+          },
+          "box": [
+            0.11430539153607838,
+            0.3493284594451883,
+            0.20269260811912504,
+            0.3894065228869655
+          ]
+        }
+      ],
+      "entity_list": {
+        "Topic Segmentation": "Method"
+      },
+      "entities": {},
+      "caption_extraction": "",
+      "box": [
+        0.10838191404391154,
+        0.3435262580723769,
+        0.22963840733543994,
+        0.42668512651801205
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "中部“Condensation Stage”虚线矩形区域：左侧橙色叠片为数据切分，中右两组橙红色叠片为第一阶段摘要与事件列表。区域顶部标题“Condensation Stage”。",
+      "ocr_list": [
+        "Condensation Stage",
+        "x1, ..., xn",
+        "Data Splits",
+        "f1, ..., fn",
+        "First Stage Summary",
+        "e1, ..., en",
+        "Event List"
+      ],
+      "ocr_relation_list": [
+        "Event List Generation"
+      ],
+      "children": [
+        {
+          "id": "TB3",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Condensation Stage",
+          "image_desc": "区域顶部标题文字：Condensation Stage。",
+          "children": [],
+          "entities": {
+            "Condensation Stage": "Method"
+          },
+          "box": [
+            0.3445320061128668,
+            0.036630620202266324,
+            0.48244827586206895,
+            0.09155076966816937
+          ]
+        },
+        {
+          "id": "G3",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "左侧数据切分模块：一组橙色层叠的圆角卡片图形，上方文字“Data Splits”，卡片内文字“x1, ... , xn”。",
+          "ocr_list": [
+            "x1, ..., xn",
+            "Data Splits"
+          ],
+          "ocr_relation_list": [],
+          "children": [
+            {
+              "id": "LA1",
+              "father_id": "G3",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "多层橙色圆角矩形叠片，表示数据切分集合。",
+              "children": [],
+              "caption_extraction": "",
+              "entities": {
+                "Data Splits": "Material"
+              },
+              "box": [
+                0.233439067774308,
+                0.32447366069615385,
+                0.3614512288087801,
+                0.5261270460176276
+              ]
+            },
+            {
+              "id": "TB4",
+              "father_id": "G3",
+              "type": "text_block",
+              "object": "x1, ..., xn",
+              "image_desc": "叠片内黑色文字：x1, ... , xn。",
+              "children": [],
+              "entities": {
+                "x1, ..., xn": "Material"
+              },
+              "box": [
+                0.27953200611286677,
+                0.4501306608180007,
+                0.3501678097492232,
+                0.48999999999999994
+              ]
+            },
+            {
+              "id": "TB5",
+              "father_id": "G3",
+              "type": "text_block",
+              "object": "Data Splits",
+              "image_desc": "叠片上方黑色说明文字：Data Splits。",
+              "children": [],
+              "entities": {
+                "Data Splits": "Material"
+              },
+              "box": [
+                0.27080031119124054,
+                0.27531213191990533,
+                0.31941084015673715,
+                0.31617511473944976
+              ]
+            }
+          ],
+          "entity_list": {
+            "Data Splits": "Material",
+            "x1, ..., xn": "Material"
+          },
+          "entities": {
+            "Data Splits": "Material"
+          },
+          "caption_extraction": "",
+          "box": [
+            0.23258160285267085,
+            0.2706007067137804,
+            0.36244236996864615,
+            0.5293992932862186
+          ]
+        },
+        {
+          "id": "G4",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "右上输出模块：第一阶段摘要，一组偏红的圆角卡片叠片，旁/上方文字“First Stage Summary”，叠片内文字“f1, ... , fn”。",
+          "ocr_list": [
+            "f1, ..., fn",
+            "First Stage Summary"
+          ],
+          "ocr_relation_list": [],
+          "children": [
+            {
+              "id": "LA2",
+              "father_id": "G4",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "多层橙红色圆角矩形叠片，表示第一阶段摘要集合。",
+              "children": [],
+              "caption_extraction": "",
+              "entities": {
+                "First Stage Summary": "Material"
+              },
+              "box": [
+                0.49618292373040584,
+                0.1977694650907762,
+                0.6239461484639417,
+                0.39876859185248353
+              ]
+            },
+            {
+              "id": "TB6",
+              "father_id": "G4",
+              "type": "text_block",
+              "object": "f1, ..., fn",
+              "image_desc": "叠片内黑色文字：f1, ... , fn。",
+              "children": [],
+              "entities": {
+                "f1, ..., fn": "Material"
+              },
+              "box": [
+                0.5439129675548633,
+                0.3125589537386781,
+                0.6134049342633143,
+                0.3666941838268141
+              ]
+            },
+            {
+              "id": "TB7",
+              "father_id": "G4",
+              "type": "text_block",
+              "object": "First Stage Summary",
+              "image_desc": "模块说明文字：First Stage Summary。",
+              "children": [],
+              "entities": {
+                "First Stage Summary": "Material"
+              },
+              "box": [
+                0.5108528608777558,
+                0.15135658584135478,
+                0.6027438559560985,
+                0.19392102270419545
+              ]
+            }
+          ],
+          "entity_list": {
+            "First Stage Summary": "Material",
+            "f1, ..., fn": "Material"
+          },
+          "entities": {
+            "First Stage Summary": "Material"
+          },
+          "caption_extraction": "",
+          "box": [
+            0.49494284626960344,
+            0.14651354534746744,
+            0.6250617577742761,
+            0.4032186954226066
+          ]
+        },
+        {
+          "id": "G5",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "右下输出模块：事件列表，一组橙红色圆角卡片叠片，旁/上方文字“Event List”，叠片内文字“e1, ... , en”。",
+          "ocr_list": [
+            "e1, ..., en",
+            "Event List"
+          ],
+          "ocr_relation_list": [],
+          "children": [
+            {
+              "id": "LA3",
+              "father_id": "G5",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "多层橙红色圆角矩形叠片，表示事件列表集合。",
+              "children": [],
+              "caption_extraction": "",
+              "entities": {
+                "Event List": "Material"
+              },
+              "box": [
+                0.49741379310344774,
+                0.4535335689045932,
+                0.6245638851724028,
+                0.6597677186141906
+              ]
+            },
+            {
+              "id": "TB8",
+              "father_id": "G5",
+              "type": "text_block",
+              "object": "e1, ..., en",
+              "image_desc": "叠片内黑色文字：e1, ... , en。",
+              "children": [],
+              "entities": {
+                "e1, ..., en": "Material"
+              },
+              "box": [
+                0.5452413793103444,
+                0.5754092644490474,
+                0.6180344827586199,
+                0.62404719548353
+              ]
+            },
+            {
+              "id": "TB9",
+              "father_id": "G5",
+              "type": "text_block",
+              "object": "Event List",
+              "image_desc": "模块说明文字：Event List。",
+              "children": [],
+              "entities": {
+                "Event List": "Material"
+              },
+              "box": [
+                0.536896551724137,
+                0.6724727874578614,
+                0.5832764886429306,
+                0.7068478908674786
+              ]
+            }
+          ],
+          "entity_list": {
+            "Event List": "Material",
+            "e1, ..., en": "Material"
+          },
+          "entities": {
+            "Event List": "Material"
+          },
+          "caption_extraction": "",
+          "box": [
+            0.4959293833855886,
+            0.44855986759270544,
+            0.6258039626332053,
+            0.7111542991755005
+          ]
+        },
+        {
+          "id": "GR1",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "从数据切分模块（G3）指向右上第一阶段摘要模块（G4）的白色水平箭头，标签为“First Stage Summary”。",
+          "ocr_list": [],
+          "ocr_relation_list": [
+            "First Stage Summary"
+          ],
+          "children": [
+            {
+              "id": "CR1",
+              "father_id": "GR1",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "从G3到G4的白色水平箭头。",
+              "children": [],
+              "box": [
+                0.3720929383385592,
+                0.2585353559969131,
+                0.48467914523511096,
+                0.33418782746435977
+              ]
+            },
+            {
+              "id": "TB11",
+              "father_id": "GR1",
+              "type": "text_block",
+              "object": "First Stage Summary",
+              "image_desc": "箭头上方黑色文字：First Stage Summary。",
+              "children": [],
+              "entities": {
+                "First Stage Summary": "Method"
+              },
+              "box": [
+                0.3728978535736799,
+                0.33842920677470406,
+                0.4831274210971793,
+                0.3857050688436694
+              ]
+            }
+          ],
+          "entity_list": {
+            "First Stage Summary": "Method"
+          },
+          "entities": {},
+          "caption_extraction": "",
+          "box": [
+            0.37060392457681907,
+            0.25487017180455657,
+            0.4862880231034378,
+            0.3901551724137925
+          ]
+        },
+        {
+          "id": "GR2",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "从数据切分模块（G3）指向右下事件列表模块（G5）的白色水平箭头，标签为“Event List Generation”。",
+          "ocr_list": [],
+          "ocr_relation_list": [
+            "Event List Generation"
+          ],
+          "children": [
+            {
+              "id": "CR2",
+              "father_id": "GR2",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "从G3到G5的白色水平箭头。",
+              "children": [],
+              "box": [
+                0.3699999999999997,
+                0.475448275862069,
+                0.485172413793103,
+                0.5600000000000002
+              ]
+            },
+            {
+              "id": "TB12",
+              "father_id": "GR2",
+              "type": "text_block",
+              "object": "Event List Generation",
+              "image_desc": "箭头上方黑色文字：Event List Generation。",
+              "children": [],
+              "entities": {
+                "Event List Generation": "Method"
+              },
+              "box": [
+                0.36957404586207904,
+                0.5652885747938758,
+                0.4841185622570454,
+                0.6026179887088262
+              ]
+            }
+          ],
+          "entity_list": {
+            "Event List Generation": "Method"
+          },
+          "entities": {},
+          "caption_extraction": "",
+          "box": [
+            0.3681467898746163,
+            0.47165243085171216,
+            0.4869057598118988,
+            0.6081152877624787
+          ]
+        }
+      ],
+      "entity_list": {
+        "Condensation Stage": "Method",
+        "Data Splits": "Material",
+        "x1, ..., xn": "Material",
+        "First Stage Summary": "Material",
+        "f1, ..., fn": "Material",
+        "Event List": "Material",
+        "e1, ..., en": "Material",
+        "Event List Generation": "Method"
+      },
+      "entities": {
+        "Condensation Stage": "Method"
+      },
+      "caption_extraction": "",
+      "box": [
+        0.2038962024765101,
+        0.029912838633686826,
+        0.6387543658934015,
+        0.733896592339872
+      ]
+    },
+    {
+      "id": "GR3",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "从输入模块（G1）的“X”指向底部黄色“lead(k, X)”（G6）的白色水平箭头，标签为“Lead-k Injection”。",
+      "ocr_list": [],
+      "ocr_relation_list": [
+        "Lead-k Injection"
+      ],
+      "children": [
+        {
+          "id": "CR3",
+          "father_id": "GR3",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从G1到G6的白色水平箭头。",
+          "children": [],
+          "box": [
+            0.059633803291559435,
+            0.4667985459567025,
+            0.4432968819435714,
+            0.9275000406157325
+          ]
+        },
+        {
+          "id": "TB13",
+          "father_id": "GR3",
+          "type": "text_block",
+          "object": "Lead-k Injection",
+          "image_desc": "箭头下方黑色文字：Lead-k Injection。",
+          "children": [],
+          "entities": {
+            "Lead-k Injection": "Method"
+          },
+          "box": [
+            0.2140190195298097,
+            0.8485699199870025,
+            0.2883044389341634,
+            0.8934900694529053
+          ]
+        }
+      ],
+      "entity_list": {
+        "Lead-k Injection": "Method"
+      },
+      "entities": {},
+      "caption_extraction": "",
+      "box": [
+        0.05781672702196608,
+        0.4626197758011458,
+        0.4447990093416981,
+        0.9327350635636251
+      ]
+    },
+    {
+      "id": "G6",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "底部注入模块：黄色圆角矩形内文字“lead(k, X)”。",
+      "ocr_list": [
+        "lead(k, X)"
+      ],
+      "ocr_relation_list": [],
+      "children": [
+        {
+          "id": "LA4",
+          "father_id": "G6",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "黄色圆角矩形图形（底部注入容器）。",
+          "children": [],
+          "caption_extraction": "",
+          "entities": {
+            "lead(k, X)": "Material"
+          },
+          "box": [
+            0.4477720835736699,
+            0.8445535924617198,
+            0.542254842194359,
+            0.9645535924617198
+          ]
+        },
+        {
+          "id": "TB10",
+          "father_id": "G6",
+          "type": "text_block",
+          "object": "lead(k, X)",
+          "image_desc": "矩形内黑色文字：lead(k, X)。",
+          "children": [],
+          "entities": {
+            "lead(k, X)": "Material"
+          },
+          "box": [
+            0.4637014669592592,
+            0.8802178221843132,
+            0.5262055947021821,
+            0.9344837130904508
+          ]
+        }
+      ],
+      "entity_list": {
+        "lead(k, X)": "Material"
+      },
+      "entities": {
+        "lead(k, X)": "Material"
+      },
+      "caption_extraction": "",
+      "box": [
+        0.44629227789969095,
+        0.8404011209942718,
+        0.5442279164263301,
+        0.9680708338410288
+      ]
+    },
+    {
+      "id": "GR5",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "从中部“Condensation Stage”（G2）指向右侧“Summarizer”（G8）的白色水平箭头，标签为“Concatenation”。",
+      "ocr_list": [],
+      "ocr_relation_list": [
+        "Concatenation"
+      ],
+      "children": [
+        {
+          "id": "CR5",
+          "father_id": "GR5",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从G2到G8的白色水平箭头。",
+          "children": [],
+          "box": [
+            0.5420555026332261,
+            0.4016805572478776,
+            0.7365714421629943,
+            0.9139555866942849
+          ]
+        },
+        {
+          "id": "TB14",
+          "father_id": "GR5",
+          "type": "text_block",
+          "object": "Concatenation",
+          "image_desc": "箭头旁黑色文字：Concatenation。",
+          "children": [],
+          "entities": {
+            "Concatenation": "Method"
+          },
+          "box": [
+            0.6443103448275854,
+            0.36843917793753245,
+            0.7089839334169012,
+            0.3998793103448271
+          ]
+        }
+      ],
+      "entity_list": {
+        "Concatenation": "Method"
+      },
+      "entities": {},
+      "caption_extraction": "",
+      "box": [
+        0.5406417095297781,
+        0.36337935096056173,
+        0.7383615926645591,
+        0.9191334429958152
+      ]
+    },
+    {
+      "id": "G7",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右侧“Summarization Stage”虚线矩形区域：左侧梯形汇总器“Summarizer”，右侧红色圆角矩形“Y'”，顶部标题“Summarization Stage”。",
+      "ocr_list": [
+        "Summarization Stage",
+        "Summarizer",
+        "Y'",
+        "Final Summary"
+      ],
+      "ocr_relation_list": [
+        "Inference"
+      ],
+      "children": [
+        {
+          "id": "TB15",
+          "father_id": "G7",
+          "type": "text_block",
+          "object": "Summarization Stage",
+          "image_desc": "区域顶部标题文字：Summarization Stage。",
+          "children": [],
+          "entities": {
+            "Summarization Stage": "Method"
+          },
+          "box": [
+            0.78245287990595,
+            0.16545276390073527,
+            0.9207711309717552,
+            0.2141342756183748
+          ]
+        },
+        {
+          "id": "G8",
+          "father_id": "G7",
+          "type": "group",
+          "image_desc": "左侧汇总器模块：梯形/漏斗形图标内文字“Summarizer”。",
+          "ocr_list": [
+            "Summarizer"
+          ],
+          "ocr_relation_list": [],
+          "children": [
+            {
+              "id": "LA5",
+              "father_id": "G8",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "白色梯形/漏斗形图形，表示汇总器。",
+              "children": [],
+              "caption_extraction": "",
+              "entities": {
+                "Summarizer": "Tool"
+              },
+              "box": [
+                0.7391471391222434,
+                0.2917785630153122,
+                0.7966807963322796,
+                0.5599999999999999
+              ]
+            },
+            {
+              "id": "TB16",
+              "father_id": "G8",
+              "type": "text_block",
+              "object": "Summarizer",
+              "image_desc": "梯形内黑色文字：Summarizer。",
+              "children": [],
+              "entities": {
+                "Summarizer": "Tool"
+              },
+              "box": [
+                0.7627106750470203,
+                0.33371142520612507,
+                0.772623991849511,
+                0.517110718492344
+              ]
+            }
+          ],
+          "entity_list": {
+            "Summarizer": "Tool"
+          },
+          "entities": {
+            "Summarizer": "Tool"
+          },
+          "caption_extraction": "",
+          "box": [
+            0.7377871975548531,
+            0.28824403964095674,
+            0.7977216871811122,
+            0.5633401225182602
+          ]
+        },
+        {
+          "id": "G9",
+          "father_id": "G7",
+          "type": "group",
+          "image_desc": "右侧最终摘要模块：红色圆角矩形“Y'”，其上方说明文字“Final Summary”。",
+          "ocr_list": [
+            "Y'",
+            "Final Summary"
+          ],
+          "ocr_relation_list": [],
+          "children": [
+            {
+              "id": "LA6",
+              "father_id": "G9",
+              "type": "blobs",
+              "subtype": "illustration",
+              "image_desc": "红色圆角矩形图形（最终摘要容器）。",
+              "children": [],
+              "caption_extraction": "",
+              "entities": {
+                "Final Summary": "Material"
+              },
+              "box": [
+                0.8745970660814828,
+                0.3633493562406078,
+                0.9685625833228616,
+                0.4837177815685796
+              ]
+            },
+            {
+              "id": "TB17",
+              "father_id": "G9",
+              "type": "text_block",
+              "object": "Y'",
+              "image_desc": "矩形内白色文字：Y'。",
+              "children": [],
+              "entities": {
+                "Y'": "Material"
+              },
+              "box": [
+                0.9065517241379298,
+                0.388559867592705,
+                0.9349990473980851,
+                0.46439655172413724
+              ]
+            },
+            {
+              "id": "TB18",
+              "father_id": "G9",
+              "type": "text_block",
+              "object": "Final Summary",
+              "image_desc": "矩形上方黑色说明文字：Final Summary。",
+              "children": [],
+              "entities": {
+                "Final Summary": "Material"
+              },
+              "box": [
+                0.8859431955172301,
+                0.3114391779375329,
+                0.953772782068924,
+                0.35295641931684324
+              ]
+            }
+          ],
+          "entity_list": {
+            "Final Summary": "Material",
+            "Y'": "Material"
+          },
+          "entities": {
+            "Final Summary": "Material"
+          },
+          "caption_extraction": "",
+          "box": [
+            0.8732325204702083,
+            0.30777399374517644,
+            0.9700469930407185,
+            0.4875136265789359
+          ]
+        },
+        {
+          "id": "GR4",
+          "father_id": "G7",
+          "type": "group",
+          "image_desc": "从汇总器（G8）指向最终摘要（G9）的白色水平箭头，标签为“Inference”。",
+          "ocr_list": [],
+          "ocr_relation_list": [
+            "Inference"
+          ],
+          "children": [
+            {
+              "id": "CR4",
+              "father_id": "GR4",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "从G8到G9的白色水平箭头。",
+              "children": [],
+              "box": [
+                0.8029927922570357,
+                0.3833783964908006,
+                0.8673031370846217,
+                0.46080943097355914
+              ]
+            },
+            {
+              "id": "TB19",
+              "father_id": "GR4",
+              "type": "text_block",
+              "object": "Inference",
+              "image_desc": "箭头上方黑色文字：Inference。",
+              "children": [],
+              "entities": {
+                "Inference": "Method"
+              },
+              "box": [
+                0.8085247983699029,
+                0.465241379310345,
+                0.8589359877742665,
+                0.5067586206896554
+              ]
+            }
+          ],
+          "entity_list": {
+            "Inference": "Method"
+          },
+          "entities": {},
+          "caption_extraction": "",
+          "box": [
+            0.8015129865830558,
+            0.37786202834978244,
+            0.868782942758598,
+            0.5108330693310579
+          ]
+        }
+      ],
+      "entity_list": {
+        "Summarization Stage": "Method",
+        "Summarizer": "Tool",
+        "Final Summary": "Material",
+        "Y'": "Material",
+        "Inference": "Method"
+      },
+      "entities": {
+        "Summarization Stage": "Method"
+      },
+      "caption_extraction": "",
+      "box": [
+        0.7149566584012452,
+        0.1573792697290928,
+        0.9864502762068657,
+        0.6104464887697487
+      ]
+    }
+  ],
+  "father_id": "",
+  "entity_list": {
+    "Workflow of the proposed framework": "Method",
+    "Input document": "Material",
+    "Topic Segmentation": "Method",
+    "Condensation Stage": "Method",
+    "Data Splits": "Material",
+    "x1, ..., xn": "Material",
+    "First Stage Summary": "Material",
+    "f1, ..., fn": "Material",
+    "Event List": "Material",
+    "e1, ..., en": "Material",
+    "Event List Generation": "Method",
+    "Lead-k Injection": "Method",
+    "lead(k, X)": "Material",
+    "Concatenation": "Method",
+    "Summarization Stage": "Method",
+    "Summarizer": "Tool",
+    "Final Summary": "Material",
+    "Y'": "Material",
+    "Inference": "Method"
+  },
+  "entities": {
+    "Workflow of the proposed framework": "Method"
+  },
+  "caption_extraction": "",
+  "context": "Fig. 1. Workflow of the proposed framework.",
+  "Chinese_context": "图1。所提出的框架[proposed framework]的工作流程[Workflow]。",
+  "box": [
+    0.0011829237304066041,
+    0.0022413793103448483,
+    0.9961829237304064,
+    0.9942413793103448
+  ]
+}

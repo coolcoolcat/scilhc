@@ -1,0 +1,3 @@
+Anonymous materials for review: [DIRECT_URL]
+
+This repository contains anonymized model code for the structural training component of SciLHC, together with a small set of anonymized raw diagram images, annotated JSON examples, and QA examples for structural evaluation. To preserve double-anonymity and avoid premature full public release before publication, only partial sample data are included at submission time. The released examples are intended to document the input format, annotation schema, and evaluation format. A fuller cleaned release will be prepared after the review/publication process.

@@ -1,0 +1,463 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；左侧为带虚线边框的道路路口场景插画“ITS network”，右侧为流程图：顶部依次为浅黄圆角矩形“Task identification”、浅绿圆角矩形“GPT, BERT, or Flamingo”、浅蓝椭圆“Solution obtained”；其下为浅橙圆角矩形“Evaluation of objective function”与中央菱形“No. of Iterations”，菱形左支标注“No”指向左侧紫色圆角矩形“Solution-score pairs pool”，下支标注“Yes”指向底部右侧青色圆角矩形“Optimized network decisions”。中部偏左有粉色圆角矩形“Prompt”，与左侧池和上方模型之间存在箭头连接。",
+  "ocr_list": [
+    "ITS network",
+    "Task identification",
+    "GPT, BERT, or Flamingo",
+    "Solution obtained",
+    "Prompt",
+    "Solution-score pairs pool",
+    "Evaluation of objective function",
+    "No. of Iterations",
+    "Optimized network decisions"
+  ],
+  "ocr_relation_list": [
+    "No",
+    "Yes"
+  ],
+  "entity_list": {
+    "ITS network": "Tool",
+    "Task identification": "Method",
+    "GPT, BERT, or Flamingo": "Tool",
+    "Prompt": "Material",
+    "Solution-score pairs pool": "Dataset",
+    "Evaluation of objective function": "Method",
+    "No. of Iterations": "Indicator",
+    "LLMs": "Tool"
+  },
+  "entities": {
+    "LLMs": "Tool"
+  },
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "左侧虚线框模块：道路十字路口与车辆、行人、交通灯及感知波纹的插画，与下方标签文字“ITS network”构成稳定单元。",
+      "ocr_list": [
+        "ITS network"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "ITS network": "Tool"
+      },
+      "entities": {
+        "ITS network": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "灰黑路面、白色斑马线、红绿指示线、车辆与行人及信号灯的矢量插画；虚线矩形边界包围该场景；与文字“ITS network”相配对。",
+          "entities": {
+            "ITS network": "Tool"
+          },
+          "caption_extraction": "Illustration of traffic network, control, optimization, and management using LLMs.",
+          "children": [],
+          "box": [
+            0.029797678397169364,
+            0.2874430980699722,
+            0.49578061577623295,
+            0.8677932838256405
+          ]
+        },
+        {
+          "id": "TB0",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "ITS network",
+          "image_desc": "虚线框下边缘左侧黑色标签文字：ITS network。",
+          "entities": {
+            "ITS network": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.19754232298542052,
+            0.8796885633245644,
+            0.319772596791059,
+            0.9277502488118122
+          ]
+        }
+      ],
+      "box": [
+        0.02186011335859811,
+        0.27347191011235933,
+        0.5051370160447034,
+        0.9412664526484755
+      ]
+    },
+    {
+      "id": "TB1",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Task identification",
+      "image_desc": "上方左侧浅黄色圆角矩形内文字：Task identification。",
+      "entities": {
+        "Task identification": "Method"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.33018077432847337,
+        0.057500585239835124,
+        0.472204195423737,
+        0.211497592295345
+      ]
+    },
+    {
+      "id": "TB2",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "GPT, BERT, or Flamingo",
+      "image_desc": "上方中部浅绿色圆角矩形内文字：GPT, BERT, or Flamingo。",
+      "entities": {
+        "GPT, BERT, or Flamingo": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.5681295704991128,
+        0.056918138041733575,
+        0.7110358962784843,
+        0.210160103676988
+      ]
+    },
+    {
+      "id": "TB3",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Solution obtained",
+      "image_desc": "上方右侧浅蓝椭圆内文字：Solution obtained。",
+      "entities": {},
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7993542287387179,
+        0.03828731942215088,
+        0.959603053594654,
+        0.22828731942215091
+      ]
+    },
+    {
+      "id": "TB4",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Prompt",
+      "image_desc": "中部偏左粉色圆角矩形内文字：Prompt。",
+      "entities": {
+        "Prompt": "Material"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.5695402962430134,
+        0.3382438122860715,
+        0.7106812946370434,
+        0.49039329863370174
+      ]
+    },
+    {
+      "id": "TB5",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Solution-score pairs pool",
+      "image_desc": "中部左侧紫色圆角矩形内文字：Solution-score pairs pool。",
+      "entities": {
+        "Solution-score pairs pool": "Dataset"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.5694447924252118,
+        0.5775794793659856,
+        0.710687825192856,
+        0.7297383627608335
+      ]
+    },
+    {
+      "id": "TB6",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Evaluation of objective function",
+      "image_desc": "中部偏右浅橙圆角矩形内文字：Evaluation of objective function。",
+      "entities": {
+        "Evaluation of objective function": "Method"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7907754673877571,
+        0.30323595505617984,
+        0.9676850802235202,
+        0.45572131614921824
+      ]
+    },
+    {
+      "id": "TB7",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "No. of Iterations",
+      "image_desc": "中下部中央菱形内文字：No. of Iterations。",
+      "entities": {
+        "No. of Iterations": "Indicator"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7713480418403239,
+        0.5410566830904179,
+        0.9815890774932499,
+        0.7665522071409249
+      ]
+    },
+    {
+      "id": "TB8",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Optimized network decisions",
+      "image_desc": "底部右侧青色圆角矩形内文字：Optimized network decisions。",
+      "entities": {},
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7776170296960578,
+        0.829170794558201,
+        0.9798649395622157,
+        0.9593553852484098
+      ]
+    },
+    {
+      "id": "GR0",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "最小关系组：菱形“No. of Iterations”左支箭头及其标签文字“No”，指向左侧“Solution-score pairs pool”。",
+      "ocr_list": [],
+      "ocr_relation_list": [
+        "No"
+      ],
+      "entity_list": {},
+      "entities": {},
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "CR7",
+          "father_id": "GR0",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“No. of Iterations”（TB7）向左指向“Solution-score pairs pool”（TB5）的黑色水平箭头，左侧分支。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.7080112311320677,
+            0.6315553370003266,
+            0.7762740320894079,
+            0.6765846148142496
+          ]
+        },
+        {
+          "id": "TB9",
+          "father_id": "GR0",
+          "type": "text_block",
+          "object": "No",
+          "image_desc": "箭头旁小标签文字：No。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.7613644192536445,
+            0.5834015890537421,
+            0.7928593239961811,
+            0.6271589085072228
+          ]
+        }
+      ],
+      "box": [
+        0.705783827923127,
+        0.5797332022001958,
+        0.795445530892733,
+        0.6811316613945366
+      ]
+    },
+    {
+      "id": "GR1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "最小关系组：菱形“No. of Iterations”下支箭頭及其标签文字“Yes”，指向底部右侧“Optimized network decisions”。",
+      "ocr_list": [],
+      "ocr_relation_list": [
+        "Yes"
+      ],
+      "entity_list": {},
+      "entities": {},
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "CR8",
+          "father_id": "GR1",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "从“No. of Iterations”（TB7）向下指向“Optimized network decisions”（TB8）的黑色竖直箭头，下方分支。",
+          "entities": [],
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.8693141304140612,
+            0.7553178170144464,
+            0.8897745523979774,
+            0.8361383868848753
+          ]
+        },
+        {
+          "id": "TB10",
+          "father_id": "GR1",
+          "type": "text_block",
+          "object": "Yes",
+          "image_desc": "箭头旁小标签文字：Yes。",
+          "entities": {},
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.8247754673877568,
+            0.7537723353638605,
+            0.8647754673877568,
+            0.7988972712680581
+          ]
+        }
+      ],
+      "box": [
+        0.822148247176772,
+        0.749134791253937,
+        0.8921808999558354,
+        0.8415008427749524
+      ]
+    },
+    {
+      "id": "CR0",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从左侧“ITS network”模块（G1）顶部向右指向“Task identification”（TB1）的黑色水平箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.26018168931825203,
+        0.1140055057119673,
+        0.3338023789734245,
+        0.2983695265317459
+      ]
+    },
+    {
+      "id": "CR1",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Task identification”（TB1）指向中部“GPT, BERT, or Flamingo”（TB2）的黑色水平箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.46773719904265976,
+        0.11316238351795364,
+        0.5734417453062562,
+        0.15443434187839605
+      ]
+    },
+    {
+      "id": "CR2",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“GPT, BERT, or Flamingo”（TB2）指向右侧“Solution obtained”（TB3）的黑色水平箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7070932577609348,
+        0.11379836269817478,
+        0.8043560587182751,
+        0.15631300160513642
+      ]
+    },
+    {
+      "id": "CR3",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Solution obtained”（TB3）向下指向“Evaluation of objective function”（TB6）的黑色竖直箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.8699562417162298,
+        0.2188667736757624,
+        0.8883672898503426,
+        0.31013873203620473
+      ]
+    },
+    {
+      "id": "CR4",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Evaluation of objective function”（TB6）向下指向“No. of Iterations”（TB7）的黑色竖直箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.8688593239961809,
+        0.4479675923266747,
+        0.889588162503471,
+        0.5548755298673381
+      ]
+    },
+    {
+      "id": "CR5",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从左侧“Solution-score pairs pool”（TB5）向上/右指向“Prompt”（TB4）的黑色斜向箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.6294548064178814,
+        0.4809999999999999,
+        0.649411048134112,
+        0.5903932986337019
+      ]
+    },
+    {
+      "id": "CR6",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Prompt”（TB4）向上指向“GPT, BERT, or Flamingo”（TB2）的黑色竖直箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.6294548064178811,
+        0.20026163723916507,
+        0.6501836449251712,
+        0.3477762761461266
+      ]
+    }
+  ],
+  "context": "Fig. 8. Illustration of traffic network, control, optimization, and management using LLMs.",
+  "Chinese_context": "图8。使用大语言模型[LLMs]进行交通网络、控制、优化和管理的示意图。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

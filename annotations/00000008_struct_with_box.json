@@ -1,0 +1,421 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；从左到右的流程示意：左侧“User input”人形图标，经水平箭头到中左“Conversational Model”机器人与对话气泡图标，再到中部“Evaluator LLM”芯片+大脑图标，最终指向右侧“Analysis”柱状图与放大镜图标。另有一条从“Conversational Model”垂直向下到“Response Perturbation”文档图标的箭头，以及该文档图标斜向上指回“Evaluator LLM”的箭头。",
+  "ocr_list": [
+    "User input",
+    "Conversational Model",
+    "Evaluator LLM",
+    "Analysis",
+    "Response Perturbation"
+  ],
+  "ocr_relation_list": [],
+  "entity_list": {
+    "user input": "Material",
+    "User input": "Material",
+    "Conversational Model": "Tool",
+    "Evaluator LLM": "Tool",
+    "analysis": "Method",
+    "Analysis": "Method",
+    "Response Perturbation": "Method"
+  },
+  "entities": [],
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "左侧用户模块：简化人形线稿图标与其右侧黑色文字“User input”紧邻组成单元。",
+      "ocr_list": [
+        "User input"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "user input": "Material",
+        "User input": "Material"
+      },
+      "entities": {
+        "user input": "Material"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "灰黑色人形轮廓图标，圆头与肩膀的简化线稿，无填充渐变；与右侧文字成对出现。",
+          "entities": {
+            "user input": "Material"
+          },
+          "caption_extraction": "This diagram illustrates the flow from user input through the dialogue system to the response generation and further analysis.",
+          "children": [],
+          "box": [
+            0.08697590228645823,
+            0.15210272873194206,
+            0.15939800494630013,
+            0.32887370620468237
+          ]
+        },
+        {
+          "id": "TB0",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "User input",
+          "image_desc": "黑色文字：User input。",
+          "entities": {
+            "User input": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.055280430424568934,
+            0.35573089057397467,
+            0.19178894867007926,
+            0.42987744229811253
+          ]
+        }
+      ],
+      "box": [
+        0.05303822015858474,
+        0.14407704654895648,
+        0.19396884106393675,
+        0.4346741019538379
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "中左对话模型模块：机器人头像与对话气泡的线稿图标，上下结构，图标下方为说明文字“Conversational Model”。",
+      "ocr_list": [
+        "Conversational Model"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Conversational Model": "Tool"
+      },
+      "entities": {
+        "Conversational Model": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA1",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "黑灰线稿的机器人面部图标，右上带对话气泡，简洁卡通风格；与下方文字成组。",
+          "entities": {
+            "Conversational Model": "Tool"
+          },
+          "caption_extraction": "This diagram illustrates the flow from user input through the dialogue system to the response generation and further analysis.",
+          "children": [],
+          "box": [
+            0.2856090562762212,
+            0.06654895666131616,
+            0.4077528040001792,
+            0.33018459069020845
+          ]
+        },
+        {
+          "id": "TB1",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Conversational Model",
+          "image_desc": "图标下方黑色文字：Conversational Model。",
+          "entities": {
+            "Conversational Model": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.2566713741483475,
+            0.3399999999999997,
+            0.4369999999999997,
+            0.4896896551724134
+          ]
+        }
+      ],
+      "box": [
+        0.25473867775431014,
+        0.06046443792549957,
+        0.4399999999999996,
+        0.49516210494271395
+      ]
+    },
+    {
+      "id": "G3",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "中部评估器模块：芯片框与内部大脑线稿的图标，旁侧两行组合文字“Evaluator LLM”作为标签。",
+      "ocr_list": [
+        "Evaluator LLM"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Evaluator LLM": "Tool"
+      },
+      "entities": {
+        "Evaluator LLM": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA2",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "黑灰线稿的集成电路芯片图标，中心为简化大脑形状；与文字标签成对出现。",
+          "entities": {
+            "Evaluator LLM": "Tool"
+          },
+          "caption_extraction": "Fig. 1. Overview of the Dialogue System with and without Perturbation and Evaluation Process.",
+          "children": [],
+          "box": [
+            0.6215920235860262,
+            0.07326803011014558,
+            0.7339763196646895,
+            0.3093857032158077
+          ]
+        },
+        {
+          "id": "TB2",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "Evaluator LLM",
+          "image_desc": "黑色文字：Evaluator LLM。",
+          "entities": {
+            "Evaluator LLM": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.6187291236648708,
+            0.31765650080256796,
+            0.7381175745217315,
+            0.4577929235622953
+          ]
+        }
+      ],
+      "box": [
+        0.6162110513299207,
+        0.06654895666131622,
+        0.7399459916842672,
+        0.4652359550561795
+      ]
+    },
+    {
+      "id": "G4",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右侧分析模块：柱状图与放大镜线稿图标，近旁标签文字“Analysis”。",
+      "ocr_list": [
+        "Analysis"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "analysis": "Method",
+        "Analysis": "Method"
+      },
+      "entities": {
+        "analysis": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA3",
+          "father_id": "G4",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "黑灰线稿的柱状图三根柱与右侧放大镜图标的组合。",
+          "entities": {
+            "analysis": "Method"
+          },
+          "caption_extraction": "This diagram illustrates the flow from user input through the dialogue system to the response generation and further analysis.",
+          "children": [],
+          "box": [
+            0.8447037814182832,
+            0.093390587812033,
+            0.9528836738121402,
+            0.2871289505728675
+          ]
+        },
+        {
+          "id": "TB3",
+          "father_id": "G4",
+          "type": "text_block",
+          "object": "Analysis",
+          "image_desc": "黑色文字：Analysis。",
+          "entities": {
+            "Analysis": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.8354690497530531,
+            0.3119117451707533,
+            0.9477793945806395,
+            0.38729105551558085
+          ]
+        }
+      ],
+      "box": [
+        0.8332604912900502,
+        0.0889112055128134,
+        0.9554698807086928,
+        0.3932102728731941
+      ]
+    },
+    {
+      "id": "G5",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "下方响应扰动模块：纸张/文档线稿图标与其下方标签文字“Response Perturbation”构成单元，位于主流程下方居中偏左位置。",
+      "ocr_list": [
+        "Response Perturbation"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Response Perturbation": "Method"
+      },
+      "entities": {
+        "Response Perturbation": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA4",
+          "father_id": "G5",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "黑灰线稿的纸张文档图标，带多条水平线表示文本内容；与下方说明文字成组。",
+          "entities": {
+            "Response Perturbation": "Method"
+          },
+          "caption_extraction": "Fig. 1. Overview of the Dialogue System with and without Perturbation and Evaluation Process.",
+          "children": [],
+          "box": [
+            0.4749999999999994,
+            0.5803691813804174,
+            0.5599999999999995,
+            0.800922953451043
+          ]
+        },
+        {
+          "id": "TB4",
+          "father_id": "G5",
+          "type": "text_block",
+          "object": "Response Perturbation",
+          "image_desc": "黑色文字：Response Perturbation。",
+          "entities": {
+            "Response Perturbation": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.44347611097557466,
+            0.8037351663253445,
+            0.6041437477239582,
+            0.9430336940277853
+          ]
+        }
+      ],
+      "box": [
+        0.44068134561601974,
+        0.5739486356340284,
+        0.6067299546205096,
+        0.9486613162118769
+      ]
+    },
+    {
+      "id": "CR0",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从左侧“User input”模块（G1）指向中左“Conversational Model”模块（G2）的黑色水平箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.20909347680818954,
+        0.18428038689323067,
+        0.2903003733599137,
+        0.22542693861736865
+      ]
+    },
+    {
+      "id": "CR1",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Conversational Model”（G2）指向中部“Evaluator LLM”（G3）的黑色水平箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.40409347680819,
+        0.1739631095367244,
+        0.6286609891032682,
+        0.21318724746775874
+      ]
+    },
+    {
+      "id": "CR2",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Evaluator LLM”（G3）指向右侧“Analysis”（G4）的黑色水平箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7270494399601288,
+        0.17204069574362074,
+        0.8451528882359906,
+        0.21510966126086226
+      ]
+    },
+    {
+      "id": "CR3",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Conversational Model”（G2）垂直向下指向“Response Perturbation”（G5）的黑色竖直箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.5074137931034476,
+        0.19389245585874784,
+        0.5282758620689653,
+        0.5881915232191289
+      ]
+    },
+    {
+      "id": "CR4",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Response Perturbation”（G5）斜向上指向“Evaluator LLM”（G3）的黑色斜向箭头。",
+      "entities": [],
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.5554532615959048,
+        0.4516068245973321,
+        0.6881798923938574,
+        0.7114349504621684
+      ]
+    }
+  ],
+  "context": "Fig. 1. Overview of the Dialogue System with and without Perturbation and Evaluation Process. This diagram illustrates the flow from user input through the dialogue system to the response generation and further analysis.",
+  "Chinese_context": "图1。具有扰动[Perturbation]与不具有扰动[Perturbation]的对话系统[Dialogue System]及评估过程[Evaluation Process]概览。该图示说明了从用户输入[user input]经由对话系统[Dialogue System]到响应生成[response generation]及后续分析的流程。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；由三大竖向并列的彩色矩形区构成：左侧粉色区域“Front End (User interface)”，中部蓝色区域“Server”，右侧浅绿色区域“clients”。左区指向中区的黑色水平箭头，以及中区指向右区的分支箭头分别连接到三个客户端图像。",
+  "ocr_list": [
+    "Front End (User interface)",
+    "Server",
+    "clients"
+  ],
+  "ocr_relation_list": [],
+  "entity_list": {
+    "Front End (User interface)": "Tool",
+    "FL server": "Tool",
+    "Server": "Tool",
+    "individual clients": "Tool",
+    "clients": "Tool"
+  },
+  "entities": [],
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "左侧粉色矩形区内的“Front End (User interface)”组合模块：显示器/网页线稿图标与下方标题文字形成稳定单元。",
+      "ocr_list": [
+        "Front End (User interface)"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "Front End (User interface)": "Tool"
+      },
+      "entities": {
+        "Front End (User interface)": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA0",
+          "father_id": "G1",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "彩色显示器与其屏幕内网页窗口的线稿图标，周围有小型彩色星点装饰。",
+          "caption_extraction": "The front-end user interface2 is designed to enable end users to input essential parameters required for executing an FL task.",
+          "entities": {
+            "Front End (User interface)": "Tool"
+          },
+          "children": [],
+          "box": [
+            0.08348009195929426,
+            0.31605136436597114,
+            0.2566476962733946,
+            0.6702840992147459
+          ]
+        },
+        {
+          "id": "TB0",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "Front End (User interface)",
+          "image_desc": "图标下方黑色文字：Front End (User interface)。",
+          "entities": {
+            "Front End (User interface)": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.07639159596422834,
+            0.7486789627781485,
+            0.26728044026599385,
+            0.8626559591340677
+          ]
+        }
+      ],
+      "box": [
+        0.07390136120314059,
+        0.31140611938752183,
+        0.2700106053657414,
+        0.8673579255562974
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "中部蓝色矩形区内的“Server”组合模块：三层机架式服务器线稿图标与下方标题文字。",
+      "ocr_list": [
+        "Server"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "FL server": "Tool",
+        "Server": "Tool"
+      },
+      "entities": {
+        "FL server": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "LA1",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "illustration",
+          "image_desc": "三层堆叠服务器线稿（灰色主体，右侧有橙/红/黄等小指示灯）。",
+          "caption_extraction": "The server (here onward known as FL server) functions as the central coordinator, responsible for tasks, such as aggregating parameters, scheduling clients, and managing database services.",
+          "entities": {
+            "FL server": "Tool"
+          },
+          "children": [],
+          "box": [
+            0.41999999999999954,
+            0.34257141863689716,
+            0.5849999999999994,
+            0.6450995085245375
+          ]
+        },
+        {
+          "id": "TB1",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "Server",
+          "image_desc": "图标下方黑色文字：Server。",
+          "entities": {
+            "Server": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.44999999999999984,
+            0.7491332263242368,
+            0.5405172413793105,
+            0.8022867777536508
+          ]
+        }
+      ],
+      "box": [
+        0.41659971020566267,
+        0.3379261736584477,
+        0.5884482758620683,
+        0.8084520770030258
+      ]
+    },
+    {
+      "id": "G3",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右侧浅绿色矩形区“clients”模块：竖直排列的三个设备图像与区域下方标签文字。",
+      "ocr_list": [
+        "clients"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "individual clients": "Tool",
+        "clients": "Tool"
+      },
+      "entities": {
+        "individual clients": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "SI0",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "image",
+          "image_desc": "顶部设备位图：灰色边框内的绿色电路板/小型计算板图像。",
+          "caption_extraction": "Additionally, individual clients run separate code locally for training, with each client capable of operating on various hardware setups, provided they possess sufficient computational resources for local training and a communication interface for interacting with the server.",
+          "entities": {
+            "individual clients": "Tool"
+          },
+          "children": [],
+          "box": [
+            0.8250267753362481,
+            0.17869393080551546,
+            0.9567509132672828,
+            0.3458100522319816
+          ]
+        },
+        {
+          "id": "SI1",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "image",
+          "image_desc": "中部设备位图：灰色边框内的绿色电路板/小型计算板图像。",
+          "caption_extraction": "Additionally, individual clients run separate code locally for training, with each client capable of operating on various hardware setups, provided they possess sufficient computational resources for local training and a communication interface for interacting with the server.",
+          "entities": {
+            "individual clients": "Tool"
+          },
+          "children": [],
+          "box": [
+            0.8258888443017652,
+            0.42473032714411996,
+            0.9550267753362479,
+            0.5886928971411727
+          ]
+        },
+        {
+          "id": "SI2",
+          "father_id": "G3",
+          "type": "blobs",
+          "subtype": "image",
+          "image_desc": "底部设备位图：灰色边框内的绿色电路板/小型计算板图像。",
+          "caption_extraction": "Additionally, individual clients run separate code locally for training, with each client capable of operating on various hardware setups, provided they possess sufficient computational resources for local training and a communication interface for interacting with the server.",
+          "entities": {
+            "individual clients": "Tool"
+          },
+          "children": [],
+          "box": [
+            0.8258888443017652,
+            0.6641332263242373,
+            0.9558888443017651,
+            0.8344028991801172
+          ]
+        },
+        {
+          "id": "TB2",
+          "father_id": "G3",
+          "type": "text_block",
+          "object": "clients",
+          "image_desc": "右下角黑色小写文字：clients。",
+          "entities": {
+            "clients": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.7879293542290997,
+            0.8662921348314602,
+            0.882067285263582,
+            0.92102246197558
+          ]
+        }
+      ],
+      "box": [
+        0.785439119468011,
+        0.17407704654895684,
+        0.9592411480283691,
+        0.9258095105634813
+      ]
+    },
+    {
+      "id": "CR0",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从左侧“Front End (User interface)”模块（G1）指向中部“Server”模块（G2）的黑色水平箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.2665623295036728,
+        0.48000000000000037,
+        0.41999999999999965,
+        0.5065767757147072
+      ]
+    },
+    {
+      "id": "CR1",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从中部“Server”（G2）指向右侧“clients”区域内顶部设备图像（SI0）的黑色水平箭头（由主干线在右侧分支后连接到顶部图像）。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.5822698349002522,
+        0.24471590078525374,
+        0.8304391194680117,
+        0.501605136436597
+      ]
+    },
+    {
+      "id": "CR2",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从中部“Server”（G2）指向右侧“clients”区域内中部设备图像（SI1）的黑色水平箭头（由主干线在右侧分支后连接到中部图像）。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.5822698349002523,
+        0.47363617569739186,
+        0.8286190094015136,
+        0.5117897271268053
+      ]
+    },
+    {
+      "id": "CR3",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从中部“Server”（G2）指向右侧“clients”区域内底部设备图像（SI2）的黑色水平箭头（由主干线在右侧分支后连接到底部图像）。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.5813597798670024,
+        0.48842322428529295,
+        0.8304391194680112,
+        0.7651139348834041
+      ]
+    }
+  ],
+  "context": "Fig. 2. Overview of the web application FL solution. Our proposed solution comprises three key elements, as illustrated in Fig. 2. The front-end user interface2 is designed to enable end users to input essential parameters required for executing an FL task. The server (here onward known as FL server) functions as the central coordinator, responsible for tasks, such as aggregating parameters, scheduling clients, and managing database services. Additionally, individual clients run separate code locally for training, with each client capable of operating on various hardware setups, provided they possess sufficient computational resources for local training and a communication interface for interacting with the server.",
+  "Chinese_context": "图2。web应用[web application]的FL解决方案[FL solution]概览。如图2所示，我们提出的解决方案由三个关键要素组成。前端用户界面2[front-end user interface2]旨在使终端用户能够输入执行FL任务[FL task]所需的必要参数。服务器（以下简称FL服务器[FL server]）充当中央协调者，负责参数聚合、客户端[clients]调度和数据库服务管理等任务。此外，各个客户端[clients]在本地运行单独的代码进行训练，每个客户端[client]能够在各种硬件配置上运行，前提是它们具备用于本地训练[local training]的足够计算资源以及与服务器交互的通信接口。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

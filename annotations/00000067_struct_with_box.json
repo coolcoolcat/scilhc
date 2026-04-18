@@ -1,0 +1,558 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；左侧有一个浅棕色小矩形“input”，右侧为深蓝描边的大矩形容器“inference”，容器内上部为“prefill phase”模块（prompt → token），下部为“decode phase”模块（prompt + token → token'；逐步累积到 prompt + token + token'；下接 … 并分流到 max_token_length 与 <EOS>）。左侧“input”通过一条带有“tokenzer”标签的水平箭头指向容器内的“prompt”。",
+  "ocr_list": [
+    "input",
+    "inference",
+    "prefill phase",
+    "prompt",
+    "token",
+    "decode phase",
+    "prompt + token",
+    "token'",
+    "prompt + token + token'",
+    "...",
+    "max_token_length",
+    "<EOS>"
+  ],
+  "ocr_relation_list": [
+    "tokenizer"
+  ],
+  "entity_list": {
+    "LLM inference": "Method",
+    "text input": "Material",
+    "input": "Material",
+    "tokenizer": "Tool",
+    "inference": "Method",
+    "prefill phase": "Method",
+    "prompt": "Material",
+    "token": "Material",
+    "decode phase": "Method",
+    "prompt + token": "Material",
+    "token'": "Material",
+    "prompt + token + token'": "Material",
+    "max_token_length": "Indicator",
+    "<EOS>": "Material"
+  },
+  "entities": {
+    "LLM inference": "Method"
+  },
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "G1",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "左侧输入单元：浅棕色小矩形文字“input”。",
+      "ocr_list": [
+        "input"
+      ],
+      "ocr_relation_list": [],
+      "entity_list": {
+        "text input": "Material",
+        "input": "Material"
+      },
+      "entities": {
+        "text input": "Material"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "TB0",
+          "father_id": "G1",
+          "type": "text_block",
+          "object": "input",
+          "image_desc": "左侧浅棕色小矩形中的黑色文字：input。",
+          "entities": {
+            "input": "Material"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.035448275862068945,
+            0.21464031268873468,
+            0.21194549979997615,
+            0.2943175940438868
+          ]
+        }
+      ],
+      "box": [
+        0.028021697975826407,
+        0.20588208384860918,
+        0.21882926674131978,
+        0.30111180114175584
+      ]
+    },
+    {
+      "id": "GR0",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "最小关系组：从“input”（G1）指向右侧容器内“prompt”（TB4）的水平箭头及其旁边的标签文字“tokenzer”。",
+      "ocr_list": [],
+      "ocr_relation_list": [
+        "tokenizer"
+      ],
+      "entity_list": {
+        "tokenizer": "Tool"
+      },
+      "entities": {
+        "tokenizer": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "CR0",
+          "father_id": "GR0",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "黑色水平箭头，从左侧“input”（TB0）指向容器内左上“prompt”（TB4）。表示输入经分词器送入提示。",
+          "caption_extraction": "",
+          "entities": {},
+          "children": [],
+          "box": [
+            0.20862068965517253,
+            0.23666208010986162,
+            0.32862068965517244,
+            0.26959785992637536
+          ]
+        },
+        {
+          "id": "TB1",
+          "father_id": "GR0",
+          "type": "text_block",
+          "object": "tokenizer",
+          "image_desc": "箭头上方/旁侧小黑字标签：tokenzer。",
+          "entities": {
+            "tokenizer": "Tool"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.19534482758620683,
+            0.16061378016162892,
+            0.3326857835826517,
+            0.19946699117080324
+          ]
+        }
+      ],
+      "box": [
+        0.19217796591728864,
+        0.1572878224669983,
+        0.33581648195852504,
+        0.2728661636133557
+      ]
+    },
+    {
+      "id": "G2",
+      "father_id": "G0",
+      "type": "group",
+      "image_desc": "右侧深蓝描边的大容器“inference”：包含上部的“prefill phase”与下部的“decode phase”，并有自上至下的流程连接线。",
+      "ocr_list": [
+        "inference",
+        "prefill phase",
+        "prompt",
+        "token",
+        "decode phase",
+        "prompt + token",
+        "token'",
+        "prompt + token + token'",
+        "...",
+        "max_token_length",
+        "<EOS>"
+      ],
+      "ocr_relation_list": [
+        "tokenizer"
+      ],
+      "entity_list": {
+        "inference": "Method",
+        "prefill phase": "Method",
+        "prompt": "Material",
+        "token": "Material",
+        "decode phase": "Method",
+        "prompt + token": "Material",
+        "token'": "Material",
+        "prompt + token + token'": "Material",
+        "max_token_length": "Indicator",
+        "<EOS>": "Material"
+      },
+      "entities": {
+        "inference": "Method"
+      },
+      "caption_extraction": "",
+      "children": [
+        {
+          "id": "TB2",
+          "father_id": "G2",
+          "type": "text_block",
+          "object": "inference",
+          "image_desc": "容器顶部中央黑色标题文字：inference。",
+          "entities": {
+            "inference": "Method"
+          },
+          "caption_extraction": "",
+          "children": [],
+          "box": [
+            0.5281034482758621,
+            0.062368142633228825,
+            0.706896551724138,
+            0.10636814263322882
+          ]
+        },
+        {
+          "id": "G3",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "容器内上部“prefill phase”模块：左侧青色小矩形“prompt”，右侧浅绿小矩形“token”，两者间有黑色水平箭头。",
+          "ocr_list": [
+            "prefill phase",
+            "prompt",
+            "token"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "prefill phase": "Method",
+            "prompt": "Material",
+            "token": "Material"
+          },
+          "entities": {
+            "prefill phase": "Method"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "TB3",
+              "father_id": "G3",
+              "type": "text_block",
+              "object": "prefill phase",
+              "image_desc": "模块标题小黑字：prefill phase。",
+              "entities": {
+                "prefill phase": "Method"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.5309999999999996,
+                0.15461378016162908,
+                0.7132413793103446,
+                0.19778809208823447
+              ]
+            },
+            {
+              "id": "TB4",
+              "father_id": "G3",
+              "type": "text_block",
+              "object": "prompt",
+              "image_desc": "左侧青色矩形中的黑色文字：prompt。",
+              "entities": {
+                "prompt": "Material"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.3234482758620688,
+                0.20593973785625957,
+                0.5174048799104162,
+                0.29864615987460824
+              ]
+            },
+            {
+              "id": "TB5",
+              "father_id": "G3",
+              "type": "text_block",
+              "object": "token",
+              "image_desc": "右侧浅绿色矩形中的黑色文字：token。",
+              "entities": {
+                "token": "Material"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.7155628283863021,
+                0.2080612525524144,
+                0.9075049671174314,
+                0.29618051860746025
+              ]
+            },
+            {
+              "id": "CR2",
+              "father_id": "G3",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "黑色水平箭头，从“prompt”（TB4）指向“token”（TB5），表示预填阶段生成初始token。",
+              "caption_extraction": "",
+              "entities": {},
+              "children": [],
+              "box": [
+                0.5107986555724615,
+                0.23700620668085473,
+                0.7208804058724965,
+                0.26879519750654296
+              ]
+            }
+          ],
+          "box": [
+            0.28617073325868037,
+            0.12397832425009349,
+            0.9424777170174201,
+            0.3245751937677953
+          ]
+        },
+        {
+          "id": "G4",
+          "father_id": "G2",
+          "type": "group",
+          "image_desc": "容器内下部“decode phase”模块：左侧依次出现青色矩形“prompt + token”“prompt + token + token'”与其下方省略号“...”，右侧浅绿矩形“token'”，底部并列两枚粉色矩形“max_token_length”与“<EOS>”。包含若干水平与竖向（部分虚线）连接箭头。",
+          "ocr_list": [
+            "decode phase",
+            "prompt + token",
+            "token'",
+            "prompt + token + token'",
+            "...",
+            "max_token_length",
+            "<EOS>"
+          ],
+          "ocr_relation_list": [],
+          "entity_list": {
+            "decode phase": "Method",
+            "prompt + token": "Material",
+            "token'": "Material",
+            "prompt + token + token'": "Material",
+            "max_token_length": "Indicator",
+            "<EOS>": "Material"
+          },
+          "entities": {
+            "decode phase": "Method"
+          },
+          "caption_extraction": "",
+          "children": [
+            {
+              "id": "TB6",
+              "father_id": "G4",
+              "type": "text_block",
+              "object": "decode phase",
+              "image_desc": "模块标题小黑字：decode phase。",
+              "entities": {
+                "decode phase": "Method"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.5139999999999996,
+                0.3928736285266459,
+                0.7283448275862067,
+                0.43719472944407706
+              ]
+            },
+            {
+              "id": "TB7",
+              "father_id": "G4",
+              "type": "text_block",
+              "object": "prompt + token",
+              "image_desc": "上排左侧青色矩形文字：prompt + token。",
+              "entities": {
+                "prompt + token": "Material"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.3253175774861945,
+                0.4437844935434701,
+                0.5908620689655165,
+                0.5375800505449944
+              ]
+            },
+            {
+              "id": "TB8",
+              "father_id": "G4",
+              "type": "text_block",
+              "object": "token'",
+              "image_desc": "上排右侧浅绿色矩形文字：token'。",
+              "entities": {
+                "token'": "Material"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.7156785509240424,
+                0.4445871559633028,
+                0.9076206896551722,
+                0.535
+              ]
+            },
+            {
+              "id": "CR3",
+              "father_id": "G4",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "黑色水平箭头，从“prompt + token”（TB7）指向“token'”（TB8），表示解码步生成下一个token。",
+              "caption_extraction": "",
+              "entities": {},
+              "children": [],
+              "box": [
+                0.5822413793103444,
+                0.4735321100917426,
+                0.7261979833586916,
+                0.5064678899082568
+              ]
+            },
+            {
+              "id": "TB9",
+              "father_id": "G4",
+              "type": "text_block",
+              "object": "prompt + token + token'",
+              "image_desc": "中排青色矩形文字：prompt + token + token'。",
+              "entities": {
+                "prompt + token + token'": "Material"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.32517241379310347,
+                0.6072021943573667,
+                0.7313793103448276,
+                0.7002527429467083
+              ]
+            },
+            {
+              "id": "CR4",
+              "father_id": "G4",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "黑色虚线箭頭，从“token'”（TB8）向下指向“prompt + token + token'”（TB9），表示新的token加入上下文。",
+              "caption_extraction": "",
+              "entities": {},
+              "children": [],
+              "box": [
+                0.5128770448036503,
+                0.5349999999999999,
+                0.8184393626690374,
+                0.6172935779816512
+              ]
+            },
+            {
+              "id": "TB10",
+              "father_id": "G4",
+              "type": "text_block",
+              "object": "...",
+              "image_desc": "中下方小黑字省略号：...。",
+              "entities": {},
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.5009710693655646,
+                0.7118881988582448,
+                0.5600361632930442,
+                0.7378606759224648
+              ]
+            },
+            {
+              "id": "TB11",
+              "father_id": "G4",
+              "type": "text_block",
+              "object": "max_token_length",
+              "image_desc": "底部左侧粉色矩形文字：max_token_length。",
+              "entities": {
+                "max_token_length": "Indicator"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.32681699247944107,
+                0.8129711271605637,
+                0.6407909123929373,
+                0.904530760188087
+              ]
+            },
+            {
+              "id": "TB12",
+              "father_id": "G4",
+              "type": "text_block",
+              "object": "<EOS>",
+              "image_desc": "底部右侧粉色矩形文字：<EOS>。",
+              "entities": {
+                "<EOS>": "Material"
+              },
+              "caption_extraction": "",
+              "children": [],
+              "box": [
+                0.7172285945275502,
+                0.8115813087774296,
+                0.906874853748312,
+                0.9031409418049529
+              ]
+            },
+            {
+              "id": "CR6",
+              "father_id": "G4",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "竖向箭头，从省略号“...”（TB10）向下指向左侧终止条件“max_token_length”（TB11）。",
+              "caption_extraction": "",
+              "entities": {},
+              "children": [],
+              "box": [
+                0.47013793103448276,
+                0.7390651189209397,
+                0.5321596290103093,
+                0.8170420932673779
+              ]
+            },
+            {
+              "id": "CR7",
+              "father_id": "G4",
+              "type": "blobs",
+              "subtype": "connector",
+              "image_desc": "竖向箭头，从省略号“...”（TB10）向下指向右侧终止条件“<EOS>”（TB12）。",
+              "caption_extraction": "",
+              "entities": {},
+              "children": [],
+              "box": [
+                0.5209438192655529,
+                0.7383768657789536,
+                0.8287931034482757,
+                0.8178447556872103
+              ]
+            }
+          ],
+          "box": [
+            0.2867424748380139,
+            0.3752299344717667,
+            0.9418938742816639,
+            0.9316069425670798
+          ]
+        },
+        {
+          "id": "CR1",
+          "father_id": "G2",
+          "type": "blobs",
+          "subtype": "connector",
+          "image_desc": "（虚线）纵向连接，从上部“token”（TB5，prefill phase）向下指向下部“prompt + token”（TB7，decode phase），表示预填结果作为解码阶段的初始上下文。",
+          "caption_extraction": "",
+          "entities": {},
+          "children": [],
+          "box": [
+            0.44531034482758625,
+            0.294332164375485,
+            0.8173882235378589,
+            0.45506610932961317
+          ]
+        }
+      ],
+      "box": [
+        0.25137931034482786,
+        0.03314067398119117,
+        0.9784482758620702,
+        0.9736824059561108
+      ]
+    }
+  ],
+  "context": "Unlike traditional DNN models, Transformer-based generative models perform iterative inference. Each request necessitates multiple iterative executions, generating one token each time, and the number of iterations per request may vary. LLM inference typically consists of two phases–prefill phase and decode phase. In the prefill phase, an initial text sequence is required as the input. This initial text sequence is tokenized and converted into a sequence of tokens, which serves as the input to the model. We usually refer to this as the prompt. Based on the context provided by the prompt, the model predicts and outputs the next most likely token. In the decode phase, because of iterative autoregressive mechanism, each newly generated token is appended to the existing token sequence and then used as input to generate the next token. This process repeats until either the predefined maximum token generation length is reached or a terminated token is generated. At this moment, the job is completed as shown in Fig. 1 where how the inference process with the two phases is depicted. Fig. 1. LLM inference: How the model composed of two phases—-prefill phase and decode phase generates a sequence of output tokens based on the text input as prompt.",
+  "Chinese_context": "与传统的DNN模型[DNN models]不同，基于Transformer的生成模型[Transformer-based generative models]执行迭代推理。每个请求需要多次迭代执行，每次生成一个token[token]，且每个请求的迭代次数可能不同。LLM推理[LLM inference]通常由两个阶段组成——预填充阶段[prefill phase]和解码阶段[decode phase]。在预填充阶段[prefill phase]，需要将一段初始文本序列作为输入。该初始文本序列被分词并转换为一系列token[token]，作为模型的输入。我们通常将其称为提示[prompt]。基于提示[prompt]提供的上下文，模型预测并输出下一个最可能的token[token]。在解码阶段[decode phase]，由于迭代自回归机制[iterative autoregressive mechanism]，每个新生成的token[token]会被追加到现有的token序列[token]中，然后用作输入以生成下一个token[token]。该过程重复，直到达到预定义的最大生成长度或生成终止token[token]为止。此时，任务完成，如图1所示，图中描绘了包含这两个阶段的推理过程。图1。LLM推理[LLM inference]：由预填充阶段[prefill phase]和解码阶段[decode phase]组成的模型如何根据文本输入作为提示[prompt]生成一系列输出token[token]。",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

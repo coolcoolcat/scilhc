@@ -1,0 +1,288 @@
+{
+  "id": "G0",
+  "type": "group",
+  "image_desc": "整图根节点；竖向分支流程示意图。顶部绿色圆角矩形文字“Put on your smartwatch”居上；下方中部蓝色圆角矩形“Smartwatch continuously monitors heart rate and motion”作为分叉点，向左连接到左侧绿色圆角矩形“Everything is ok - You feel safe”，向右连接到橙色圆角矩形“Feeling scared or Panicked”。右侧纵向链依次向下连接灰色、深蓝、酒红、绿色圆角矩形步骤。",
+  "ocr_list": [
+    "Put on your smartwatch",
+    "Smartwatch continuously monitors heart rate and motion",
+    "Everything is ok - You feel safe",
+    "Feeling scared or Panicked",
+    "AI detects panick automatically",
+    "Smartwatch sends alert to family and emergency contacts",
+    "GPS shares your location",
+    "Help is on the way - Fa,ily or Police Arrive"
+  ],
+  "ocr_relation_list": [],
+  "entity_list": {
+    "AI-powered user’s safety solution": "Method",
+    "smartwatch": "Tool",
+    "heart rate": "Indicator",
+    "AI": "Method",
+    "Smartwatch": "Tool",
+    "GPS": "Tool"
+  },
+  "entities": {
+    "AI-powered user’s safety solution": "Method"
+  },
+  "caption_extraction": "",
+  "children": [
+    {
+      "id": "TB0",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Put on your smartwatch",
+      "image_desc": "顶部居中绿色圆角矩形内白色文字：Put on your smartwatch。",
+      "entities": {
+        "smartwatch": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.34580377971007636,
+        0.020879067508499254,
+        0.6111752979507845,
+        0.10636413864394846
+      ]
+    },
+    {
+      "id": "TB1",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Smartwatch continuously monitors heart rate and motion",
+      "image_desc": "中上部居中蓝色圆角矩形内白色文字：Smartwatch continuously monitors heart rate and motion。",
+      "entities": {
+        "heart rate": "Indicator"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.3464958888557092,
+        0.15689474716059712,
+        0.6109818184237217,
+        0.24189474716059714
+      ]
+    },
+    {
+      "id": "TB2",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Everything is ok - You feel safe",
+      "image_desc": "中左部绿色圆角矩形内白色文字：Everything is ok - You feel safe。",
+      "entities": {},
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.03438724584376767,
+        0.29237914993917924,
+        0.30009551277692187,
+        0.3770580490217481
+      ]
+    },
+    {
+      "id": "TB3",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Feeling scared or Panicked",
+      "image_desc": "中右部橙色圆角矩形内白色文字：Feeling scared or Panicked。",
+      "entities": {},
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.711859328202657,
+        0.3065863227450753,
+        0.9773182803265262,
+        0.39085237779094695
+      ]
+    },
+    {
+      "id": "TB4",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "AI detects panick automatically",
+      "image_desc": "右侧纵向链第一步，浅灰色圆角矩形内白色文字：AI detects panick automatically。",
+      "entities": {
+        "AI": "Method"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7118593282026566,
+        0.4555439533754256,
+        0.9764562113610098,
+        0.5405439533754257
+      ]
+    },
+    {
+      "id": "TB5",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Smartwatch sends alert to family and emergency contacts",
+      "image_desc": "右侧纵向链第二步，深蓝色圆角矩形内白色文字：Smartwatch sends alert to family and emergency contacts。",
+      "entities": {
+        "Smartwatch": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7118593282026572,
+        0.5910023347933222,
+        0.9765808687656518,
+        0.6764151788300197
+      ]
+    },
+    {
+      "id": "TB6",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "GPS shares your location",
+      "image_desc": "右侧纵向链第三步，酒红色圆角矩形内白色文字：GPS shares your location。",
+      "entities": {
+        "GPS": "Tool"
+      },
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.711859328202657,
+        0.7402088392423504,
+        0.9771936229218844,
+        0.8252088392423503
+      ]
+    },
+    {
+      "id": "TB7",
+      "father_id": "G0",
+      "type": "text_block",
+      "object": "Help is on the way - Fa,ily or Police Arrive",
+      "image_desc": "底部右侧绿色圆角矩形内白色文字：Help is on the way - Fa,ily or Police Arrive。",
+      "entities": {},
+      "caption_extraction": "",
+      "children": [],
+      "box": [
+        0.7227027854074334,
+        0.8896648858669259,
+        0.9794163904714884,
+        0.9751954943835744
+      ]
+    },
+    {
+      "id": "CR0",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从顶部“Put on your smartwatch”（TB0）指向中部“Smartwatch continuously monitors heart rate and motion”（TB1）的黑色竖直箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.46073495758765565,
+        0.10358548952684787,
+        0.4966180922871327,
+        0.15858548952684784
+      ]
+    },
+    {
+      "id": "CR1",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从中部“Smartwatch continuously monitors heart rate and motion”（TB1）向左分支并向下指向“Everything is ok - You feel safe”（TB2）的黑色折线箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.15287274522731772,
+        0.19587906750849926,
+        0.35412985214072185,
+        0.29509891681630424
+      ]
+    },
+    {
+      "id": "CR2",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从中部“Smartwatch continuously monitors heart rate and motion”（TB1）向右分支并向下指向“Feeling scared or Panicked”（TB3）的黑色折线箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.6054354324166911,
+        0.19587906750849907,
+        0.8593314105615465,
+        0.3092472073822242
+      ]
+    },
+    {
+      "id": "CR3",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Feeling scared or Panicked”（TB3）指向“AI detects panick automatically”（TB4）的黑色竖直箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.8292334438114045,
+        0.3870606011502715,
+        0.8592153250724407,
+        0.4577197668771249
+      ]
+    },
+    {
+      "id": "CR4",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“AI detects panick automatically”（TB4）指向“Smartwatch sends alert to family and emergency contacts”（TB5）的黑色竖直箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.8312068965517244,
+        0.5372802331228752,
+        0.8573579578212266,
+        0.5949866551412236
+      ]
+    },
+    {
+      "id": "CR5",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“Smartwatch sends alert to family and emergency contacts”（TB5）指向“GPS shares your location”（TB6）的黑色竖直箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.828984129002119,
+        0.6742393653283193,
+        0.859206753156903,
+        0.7422668882640989
+      ]
+    },
+    {
+      "id": "CR6",
+      "father_id": "G0",
+      "type": "blobs",
+      "subtype": "connector",
+      "image_desc": "从“GPS shares your location”（TB6）指向“Help is on the way - Fa,ily or Police Arrive”（TB7）的黑色竖直箭头。",
+      "caption_extraction": "",
+      "entities": [],
+      "children": [],
+      "box": [
+        0.8403262158254666,
+        0.8241209324915,
+        0.8687000446445731,
+        0.8914145104731513
+      ]
+    }
+  ],
+  "context": "AI-powered user’s safety solution integrates smartwatches to continuously monitor a user’s heart rate, motion, and GPS location, employing advanced machine learning models to autonomously detect distress signals and trigger alerts in real-time is given in Fig. 2. This approach aims to provide immediate assistance to users in critical situations, thereby enhancing personal safety and reducing response times in emergencies. Fig. 2. Workflow Diagram",
+  "Chinese_context": "由 AI 驱动的用户安全解决方案[AI-powered user's safety solution]将智能手表[smartwatches]集成以持续监测用户的心率[heart rate]、运动[motion]和 GPS 位置[GPS location]，并采用先进的机器学习模型[advanced machine learning models]以自主检测求救信号[distress signals]并实时[real-time]触发警报（见图 2[Fig. 2]）。该方法旨在在关键情况下为用户提供即时援助，从而提升个人安全并在紧急情况下缩短响应时间。图 2[Fig. 2]。工作流程图[Workflow Diagram]",
+  "box": [
+    0.009697073908349169,
+    0.0018558888670673205,
+    0.9891379310344827,
+    0.981296745993201
+  ]
+}
